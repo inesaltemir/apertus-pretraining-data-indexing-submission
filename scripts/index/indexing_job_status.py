@@ -700,7 +700,7 @@ Examples:
                        default=None,
                        help='Output CSV file path (if not specified, uses --csv-dir or default)')
     parser.add_argument('--csv-dir', type=Path,
-                       default=Path('/capstor/scratch/cscs/inesaltemir/scripts/indexing/job_status_logs/fw-euro-mid'),
+                       default=Path('/scripts/indexing/job_status_logs/fw-euro-mid'),
                        help='Directory to save CSV with auto-generated filename')
     parser.add_argument('--verify-ground-truth', action='store_true', default=True,
                        help='Count documents from source parquet files and verify against indexed counts')
@@ -743,11 +743,11 @@ if __name__ == '__main__':
 
 
 
-# python3 /capstor/scratch/cscs/inesaltemir/scripts/indexing/indexing_job_status_json.py 920282 920316 /capstor/scratch/cscs/inesaltemir/INDEXING_TOKENIZED/swissai-fineweb-edu-score-2-filterrobots-merge/output 
+# python3 /scripts/indexing/indexing_job_status_json.py 920282 920316 /INDEXING_TOKENIZED/fineweb-edu-score-2-filterrobots-merge/output 
 
 # srun -A a145 --environment=es-python --partition=normal --pty bash
 
-# python3 /capstor/scratch/cscs/inesaltemir/scripts/indexing/indexing_job_status_json.py 920204 920211 /capstor/scratch/cscs/inesaltemir/INDEXING_TOKENIZED/swissai-fineweb-2-quality_33-filterrobots-merge_euro-high/output --exclude
+# python3 /scripts/indexing/indexing_job_status_json.py 920204 920211 /INDEXING_TOKENIZED/fineweb-2-quality_33-filterrobots-merge_euro-high/output --exclude
 
 # 
-# python3 /capstor/scratch/cscs/inesaltemir/scripts/indexing/indexing_job_status_json.py 925033 925033 /capstor/scratch/cscs/inesaltemir/INDEXING_TOKENIZED/swissai-fineweb-2-quality_33-filterrobots-merge_other-high/output
+# python3 /scripts/indexing/indexing_job_status_json.py 925033 925033 /INDEXING_TOKENIZED/fineweb-2-quality_33-filterrobots-merge_other-high/output

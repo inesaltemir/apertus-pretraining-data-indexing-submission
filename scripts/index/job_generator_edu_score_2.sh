@@ -2,18 +2,18 @@
 # Generate SLURM job submission commands for Elasticsearch indexing with file range splitting
 
 # Configuration
-DATA_DIR_PATTERN="${DATA_DIR_PATTERN:-/capstor/scratch/cscs/inesaltemir/detokenized_output/swissai-fineweb-edu-score-2-filterrobots-merge_part_*}"
+DATA_DIR_PATTERN="${DATA_DIR_PATTERN:-/detokenized_output/fineweb-edu-score-2-filterrobots-merge_part_*}"
 TOTAL_JOBS="${TOTAL_JOBS:-35}"
-# SCRIPT_PATH="/capstor/scratch/cscs/inesaltemir/scripts/indexing/index_detokenized_v2.sh"
-SCRIPT_PATH="/capstor/scratch/cscs/inesaltemir/scripts/indexing/index_detokenized_with_id.sh"
+# SCRIPT_PATH="/scripts/indexing/index_detokenized_v2.sh"
+SCRIPT_PATH="/scripts/indexing/index_detokenized_with_id.sh"
 
 # Extract index name from data directory pattern (last component before wildcard)
 # Example: /path/to/dataset_part_* -> dataset
-INDEX_BASE_NAME="${INDEX_BASE_NAME:-swissai-fineweb-edu-score-2-filterrobots-merge}"
+INDEX_BASE_NAME="${INDEX_BASE_NAME:-fineweb-edu-score-2-filterrobots-merge}"
 
 # Output directories for logs
-OUTPUT_DIR="${OUTPUT_DIR:-/capstor/scratch/cscs/inesaltemir/INDEXING_TOKENIZED/${INDEX_BASE_NAME}/output}"
-ERROR_DIR="${ERROR_DIR:-/capstor/scratch/cscs/inesaltemir/INDEXING_TOKENIZED/${INDEX_BASE_NAME}/err}"
+OUTPUT_DIR="${OUTPUT_DIR:-/INDEXING_TOKENIZED/${INDEX_BASE_NAME}/output}"
+ERROR_DIR="${ERROR_DIR:-/INDEXING_TOKENIZED/${INDEX_BASE_NAME}/err}"
 
 # Performance parameters
 # batch_size: 5k is too small (too much http overhead, too many small bulk requests)
@@ -128,8 +128,8 @@ echo "# Error logs: ${ERROR_DIR}/indexing_XXX_%j.err"
 echo "# Batch size: $BATCH_SIZE"
 echo "# Thread count: $THREAD_COUNT"
 echo "# Queue size: $QUEUE_SIZE"
-echo "# ES data dirs: /iopsstor/scratch/cscs/inesaltemir/es-data-septemberv1-${INDEX_BASE_NAME}_part_XXX-\${SLURM_JOB_ID}"
-echo "# ES logs dirs: /iopsstor/scratch/cscs/inesaltemir/es-logs-septemberv1-${INDEX_BASE_NAME}_part_XXX-\${SLURM_JOB_ID}"
+echo "# ES data dirs: /es-data-septemberv1-${INDEX_BASE_NAME}_part_XXX-\${SLURM_JOB_ID}"
+echo "# ES logs dirs: /es-logs-septemberv1-${INDEX_BASE_NAME}_part_XXX-\${SLURM_JOB_ID}"
 echo "#"
 echo "# NOTE: Make sure these directories exist before submitting:"
 echo "# mkdir -p $OUTPUT_DIR"

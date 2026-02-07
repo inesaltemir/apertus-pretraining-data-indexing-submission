@@ -1,7 +1,7 @@
 [0;34m[INFO][0m === FineWeb Elasticsearch Indexing Started (Multi-Process) ===
 [0;34m[INFO][0m Timestamp: Thu Oct  2 22:57:48 CEST 2025
 [0;34m[INFO][0m Script: /var/spool/slurmd/job919628/slurm_script
-[0;34m[INFO][0m Working directory: /capstor/scratch/cscs/inesaltemir
+[0;34m[INFO][0m Working directory: 
 [0;34m[INFO][0m === SLURM Job Configuration ===
 Job ID: 919628
 Node: nid006629
@@ -9,7 +9,7 @@ CPUs: 10
 Memory: 262144MB
 =============================
 [0;34m[INFO][0m === Indexing Configuration ===
-Data Directory: /capstor/scratch/cscs/inesaltemir/detokenized_output/starcoder-threshold-0-merge_part_*
+Data Directory: /detokenized_output/starcoder-threshold-0-merge_part_*
 Batch Size: 25000
 Elasticsearch: localhost:9200
 Index Name: starcoder-threshold-0-merge
@@ -33,7 +33,7 @@ Filesystem                                                                      
 fuse-overlayfs-1.13                                                                     428G  4.0M  428G   1% /
 devtmpfs                                                                                4.0M     0  4.0M   0% /dev
 tmpfs                                                                                   405G  203M  405G   1% /dev/shm
-tmpfs                                                                                   428G  4.0M  428G   1% /dev/shm/inesaltemir/enrootrun
+tmpfs                                                                                   428G  4.0M  428G   1% /dev/shm/enrootrun
 tmpfs                                                                                   428G     0  428G   0% /tmp
 tmpfs                                                                                   428G     0  428G   0% /run
 tmpfs                                                                                   428G     0  428G   0% /run/lock
@@ -81,7 +81,7 @@ NUMA node32 CPU(s):
 NUMA node33 CPU(s):                   
 NUMA node34 CPU(s):                   
 NUMA node35 CPU(s):                   
-[0;34m[INFO][0m Validating data directory: /capstor/scratch/cscs/inesaltemir/detokenized_output/starcoder-threshold-0-merge_part_*
+[0;34m[INFO][0m Validating data directory: /detokenized_output/starcoder-threshold-0-merge_part_*
 [0;34m[INFO][0m Detected glob pattern in data directory
 [0;32m[SUCCESS][0m Found 4 directories matching pattern
 [0;32m[SUCCESS][0m Found 9 parquet files in data directory
@@ -94,8 +94,8 @@ Version: 7.17.28, Build: default/docker/139cb5a961d8de68b8e02c45cc47f5289a3623af
 [0;32m[SUCCESS][0m Elasticsearch binary test successful
 [0;34m[INFO][0m Using heap settings: -Xms30g -Xmx30g -XX:MaxGCPauseMillis=200
 [0;34m[INFO][0m Workers will use remaining memory (~8GB per worker for 8 workers)
-[0;34m[INFO][0m ES Data Directory: /iopsstor/scratch/cscs/inesaltemir/es-data-septemberv1-starcoder-threshold-0-merge-919628
-[0;34m[INFO][0m ES Logs Directory: /iopsstor/scratch/cscs/inesaltemir/es-logs-septemberv1-starcoder-threshold-0-merge-919628
+[0;34m[INFO][0m ES Data Directory: /es-data-septemberv1-starcoder-threshold-0-merge-919628
+[0;34m[INFO][0m ES Logs Directory: /es-logs-septemberv1-starcoder-threshold-0-merge-919628
 [0;34m[INFO][0m Elasticsearch started with PID: 273681
 [0;34m[INFO][0m Waiting for Elasticsearch to be ready...
 [0;32m[SUCCESS][0m Elasticsearch is ready at 127.0.0.1:9200
@@ -129,12 +129,12 @@ Version: 7.17.28, Build: default/docker/139cb5a961d8de68b8e02c45cc47f5289a3623af
 2025-10-02 22:57:55,333 - INFO -   Read: 0.00 GB
 2025-10-02 22:57:55,333 - INFO -   Write: 0.00 GB
 2025-10-02 22:57:55,333 - INFO - ==================================================
-2025-10-02 22:57:55,333 - INFO - Using directory pattern: /capstor/scratch/cscs/inesaltemir/detokenized_output/starcoder-threshold-0-merge_part_*
+2025-10-02 22:57:55,333 - INFO - Using directory pattern: /detokenized_output/starcoder-threshold-0-merge_part_*
 2025-10-02 22:57:55,335 - INFO - Found 4 directories matching pattern
-2025-10-02 22:57:55,335 - INFO -   - /capstor/scratch/cscs/inesaltemir/detokenized_output/starcoder-threshold-0-merge_part_001
-2025-10-02 22:57:55,335 - INFO -   - /capstor/scratch/cscs/inesaltemir/detokenized_output/starcoder-threshold-0-merge_part_002
-2025-10-02 22:57:55,335 - INFO -   - /capstor/scratch/cscs/inesaltemir/detokenized_output/starcoder-threshold-0-merge_part_003
-2025-10-02 22:57:55,335 - INFO -   - /capstor/scratch/cscs/inesaltemir/detokenized_output/starcoder-threshold-0-merge_part_004
+2025-10-02 22:57:55,335 - INFO -   - /detokenized_output/starcoder-threshold-0-merge_part_001
+2025-10-02 22:57:55,335 - INFO -   - /detokenized_output/starcoder-threshold-0-merge_part_002
+2025-10-02 22:57:55,335 - INFO -   - /detokenized_output/starcoder-threshold-0-merge_part_003
+2025-10-02 22:57:55,335 - INFO -   - /detokenized_output/starcoder-threshold-0-merge_part_004
 2025-10-02 22:57:55,336 - INFO - Found 2 parquet files in starcoder-threshold-0-merge_part_001
 2025-10-02 22:57:55,337 - INFO - Found 2 parquet files in starcoder-threshold-0-merge_part_002
 2025-10-02 22:57:55,337 - INFO - Found 2 parquet files in starcoder-threshold-0-merge_part_003
@@ -142,11 +142,11 @@ Version: 7.17.28, Build: default/docker/139cb5a961d8de68b8e02c45cc47f5289a3623af
 2025-10-02 22:57:55,338 - INFO - Total parquet files across all directories: 9
 2025-10-02 22:57:55,338 - INFO - Processing all 9 files
 2025-10-02 22:57:55,342 - INFO - Total raw data size: 229.09 GB
-2025-10-02 22:57:55,342 - INFO - First file: /capstor/scratch/cscs/inesaltemir/detokenized_output/starcoder-threshold-0-merge_part_001/dump-0-merged.parquet
-2025-10-02 22:57:55,342 - INFO - Last file: /capstor/scratch/cscs/inesaltemir/detokenized_output/starcoder-threshold-0-merge_part_004/dump-8-merged.parquet
+2025-10-02 22:57:55,342 - INFO - First file: /detokenized_output/starcoder-threshold-0-merge_part_001/dump-0-merged.parquet
+2025-10-02 22:57:55,342 - INFO - Last file: /detokenized_output/starcoder-threshold-0-merge_part_004/dump-8-merged.parquet
 2025-10-02 22:57:55,342 - INFO - Total raw data size: 229.09 GB
 2025-10-02 22:57:55,342 - INFO - === FineWeb Dataset Indexing Started with Multi-Process Support ===
-2025-10-02 22:57:55,342 - INFO - Data directory: /capstor/scratch/cscs/inesaltemir/detokenized_output/starcoder-threshold-0-merge_part_*
+2025-10-02 22:57:55,342 - INFO - Data directory: /detokenized_output/starcoder-threshold-0-merge_part_*
 2025-10-02 22:57:55,342 - INFO - Files to process: 9
 2025-10-02 22:57:55,342 - INFO - Batch size: 25000
 2025-10-02 22:57:55,342 - INFO - Chunk size: 50000
@@ -264,7 +264,7 @@ urllib3.exceptions.NewConnectionError: <urllib3.connection.HTTPConnection object
 {"type": "server", "timestamp": "2025-10-02T22:57:59,366+02:00", "level": "INFO", "component": "o.e.p.PluginsService", "cluster.name": "docker-cluster", "node.name": "nid006629", "message": "loaded module [x-pack-voting-only-node]" }
 {"type": "server", "timestamp": "2025-10-02T22:57:59,366+02:00", "level": "INFO", "component": "o.e.p.PluginsService", "cluster.name": "docker-cluster", "node.name": "nid006629", "message": "loaded module [x-pack-watcher]" }
 {"type": "server", "timestamp": "2025-10-02T22:57:59,366+02:00", "level": "INFO", "component": "o.e.p.PluginsService", "cluster.name": "docker-cluster", "node.name": "nid006629", "message": "no plugins loaded" }
-{"type": "server", "timestamp": "2025-10-02T22:57:59,532+02:00", "level": "INFO", "component": "o.e.e.NodeEnvironment", "cluster.name": "docker-cluster", "node.name": "nid006629", "message": "using [1] data paths, mounts [[/iopsstor/scratch/cscs/inesaltemir (172.28.2.66@tcp,172.28.2.67@tcp:172.28.2.68@tcp,172.28.2.69@tcp:/iopsstor/scratch/cscs)]], net usable_space [1pb], net total_space [2.9pb], types [lustre]" }
+{"type": "server", "timestamp": "2025-10-02T22:57:59,532+02:00", "level": "INFO", "component": "o.e.e.NodeEnvironment", "cluster.name": "docker-cluster", "node.name": "nid006629", "message": "using [1] data paths, mounts [[ (172.28.2.66@tcp,172.28.2.67@tcp:172.28.2.68@tcp,172.28.2.69@tcp:)]], net usable_space [1pb], net total_space [2.9pb], types [lustre]" }
 {"type": "server", "timestamp": "2025-10-02T22:57:59,532+02:00", "level": "INFO", "component": "o.e.e.NodeEnvironment", "cluster.name": "docker-cluster", "node.name": "nid006629", "message": "heap size [30gb], compressed ordinary object pointers [true]" }
 {"type": "server", "timestamp": "2025-10-02T22:57:59,549+02:00", "level": "INFO", "component": "o.e.n.Node", "cluster.name": "docker-cluster", "node.name": "nid006629", "message": "node name [nid006629], node ID [8Ia9d4PgQSauX3_2NevSSg], cluster name [docker-cluster], roles [transform, data_frozen, master, remote_cluster_client, data, ml, data_content, data_hot, data_warm, data_cold, ingest]" }
 {"type": "server", "timestamp": "2025-10-02T22:58:02,679+02:00", "level": "INFO", "component": "o.e.x.m.p.l.CppLogMessageHandler", "cluster.name": "docker-cluster", "node.name": "nid006629", "message": "[controller/274224] [Main.cc@122] controller (64 bit): Version 7.17.28 (Build 733d78ce56c25b) Copyright (c) 2025 Elasticsearch BV" }
@@ -394,7 +394,7 @@ urllib3.exceptions.NewConnectionError: <urllib3.connection.HTTPConnection object
 2025-10-02 22:58:09,273 - INFO - Files: 9
 2025-10-02 22:58:09,273 - INFO - Actual workers: 8
 2025-10-02 22:58:09,273 - INFO - Architecture: 8 parser workers -> shared queue -> 1 ES consumer
-/capstor/scratch/cscs/inesaltemir/scripts/indexing/index_detokenized_v2.py:355: DeprecationWarning: The 'body' parameter is deprecated for the 'create' API and will be removed in a future version. Instead use API parameters directly. See https://github.com/elastic/elasticsearch-py/issues/1698 for more information
+/scripts/indexing/index_detokenized_v2.py:355: DeprecationWarning: The 'body' parameter is deprecated for the 'create' API and will be removed in a future version. Instead use API parameters directly. See https://github.com/elastic/elasticsearch-py/issues/1698 for more information
   es.indices.create(index=index_name, body=config)
 2025-10-02 22:58:09,289 - INFO - Worker 0 will process 2 files
 2025-10-02 22:58:09,291 - INFO - Worker 1 will process 1 files
@@ -57389,7 +57389,7 @@ Filesystem                                                                      
 fuse-overlayfs-1.13                                                                     428G  4.3M  428G   1% /
 devtmpfs                                                                                4.0M     0  4.0M   0% /dev
 tmpfs                                                                                   405G  203M  405G   1% /dev/shm
-tmpfs                                                                                   428G  4.3M  428G   1% /dev/shm/inesaltemir/enrootrun
+tmpfs                                                                                   428G  4.3M  428G   1% /dev/shm/enrootrun
 tmpfs                                                                                   428G   80M  428G   1% /tmp
 tmpfs                                                                                   428G     0  428G   0% /run
 tmpfs                                                                                   428G     0  428G   0% /run/lock

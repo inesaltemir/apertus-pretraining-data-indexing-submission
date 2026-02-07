@@ -635,7 +635,7 @@ def main():
     parser.add_argument("--thread-count", type=int, default=2, help="Number of threads for parallel_bulk")
     parser.add_argument("--max-files", type=int, help="Maximum number of files to process (for testing)")
 
-    parser.add_argument("--output-cleaned", type=str,default="/capstor/scratch/cscs/inesaltemir/INDEXING_sft_arrow/cleaned_convos/clean_convo_2.json", help="Path to output file for cleaned conversations (JSONL format)")
+    parser.add_argument("--output-cleaned", type=str,default="/INDEXING_sft_arrow/cleaned_convos/clean_convo_2.json", help="Path to output file for cleaned conversations (JSONL format)")
     
     args = parser.parse_args()
 

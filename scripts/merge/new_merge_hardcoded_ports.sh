@@ -8,8 +8,8 @@
 #SBATCH --cpus-per-task=8
 #SBATCH --mem=256G
 
-#SBATCH --output=/capstor/scratch/cscs/inesaltemir/MERGE_logs/merged_swissai-fineweb-2-quality_33-filterrobots-merge_other-high-merge/output/merge_013_%j.out
-#SBATCH --error=/capstor/scratch/cscs/inesaltemir/MERGE_logs/merged_swissai-fineweb-2-quality_33-filterrobots-merge_other-high-merge/error/merge_013_%j.err
+#SBATCH --output=/MERGE_logs/merged_fineweb-2-quality_33-filterrobots-merge_other-high-merge/output/merge_013_%j.out
+#SBATCH --error=/MERGE_logs/merged_fineweb-2-quality_33-filterrobots-merge_other-high-merge/error/merge_013_%j.err
 #SBATCH --environment=es-python
 
 # Cluster-Level Index Merge - Avoids metadata corruption by using live clusters
@@ -19,22 +19,22 @@
 set -e
 
 # MERGE OPERATIONS
-# /capstor/scratch/cscs/inesaltemir/scripts/indexing/job_status_logs/fw-other-high/list_dir_fw_other_high.txt
+# /scripts/indexing/job_status_logs/fw-other-high/list_dir_fw_other_high.txt
 # Targets = 17
 # 925967-925983
 # 925979 FAILED - RELAUNCH
-# merged_swissai-fineweb-2-quality_33-filterrobots-merge_other-high-merge_part_013::: 926805
-# SOURCE_DATA_DIRS="/iopsstor/scratch/cscs/inesaltemir/es-data-septemberv1-swissai-fineweb-2-quality_33-filterrobots-merge_other-high_part_029-921756 /iopsstor/scratch/cscs/inesaltemir/es-data-septemberv1-swissai-fineweb-2-quality_33-filterrobots-merge_other-high_part_028-921755"
-# SOURCE_INDEX_PATTERNS="swissai-fineweb-2-quality_33-filterrobots-merge_other-high_part"
-# TARGET_INDEX="merged_swissai-fineweb-2-quality_33-filterrobots-merge_other-high-merge_part_013"
+# merged_fineweb-2-quality_33-filterrobots-merge_other-high-merge_part_013::: 926805
+# SOURCE_DATA_DIRS="/es-data-septemberv1-fineweb-2-quality_33-filterrobots-merge_other-high_part_029-921756 /es-data-septemberv1-fineweb-2-quality_33-filterrobots-merge_other-high_part_028-921755"
+# SOURCE_INDEX_PATTERNS="fineweb-2-quality_33-filterrobots-merge_other-high_part"
+# TARGET_INDEX="merged_fineweb-2-quality_33-filterrobots-merge_other-high-merge_part_013"
 # MERGE_CLUSTER_PORT="9212" QUE ES ESTO??
 
 # Configuration - Override these via environment variables
 # CRITICAL: SOURCE_DATA_DIRS should be a space-separated list of directories
 # passed from the job generator via environment variables
-SOURCE_DATA_DIRS="${SOURCE_DATA_DIRS:-/iopsstor/scratch/cscs/inesaltemir/es-data-septemberv1-swissai-fineweb-2-quality_33-filterrobots-merge_other-high_part_029-921756 /iopsstor/scratch/cscs/inesaltemir/es-data-septemberv1-swissai-fineweb-2-quality_33-filterrobots-merge_other-high_part_028-921755}"
-TARGET_INDEX="${TARGET_INDEX:-merged_swissai-fineweb-2-quality_33-filterrobots-merge_other-high-merge_part_013}"
-SOURCE_INDEX_PATTERNS="${SOURCE_INDEX_PATTERNS:-swissai-fineweb-2-quality_33-filterrobots-merge_other-high_part}"
+SOURCE_DATA_DIRS="${SOURCE_DATA_DIRS:-/es-data-septemberv1-fineweb-2-quality_33-filterrobots-merge_other-high_part_029-921756 /es-data-septemberv1-fineweb-2-quality_33-filterrobots-merge_other-high_part_028-921755}"
+TARGET_INDEX="${TARGET_INDEX:-merged_fineweb-2-quality_33-filterrobots-merge_other-high-merge_part_013}"
+SOURCE_INDEX_PATTERNS="${SOURCE_INDEX_PATTERNS:-fineweb-2-quality_33-filterrobots-merge_other-high_part}"
 
 # MODIFICATION 1: Hardcoded target port to avoid conflicts
 TARGET_PORT=9204
@@ -229,7 +229,7 @@ start_source_clusters() {
 start_target_cluster() {
     log_info "=== Starting Target Merge Cluster ==="
     
-    local target_data_dir="/iopsstor/scratch/cscs/inesaltemir/es-data-target-${TARGET_INDEX}-${SLURM_JOB_ID}"
+    local target_data_dir="/es-data-target-${TARGET_INDEX}-${SLURM_JOB_ID}"
     mkdir -p "$target_data_dir"
     
     local target_log_dir="/tmp/es-logs-target-${TARGET_INDEX}-${SLURM_JOB_ID}"
@@ -351,7 +351,7 @@ discover_and_merge_indexes() {
     
     # MODIFICATION: Use hardcoded TARGET_PORT
     if NO_PROXY="$no_proxy" HTTP_PROXY="" HTTPS_PROXY="" \
-       python3 "/capstor/scratch/cscs/inesaltemir/scripts/merge_indexes/merge.py" \
+       python3 "/scripts/merge_indexes/merge.py" \
            --source-configs "$json_config" \
            --target-index "$TARGET_INDEX" \
            --target-host "127.0.0.1" \

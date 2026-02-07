@@ -55,7 +55,7 @@
         "index_to_raw_ratio": 2.246829920675384
       },
       "configuration": {
-        "index_name": "swissai-fineweb-2-quality_33-filterrobots-merge_euro-mid",
+        "index_name": "fineweb-2-quality_33-filterrobots-merge_euro-mid",
         "file_start_range": null,
         "file_end_range": null,
         "max_chunk_bytes": 100,
@@ -64,8 +64,8 @@
         "batch_size": 5000
       },
       "file_paths": {
-        "data_directory": "/capstor/scratch/cscs/inesaltemir/detokenized_output/swissai-fineweb-2-quality_33-filterrobots-merge_euro-mid",
-        "es_data_directory": "/iopsstor/scratch/cscs/inesaltemir/es-data-septemberv1-swissai-fineweb-2-quality_33-filterrobots-merge_euro-mid-926701",
+        "data_directory": "/detokenized_output/fineweb-2-quality_33-filterrobots-merge_euro-mid",
+        "es_data_directory": "/es-data-septemberv1-fineweb-2-quality_33-filterrobots-merge_euro-mid-926701",
         "first_file": null,
         "last_file": null
       },
@@ -73,6 +73,6 @@
     }
   ],
   "es_data_directories": [
-    "/iopsstor/scratch/cscs/inesaltemir/es-data-septemberv1-swissai-fineweb-2-quality_33-filterrobots-merge_euro-mid-926701"
+    "/es-data-septemberv1-fineweb-2-quality_33-filterrobots-merge_euro-mid-926701"
   ]
 }

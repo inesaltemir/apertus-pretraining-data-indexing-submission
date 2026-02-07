@@ -1,7 +1,7 @@
 [0;34m[INFO][0m === FineWeb Elasticsearch Indexing Started (Multi-Process) ===
 [0;34m[INFO][0m Timestamp: Sun Oct  5 16:04:47 CEST 2025
 [0;34m[INFO][0m Script: /var/spool/slurmd/job927010/slurm_script
-[0;34m[INFO][0m Working directory: /capstor/scratch/cscs/inesaltemir
+[0;34m[INFO][0m Working directory: 
 [0;34m[INFO][0m === SLURM Job Configuration ===
 Job ID: 927010
 Node: nid006900
@@ -9,10 +9,10 @@ CPUs: 10
 Memory: 262144MB
 =============================
 [0;34m[INFO][0m === Indexing Configuration ===
-Data Directory: /capstor/scratch/cscs/inesaltemir/detokenized_output/swissai-fineweb-2-quality_33-filterrobots-merge_euro-mid
+Data Directory: /detokenized_output/fineweb-2-quality_33-filterrobots-merge_euro-mid
 Batch Size: 10000
 Elasticsearch: localhost:9200
-Index Name: swissai-fineweb-2-quality_33-filterrobots-merge_euro-mid
+Index Name: fineweb-2-quality_33-filterrobots-merge_euro-mid
 File Start Range: 
 File End Range: 
 Log Level: INFO
@@ -33,7 +33,7 @@ Filesystem                                                                      
 fuse-overlayfs-1.13                                                                     428G  4.0M  428G   1% /
 devtmpfs                                                                                4.0M     0  4.0M   0% /dev
 tmpfs                                                                                   405G  204M  405G   1% /dev/shm
-tmpfs                                                                                   428G  4.0M  428G   1% /dev/shm/inesaltemir/enrootrun
+tmpfs                                                                                   428G  4.0M  428G   1% /dev/shm/enrootrun
 tmpfs                                                                                   428G     0  428G   0% /tmp
 tmpfs                                                                                   428G     0  428G   0% /run
 tmpfs                                                                                   428G     0  428G   0% /run/lock
@@ -81,7 +81,7 @@ NUMA node32 CPU(s):
 NUMA node33 CPU(s):                   
 NUMA node34 CPU(s):                   
 NUMA node35 CPU(s):                   
-[0;34m[INFO][0m Validating data directory: /capstor/scratch/cscs/inesaltemir/detokenized_output/swissai-fineweb-2-quality_33-filterrobots-merge_euro-mid
+[0;34m[INFO][0m Validating data directory: /detokenized_output/fineweb-2-quality_33-filterrobots-merge_euro-mid
 [0;32m[SUCCESS][0m Found 1 parquet files in data directory
 [0;34m[INFO][0m Starting Elasticsearch server with Java environment fix
 [0;34m[INFO][0m === Configuring Java Environment ===
@@ -92,8 +92,8 @@ Version: 7.17.28, Build: default/docker/139cb5a961d8de68b8e02c45cc47f5289a3623af
 [0;32m[SUCCESS][0m Elasticsearch binary test successful
 [0;34m[INFO][0m Using heap settings: -Xms30g -Xmx30g -XX:MaxGCPauseMillis=200
 [0;34m[INFO][0m Workers will use remaining memory (~8GB per worker for 8 workers)
-[0;34m[INFO][0m ES Data Directory: /iopsstor/scratch/cscs/inesaltemir/es-data-septemberv1-swissai-fineweb-2-quality_33-filterrobots-merge_euro-mid-927010
-[0;34m[INFO][0m ES Logs Directory: /iopsstor/scratch/cscs/inesaltemir/es-logs-septemberv1-swissai-fineweb-2-quality_33-filterrobots-merge_euro-mid-927010
+[0;34m[INFO][0m ES Data Directory: /es-data-septemberv1-fineweb-2-quality_33-filterrobots-merge_euro-mid-927010
+[0;34m[INFO][0m ES Logs Directory: /es-logs-septemberv1-fineweb-2-quality_33-filterrobots-merge_euro-mid-927010
 [0;34m[INFO][0m Elasticsearch started with PID: 251590
 [0;34m[INFO][0m Waiting for Elasticsearch to be ready...
 [0;32m[SUCCESS][0m Elasticsearch is ready at 127.0.0.1:9200
@@ -129,13 +129,13 @@ Version: 7.17.28, Build: default/docker/139cb5a961d8de68b8e02c45cc47f5289a3623af
 2025-10-05 16:04:53,858 - INFO - ==================================================
 2025-10-05 16:04:53,861 - INFO - ======================================================================
 2025-10-05 16:04:53,861 - INFO - === FineWeb Dataset Indexing Started ===
-2025-10-05 16:04:53,861 - INFO - Data directory: /capstor/scratch/cscs/inesaltemir/detokenized_output/swissai-fineweb-2-quality_33-filterrobots-merge_euro-mid
+2025-10-05 16:04:53,861 - INFO - Data directory: /detokenized_output/fineweb-2-quality_33-filterrobots-merge_euro-mid
 2025-10-05 16:04:53,861 - INFO - Files to process: 1
 2025-10-05 16:04:53,861 - INFO - Total raw data size: 20.84 GB
 2025-10-05 16:04:53,861 - INFO - Batch size: 10000
 2025-10-05 16:04:53,861 - INFO - Chunk size: 50000
 2025-10-05 16:04:53,861 - INFO - Elasticsearch: localhost:9200
-2025-10-05 16:04:53,861 - INFO - Index name: swissai-fineweb-2-quality_33-filterrobots-merge_euro-mid
+2025-10-05 16:04:53,861 - INFO - Index name: fineweb-2-quality_33-filterrobots-merge_euro-mid
 2025-10-05 16:04:53,862 - INFO - Num workers: 8
 2025-10-05 16:04:53,862 - INFO - Content-based IDs: ENABLED (SHA256)
 2025-10-05 16:04:53,862 - INFO - ======================================================================
@@ -256,7 +256,7 @@ urllib3.exceptions.NewConnectionError: <urllib3.connection.HTTPConnection object
 {"type": "server", "timestamp": "2025-10-05T16:04:57,629+02:00", "level": "INFO", "component": "o.e.p.PluginsService", "cluster.name": "docker-cluster", "node.name": "nid006900", "message": "loaded module [x-pack-voting-only-node]" }
 {"type": "server", "timestamp": "2025-10-05T16:04:57,629+02:00", "level": "INFO", "component": "o.e.p.PluginsService", "cluster.name": "docker-cluster", "node.name": "nid006900", "message": "loaded module [x-pack-watcher]" }
 {"type": "server", "timestamp": "2025-10-05T16:04:57,630+02:00", "level": "INFO", "component": "o.e.p.PluginsService", "cluster.name": "docker-cluster", "node.name": "nid006900", "message": "no plugins loaded" }
-{"type": "server", "timestamp": "2025-10-05T16:04:57,795+02:00", "level": "INFO", "component": "o.e.e.NodeEnvironment", "cluster.name": "docker-cluster", "node.name": "nid006900", "message": "using [1] data paths, mounts [[/iopsstor/scratch/cscs/inesaltemir (172.28.2.66@tcp,172.28.2.67@tcp:172.28.2.68@tcp,172.28.2.69@tcp:/iopsstor/scratch/cscs)]], net usable_space [968.9tb], net total_space [2.9pb], types [lustre]" }
+{"type": "server", "timestamp": "2025-10-05T16:04:57,795+02:00", "level": "INFO", "component": "o.e.e.NodeEnvironment", "cluster.name": "docker-cluster", "node.name": "nid006900", "message": "using [1] data paths, mounts [[ (172.28.2.66@tcp,172.28.2.67@tcp:172.28.2.68@tcp,172.28.2.69@tcp:)]], net usable_space [968.9tb], net total_space [2.9pb], types [lustre]" }
 {"type": "server", "timestamp": "2025-10-05T16:04:57,796+02:00", "level": "INFO", "component": "o.e.e.NodeEnvironment", "cluster.name": "docker-cluster", "node.name": "nid006900", "message": "heap size [30gb], compressed ordinary object pointers [true]" }
 {"type": "server", "timestamp": "2025-10-05T16:04:57,814+02:00", "level": "INFO", "component": "o.e.n.Node", "cluster.name": "docker-cluster", "node.name": "nid006900", "message": "node name [nid006900], node ID [L6aj4QVCTkiSF7r0N8rKGA], cluster name [docker-cluster], roles [transform, data_frozen, master, remote_cluster_client, data, ml, data_content, data_hot, data_warm, data_cold, ingest]" }
 {"type": "server", "timestamp": "2025-10-05T16:05:00,997+02:00", "level": "INFO", "component": "o.e.x.m.p.l.CppLogMessageHandler", "cluster.name": "docker-cluster", "node.name": "nid006900", "message": "[controller/252114] [Main.cc@122] controller (64 bit): Version 7.17.28 (Build 733d78ce56c25b) Copyright (c) 2025 Elasticsearch BV" }
@@ -346,16 +346,16 @@ urllib3.exceptions.NewConnectionError: <urllib3.connection.HTTPConnection object
 2025-10-05 16:05:05,068 - INFO -   Actual size per shard: 31.3 GB
 2025-10-05 16:05:05,068 - INFO - =============================================
 2025-10-05 16:05:05,068 - INFO - Using default index configuration
-2025-10-05 16:05:05,068 - INFO - Creating index 'swissai-fineweb-2-quality_33-filterrobots-merge_euro-mid' with:
+2025-10-05 16:05:05,068 - INFO - Creating index 'fineweb-2-quality_33-filterrobots-merge_euro-mid' with:
 2025-10-05 16:05:05,068 - INFO -   Shards: 2
 2025-10-05 16:05:05,068 - INFO -   Replicas: 0
 2025-10-05 16:05:05,068 - INFO -   Refresh interval: 60s
-{"type": "server", "timestamp": "2025-10-05T16:05:05,118+02:00", "level": "INFO", "component": "o.e.c.m.MetadataCreateIndexService", "cluster.name": "docker-cluster", "node.name": "nid006900", "message": "[swissai-fineweb-2-quality_33-filterrobots-merge_euro-mid] creating index, cause [api], templates [], shards [2]/[0]", "cluster.uuid": "B_fwTRTvRLuxRLVCIXC0FQ", "node.id": "L6aj4QVCTkiSF7r0N8rKGA"  }
+{"type": "server", "timestamp": "2025-10-05T16:05:05,118+02:00", "level": "INFO", "component": "o.e.c.m.MetadataCreateIndexService", "cluster.name": "docker-cluster", "node.name": "nid006900", "message": "[fineweb-2-quality_33-filterrobots-merge_euro-mid] creating index, cause [api], templates [], shards [2]/[0]", "cluster.uuid": "B_fwTRTvRLuxRLVCIXC0FQ", "node.id": "L6aj4QVCTkiSF7r0N8rKGA"  }
 {"type": "server", "timestamp": "2025-10-05T16:05:05,253+02:00", "level": "INFO", "component": "o.e.x.i.a.TransportPutLifecycleAction", "cluster.name": "docker-cluster", "node.name": "nid006900", "message": "adding index lifecycle policy [365-days-default]", "cluster.uuid": "B_fwTRTvRLuxRLVCIXC0FQ", "node.id": "L6aj4QVCTkiSF7r0N8rKGA"  }
 {"type": "server", "timestamp": "2025-10-05T16:05:05,298+02:00", "level": "INFO", "component": "o.e.x.i.a.TransportPutLifecycleAction", "cluster.name": "docker-cluster", "node.name": "nid006900", "message": "adding index lifecycle policy [watch-history-ilm-policy]", "cluster.uuid": "B_fwTRTvRLuxRLVCIXC0FQ", "node.id": "L6aj4QVCTkiSF7r0N8rKGA"  }
-{"type": "server", "timestamp": "2025-10-05T16:05:05,350+02:00", "level": "INFO", "component": "o.e.c.r.a.AllocationService", "cluster.name": "docker-cluster", "node.name": "nid006900", "message": "Cluster health status changed from [YELLOW] to [GREEN] (reason: [shards started [[swissai-fineweb-2-quality_33-filterrobots-merge_euro-mid][0], [swissai-fineweb-2-quality_33-filterrobots-merge_euro-mid][1]]]).", "cluster.uuid": "B_fwTRTvRLuxRLVCIXC0FQ", "node.id": "L6aj4QVCTkiSF7r0N8rKGA"  }
-2025-10-05 16:05:05,424 - INFO - PUT http://localhost:9200/swissai-fineweb-2-quality_33-filterrobots-merge_euro-mid [status:200 request:0.356s]
-2025-10-05 16:05:05,425 - INFO - Created index 'swissai-fineweb-2-quality_33-filterrobots-merge_euro-mid' with configuration
+{"type": "server", "timestamp": "2025-10-05T16:05:05,350+02:00", "level": "INFO", "component": "o.e.c.r.a.AllocationService", "cluster.name": "docker-cluster", "node.name": "nid006900", "message": "Cluster health status changed from [YELLOW] to [GREEN] (reason: [shards started [[fineweb-2-quality_33-filterrobots-merge_euro-mid][0], [fineweb-2-quality_33-filterrobots-merge_euro-mid][1]]]).", "cluster.uuid": "B_fwTRTvRLuxRLVCIXC0FQ", "node.id": "L6aj4QVCTkiSF7r0N8rKGA"  }
+2025-10-05 16:05:05,424 - INFO - PUT http://localhost:9200/fineweb-2-quality_33-filterrobots-merge_euro-mid [status:200 request:0.356s]
+2025-10-05 16:05:05,425 - INFO - Created index 'fineweb-2-quality_33-filterrobots-merge_euro-mid' with configuration
 {"type": "server", "timestamp": "2025-10-05T16:05:05,425+02:00", "level": "INFO", "component": "o.e.x.i.a.TransportPutLifecycleAction", "cluster.name": "docker-cluster", "node.name": "nid006900", "message": "adding index lifecycle policy [ilm-history-ilm-policy]", "cluster.uuid": "B_fwTRTvRLuxRLVCIXC0FQ", "node.id": "L6aj4QVCTkiSF7r0N8rKGA"  }
 2025-10-05 16:05:05,425 - INFO - === METRICS AFTER INDEX CREATION ===
 2025-10-05 16:05:05,425 - INFO - Process Memory:
@@ -390,7 +390,7 @@ urllib3.exceptions.NewConnectionError: <urllib3.connection.HTTPConnection object
 2025-10-05 16:05:06,428 - INFO - Files: 1
 2025-10-05 16:05:06,428 - INFO - Actual workers: 1
 2025-10-05 16:05:06,428 - INFO - Architecture: 1 parser workers -> shared queue -> 1 ES consumer
-/capstor/scratch/cscs/inesaltemir/scripts/indexing/index_detokenized_with_id.py:440: DeprecationWarning: The 'body' parameter is deprecated for the 'create' API and will be removed in a future version. Instead use API parameters directly. See https://github.com/elastic/elasticsearch-py/issues/1698 for more information
+/scripts/indexing/index_detokenized_with_id.py:440: DeprecationWarning: The 'body' parameter is deprecated for the 'create' API and will be removed in a future version. Instead use API parameters directly. See https://github.com/elastic/elasticsearch-py/issues/1698 for more information
   es.indices.create(index=index_name, body=config)
 2025-10-05 16:05:06,444 - INFO - Worker 0 will process 1 files
 2025-10-05 16:05:06,445 - INFO - All 1 parser workers started
@@ -10123,9 +10123,9 @@ urllib3.exceptions.ReadTimeoutError: HTTPConnectionPool(host='localhost', port=9
 2025-10-05 19:18:41,630 - INFO - STEP 4: Finalizing index...
 2025-10-05 19:18:41,630 - INFO - ======================================================================
 2025-10-05 19:18:41,630 - INFO - Performing final refresh...
-2025-10-05 19:18:54,828 - INFO - POST http://localhost:9200/swissai-fineweb-2-quality_33-filterrobots-merge_euro-mid/_refresh [status:200 request:13.198s]
+2025-10-05 19:18:54,828 - INFO - POST http://localhost:9200/fineweb-2-quality_33-filterrobots-merge_euro-mid/_refresh [status:200 request:13.198s]
 2025-10-05 19:18:54,829 - INFO - Final refresh complete - all documents are now searchable
-2025-10-05 19:18:54,893 - INFO - GET http://localhost:9200/swissai-fineweb-2-quality_33-filterrobots-merge_euro-mid/_stats [status:200 request:0.064s]
+2025-10-05 19:18:54,893 - INFO - GET http://localhost:9200/fineweb-2-quality_33-filterrobots-merge_euro-mid/_stats [status:200 request:0.064s]
 2025-10-05 19:18:54,893 - INFO - Final ES index document count: 8,636,149
 2025-10-05 19:18:54,893 - INFO - Index size: 24.56 GB
 2025-10-05 19:18:54,893 - INFO - 
@@ -10159,8 +10159,8 @@ urllib3.exceptions.ReadTimeoutError: HTTPConnectionPool(host='localhost', port=9
 ======================================================================
 2025-10-05 19:18:55,898 - INFO - STEP 5: Validating indexing results...
 2025-10-05 19:18:55,898 - INFO - ======================================================================
-2025-10-05 19:18:55,900 - INFO - POST http://localhost:9200/swissai-fineweb-2-quality_33-filterrobots-merge_euro-mid/_refresh [status:200 request:0.002s]
-2025-10-05 19:18:55,920 - INFO - GET http://localhost:9200/swissai-fineweb-2-quality_33-filterrobots-merge_euro-mid/_stats [status:200 request:0.020s]
+2025-10-05 19:18:55,900 - INFO - POST http://localhost:9200/fineweb-2-quality_33-filterrobots-merge_euro-mid/_refresh [status:200 request:0.002s]
+2025-10-05 19:18:55,920 - INFO - GET http://localhost:9200/fineweb-2-quality_33-filterrobots-merge_euro-mid/_stats [status:200 request:0.020s]
 2025-10-05 19:18:55,920 - INFO - ======================================================================
 2025-10-05 19:18:55,920 - INFO - === INDEXING VALIDATION RESULTS ===
 2025-10-05 19:18:55,920 - INFO - Ground truth (raw files):       22,520,884 documents

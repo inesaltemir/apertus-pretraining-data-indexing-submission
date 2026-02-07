@@ -55,7 +55,7 @@
         "index_to_raw_ratio": 0.0011538654842744819
       },
       "configuration": {
-        "index_name": "swissai-fineweb-2-quality_33-filterrobots-merge_euro-high_part_001",
+        "index_name": "fineweb-2-quality_33-filterrobots-merge_euro-high_part_001",
         "file_start_range": 0,
         "file_end_range": 2,
         "max_chunk_bytes": 100,
@@ -64,10 +64,10 @@
         "batch_size": 10000
       },
       "file_paths": {
-        "data_directory": "/capstor/scratch/cscs/inesaltemir/detokenized_output/swissai-fineweb-2-quality_33-filterrobots-merge_euro-high_part_*",
-        "es_data_directory": "/iopsstor/scratch/cscs/inesaltemir/es-data-septemberv1-swissai-fineweb-2-quality_33-filterrobots-merge_euro-high_part_001-927557",
-        "first_file": "/capstor/scratch/cscs/inesaltemir/detokenized_output/swissai-fineweb-2-quality_33-filterrobots-merge_euro-high_part_001/dump-0-merged.parquet",
-        "last_file": "/capstor/scratch/cscs/inesaltemir/detokenized_output/swissai-fineweb-2-quality_33-filterrobots-merge_euro-high_part_001/dump-1-merged.parquet"
+        "data_directory": "/detokenized_output/fineweb-2-quality_33-filterrobots-merge_euro-high_part_*",
+        "es_data_directory": "/es-data-septemberv1-fineweb-2-quality_33-filterrobots-merge_euro-high_part_001-927557",
+        "first_file": "/detokenized_output/fineweb-2-quality_33-filterrobots-merge_euro-high_part_001/dump-0-merged.parquet",
+        "last_file": "/detokenized_output/fineweb-2-quality_33-filterrobots-merge_euro-high_part_001/dump-1-merged.parquet"
       },
       "error": "Validation failed: Document count mismatch detected"
     },
@@ -92,7 +92,7 @@
         "index_to_raw_ratio": 0.0010481089438629876
       },
       "configuration": {
-        "index_name": "swissai-fineweb-2-quality_33-filterrobots-merge_euro-high_part_002",
+        "index_name": "fineweb-2-quality_33-filterrobots-merge_euro-high_part_002",
         "file_start_range": 2,
         "file_end_range": 4,
         "max_chunk_bytes": 100,
@@ -101,10 +101,10 @@
         "batch_size": 10000
       },
       "file_paths": {
-        "data_directory": "/capstor/scratch/cscs/inesaltemir/detokenized_output/swissai-fineweb-2-quality_33-filterrobots-merge_euro-high_part_*",
-        "es_data_directory": "/iopsstor/scratch/cscs/inesaltemir/es-data-septemberv1-swissai-fineweb-2-quality_33-filterrobots-merge_euro-high_part_002-927558",
-        "first_file": "/capstor/scratch/cscs/inesaltemir/detokenized_output/swissai-fineweb-2-quality_33-filterrobots-merge_euro-high_part_001/dump-10-merged.parquet",
-        "last_file": "/capstor/scratch/cscs/inesaltemir/detokenized_output/swissai-fineweb-2-quality_33-filterrobots-merge_euro-high_part_002/dump-100-merged.parquet"
+        "data_directory": "/detokenized_output/fineweb-2-quality_33-filterrobots-merge_euro-high_part_*",
+        "es_data_directory": "/es-data-septemberv1-fineweb-2-quality_33-filterrobots-merge_euro-high_part_002-927558",
+        "first_file": "/detokenized_output/fineweb-2-quality_33-filterrobots-merge_euro-high_part_001/dump-10-merged.parquet",
+        "last_file": "/detokenized_output/fineweb-2-quality_33-filterrobots-merge_euro-high_part_002/dump-100-merged.parquet"
       },
       "error": "Validation failed: Document count mismatch detected"
     },
@@ -129,7 +129,7 @@
         "index_to_raw_ratio": 0.0010422260225999252
       },
       "configuration": {
-        "index_name": "swissai-fineweb-2-quality_33-filterrobots-merge_euro-high_part_003",
+        "index_name": "fineweb-2-quality_33-filterrobots-merge_euro-high_part_003",
         "file_start_range": 4,
         "file_end_range": 6,
         "max_chunk_bytes": 100,
@@ -138,10 +138,10 @@
         "batch_size": 10000
       },
       "file_paths": {
-        "data_directory": "/capstor/scratch/cscs/inesaltemir/detokenized_output/swissai-fineweb-2-quality_33-filterrobots-merge_euro-high_part_*",
-        "es_data_directory": "/iopsstor/scratch/cscs/inesaltemir/es-data-septemberv1-swissai-fineweb-2-quality_33-filterrobots-merge_euro-high_part_003-927559",
-        "first_file": "/capstor/scratch/cscs/inesaltemir/detokenized_output/swissai-fineweb-2-quality_33-filterrobots-merge_euro-high_part_002/dump-101-merged.parquet",
-        "last_file": "/capstor/scratch/cscs/inesaltemir/detokenized_output/swissai-fineweb-2-quality_33-filterrobots-merge_euro-high_part_002/dump-102-merged.parquet"
+        "data_directory": "/detokenized_output/fineweb-2-quality_33-filterrobots-merge_euro-high_part_*",
+        "es_data_directory": "/es-data-septemberv1-fineweb-2-quality_33-filterrobots-merge_euro-high_part_003-927559",
+        "first_file": "/detokenized_output/fineweb-2-quality_33-filterrobots-merge_euro-high_part_002/dump-101-merged.parquet",
+        "last_file": "/detokenized_output/fineweb-2-quality_33-filterrobots-merge_euro-high_part_002/dump-102-merged.parquet"
       },
       "error": "Validation failed: Document count mismatch detected"
     },
@@ -166,7 +166,7 @@
         "index_to_raw_ratio": 0.001222886200633383
       },
       "configuration": {
-        "index_name": "swissai-fineweb-2-quality_33-filterrobots-merge_euro-high_part_004",
+        "index_name": "fineweb-2-quality_33-filterrobots-merge_euro-high_part_004",
         "file_start_range": 6,
         "file_end_range": 8,
         "max_chunk_bytes": 100,
@@ -175,10 +175,10 @@
         "batch_size": 10000
       },
       "file_paths": {
-        "data_directory": "/capstor/scratch/cscs/inesaltemir/detokenized_output/swissai-fineweb-2-quality_33-filterrobots-merge_euro-high_part_*",
-        "es_data_directory": "/iopsstor/scratch/cscs/inesaltemir/es-data-septemberv1-swissai-fineweb-2-quality_33-filterrobots-merge_euro-high_part_004-927560",
-        "first_file": "/capstor/scratch/cscs/inesaltemir/detokenized_output/swissai-fineweb-2-quality_33-filterrobots-merge_euro-high_part_002/dump-103-merged.parquet",
-        "last_file": "/capstor/scratch/cscs/inesaltemir/detokenized_output/swissai-fineweb-2-quality_33-filterrobots-merge_euro-high_part_003/dump-104-merged.parquet"
+        "data_directory": "/detokenized_output/fineweb-2-quality_33-filterrobots-merge_euro-high_part_*",
+        "es_data_directory": "/es-data-septemberv1-fineweb-2-quality_33-filterrobots-merge_euro-high_part_004-927560",
+        "first_file": "/detokenized_output/fineweb-2-quality_33-filterrobots-merge_euro-high_part_002/dump-103-merged.parquet",
+        "last_file": "/detokenized_output/fineweb-2-quality_33-filterrobots-merge_euro-high_part_003/dump-104-merged.parquet"
       },
       "error": "Validation failed: Document count mismatch detected"
     },
@@ -203,7 +203,7 @@
         "index_to_raw_ratio": 0.001111682277571042
       },
       "configuration": {
-        "index_name": "swissai-fineweb-2-quality_33-filterrobots-merge_euro-high_part_005",
+        "index_name": "fineweb-2-quality_33-filterrobots-merge_euro-high_part_005",
         "file_start_range": 8,
         "file_end_range": 10,
         "max_chunk_bytes": 100,
@@ -212,10 +212,10 @@
         "batch_size": 10000
       },
       "file_paths": {
-        "data_directory": "/capstor/scratch/cscs/inesaltemir/detokenized_output/swissai-fineweb-2-quality_33-filterrobots-merge_euro-high_part_*",
-        "es_data_directory": "/iopsstor/scratch/cscs/inesaltemir/es-data-septemberv1-swissai-fineweb-2-quality_33-filterrobots-merge_euro-high_part_005-927561",
-        "first_file": "/capstor/scratch/cscs/inesaltemir/detokenized_output/swissai-fineweb-2-quality_33-filterrobots-merge_euro-high_part_003/dump-105-merged.parquet",
-        "last_file": "/capstor/scratch/cscs/inesaltemir/detokenized_output/swissai-fineweb-2-quality_33-filterrobots-merge_euro-high_part_003/dump-106-merged.parquet"
+        "data_directory": "/detokenized_output/fineweb-2-quality_33-filterrobots-merge_euro-high_part_*",
+        "es_data_directory": "/es-data-septemberv1-fineweb-2-quality_33-filterrobots-merge_euro-high_part_005-927561",
+        "first_file": "/detokenized_output/fineweb-2-quality_33-filterrobots-merge_euro-high_part_003/dump-105-merged.parquet",
+        "last_file": "/detokenized_output/fineweb-2-quality_33-filterrobots-merge_euro-high_part_003/dump-106-merged.parquet"
       },
       "error": "Validation failed: Document count mismatch detected"
     },
@@ -240,7 +240,7 @@
         "index_to_raw_ratio": 0.0011549317121156662
       },
       "configuration": {
-        "index_name": "swissai-fineweb-2-quality_33-filterrobots-merge_euro-high_part_006",
+        "index_name": "fineweb-2-quality_33-filterrobots-merge_euro-high_part_006",
         "file_start_range": 10,
         "file_end_range": 12,
         "max_chunk_bytes": 100,
@@ -249,10 +249,10 @@
         "batch_size": 10000
       },
       "file_paths": {
-        "data_directory": "/capstor/scratch/cscs/inesaltemir/detokenized_output/swissai-fineweb-2-quality_33-filterrobots-merge_euro-high_part_*",
-        "es_data_directory": "/iopsstor/scratch/cscs/inesaltemir/es-data-septemberv1-swissai-fineweb-2-quality_33-filterrobots-merge_euro-high_part_006-927562",
-        "first_file": "/capstor/scratch/cscs/inesaltemir/detokenized_output/swissai-fineweb-2-quality_33-filterrobots-merge_euro-high_part_003/dump-107-merged.parquet",
-        "last_file": "/capstor/scratch/cscs/inesaltemir/detokenized_output/swissai-fineweb-2-quality_33-filterrobots-merge_euro-high_part_004/dump-108-merged.parquet"
+        "data_directory": "/detokenized_output/fineweb-2-quality_33-filterrobots-merge_euro-high_part_*",
+        "es_data_directory": "/es-data-septemberv1-fineweb-2-quality_33-filterrobots-merge_euro-high_part_006-927562",
+        "first_file": "/detokenized_output/fineweb-2-quality_33-filterrobots-merge_euro-high_part_003/dump-107-merged.parquet",
+        "last_file": "/detokenized_output/fineweb-2-quality_33-filterrobots-merge_euro-high_part_004/dump-108-merged.parquet"
       },
       "error": "Validation failed: Document count mismatch detected"
     },
@@ -277,7 +277,7 @@
         "index_to_raw_ratio": 0.00104876807284041
       },
       "configuration": {
-        "index_name": "swissai-fineweb-2-quality_33-filterrobots-merge_euro-high_part_007",
+        "index_name": "fineweb-2-quality_33-filterrobots-merge_euro-high_part_007",
         "file_start_range": 12,
         "file_end_range": 14,
         "max_chunk_bytes": 100,
@@ -286,10 +286,10 @@
         "batch_size": 10000
       },
       "file_paths": {
-        "data_directory": "/capstor/scratch/cscs/inesaltemir/detokenized_output/swissai-fineweb-2-quality_33-filterrobots-merge_euro-high_part_*",
-        "es_data_directory": "/iopsstor/scratch/cscs/inesaltemir/es-data-septemberv1-swissai-fineweb-2-quality_33-filterrobots-merge_euro-high_part_007-927563",
-        "first_file": "/capstor/scratch/cscs/inesaltemir/detokenized_output/swissai-fineweb-2-quality_33-filterrobots-merge_euro-high_part_004/dump-109-merged.parquet",
-        "last_file": "/capstor/scratch/cscs/inesaltemir/detokenized_output/swissai-fineweb-2-quality_33-filterrobots-merge_euro-high_part_004/dump-11-merged.parquet"
+        "data_directory": "/detokenized_output/fineweb-2-quality_33-filterrobots-merge_euro-high_part_*",
+        "es_data_directory": "/es-data-septemberv1-fineweb-2-quality_33-filterrobots-merge_euro-high_part_007-927563",
+        "first_file": "/detokenized_output/fineweb-2-quality_33-filterrobots-merge_euro-high_part_004/dump-109-merged.parquet",
+        "last_file": "/detokenized_output/fineweb-2-quality_33-filterrobots-merge_euro-high_part_004/dump-11-merged.parquet"
       },
       "error": "Validation failed: Document count mismatch detected"
     },
@@ -314,7 +314,7 @@
         "index_to_raw_ratio": 0.0010593279033687944
       },
       "configuration": {
-        "index_name": "swissai-fineweb-2-quality_33-filterrobots-merge_euro-high_part_008",
+        "index_name": "fineweb-2-quality_33-filterrobots-merge_euro-high_part_008",
         "file_start_range": 14,
         "file_end_range": 16,
         "max_chunk_bytes": 100,
@@ -323,10 +323,10 @@
         "batch_size": 10000
       },
       "file_paths": {
-        "data_directory": "/capstor/scratch/cscs/inesaltemir/detokenized_output/swissai-fineweb-2-quality_33-filterrobots-merge_euro-high_part_*",
-        "es_data_directory": "/iopsstor/scratch/cscs/inesaltemir/es-data-septemberv1-swissai-fineweb-2-quality_33-filterrobots-merge_euro-high_part_008-927564",
-        "first_file": "/capstor/scratch/cscs/inesaltemir/detokenized_output/swissai-fineweb-2-quality_33-filterrobots-merge_euro-high_part_005/dump-110-merged.parquet",
-        "last_file": "/capstor/scratch/cscs/inesaltemir/detokenized_output/swissai-fineweb-2-quality_33-filterrobots-merge_euro-high_part_005/dump-111-merged.parquet"
+        "data_directory": "/detokenized_output/fineweb-2-quality_33-filterrobots-merge_euro-high_part_*",
+        "es_data_directory": "/es-data-septemberv1-fineweb-2-quality_33-filterrobots-merge_euro-high_part_008-927564",
+        "first_file": "/detokenized_output/fineweb-2-quality_33-filterrobots-merge_euro-high_part_005/dump-110-merged.parquet",
+        "last_file": "/detokenized_output/fineweb-2-quality_33-filterrobots-merge_euro-high_part_005/dump-111-merged.parquet"
       },
       "error": "Validation failed: Document count mismatch detected"
     },
@@ -351,7 +351,7 @@
         "index_to_raw_ratio": 0.0010537987540628385
       },
       "configuration": {
-        "index_name": "swissai-fineweb-2-quality_33-filterrobots-merge_euro-high_part_009",
+        "index_name": "fineweb-2-quality_33-filterrobots-merge_euro-high_part_009",
         "file_start_range": 16,
         "file_end_range": 18,
         "max_chunk_bytes": 100,
@@ -360,10 +360,10 @@
         "batch_size": 10000
       },
       "file_paths": {
-        "data_directory": "/capstor/scratch/cscs/inesaltemir/detokenized_output/swissai-fineweb-2-quality_33-filterrobots-merge_euro-high_part_*",
-        "es_data_directory": "/iopsstor/scratch/cscs/inesaltemir/es-data-septemberv1-swissai-fineweb-2-quality_33-filterrobots-merge_euro-high_part_009-927565",
-        "first_file": "/capstor/scratch/cscs/inesaltemir/detokenized_output/swissai-fineweb-2-quality_33-filterrobots-merge_euro-high_part_005/dump-112-merged.parquet",
-        "last_file": "/capstor/scratch/cscs/inesaltemir/detokenized_output/swissai-fineweb-2-quality_33-filterrobots-merge_euro-high_part_005/dump-113-merged.parquet"
+        "data_directory": "/detokenized_output/fineweb-2-quality_33-filterrobots-merge_euro-high_part_*",
+        "es_data_directory": "/es-data-septemberv1-fineweb-2-quality_33-filterrobots-merge_euro-high_part_009-927565",
+        "first_file": "/detokenized_output/fineweb-2-quality_33-filterrobots-merge_euro-high_part_005/dump-112-merged.parquet",
+        "last_file": "/detokenized_output/fineweb-2-quality_33-filterrobots-merge_euro-high_part_005/dump-113-merged.parquet"
       },
       "error": "Validation failed: Document count mismatch detected"
     },
@@ -388,7 +388,7 @@
         "index_to_raw_ratio": 0.0010546193280977314
       },
       "configuration": {
-        "index_name": "swissai-fineweb-2-quality_33-filterrobots-merge_euro-high_part_010",
+        "index_name": "fineweb-2-quality_33-filterrobots-merge_euro-high_part_010",
         "file_start_range": 18,
         "file_end_range": 20,
         "max_chunk_bytes": 100,
@@ -397,10 +397,10 @@
         "batch_size": 10000
       },
       "file_paths": {
-        "data_directory": "/capstor/scratch/cscs/inesaltemir/detokenized_output/swissai-fineweb-2-quality_33-filterrobots-merge_euro-high_part_*",
-        "es_data_directory": "/iopsstor/scratch/cscs/inesaltemir/es-data-septemberv1-swissai-fineweb-2-quality_33-filterrobots-merge_euro-high_part_010-927566",
-        "first_file": "/capstor/scratch/cscs/inesaltemir/detokenized_output/swissai-fineweb-2-quality_33-filterrobots-merge_euro-high_part_006/dump-114-merged.parquet",
-        "last_file": "/capstor/scratch/cscs/inesaltemir/detokenized_output/swissai-fineweb-2-quality_33-filterrobots-merge_euro-high_part_006/dump-115-merged.parquet"
+        "data_directory": "/detokenized_output/fineweb-2-quality_33-filterrobots-merge_euro-high_part_*",
+        "es_data_directory": "/es-data-septemberv1-fineweb-2-quality_33-filterrobots-merge_euro-high_part_010-927566",
+        "first_file": "/detokenized_output/fineweb-2-quality_33-filterrobots-merge_euro-high_part_006/dump-114-merged.parquet",
+        "last_file": "/detokenized_output/fineweb-2-quality_33-filterrobots-merge_euro-high_part_006/dump-115-merged.parquet"
       },
       "error": "Validation failed: Document count mismatch detected"
     },
@@ -425,7 +425,7 @@
         "index_to_raw_ratio": 0.0010447024974472431
       },
       "configuration": {
-        "index_name": "swissai-fineweb-2-quality_33-filterrobots-merge_euro-high_part_011",
+        "index_name": "fineweb-2-quality_33-filterrobots-merge_euro-high_part_011",
         "file_start_range": 20,
         "file_end_range": 22,
         "max_chunk_bytes": 100,
@@ -434,10 +434,10 @@
         "batch_size": 10000
       },
       "file_paths": {
-        "data_directory": "/capstor/scratch/cscs/inesaltemir/detokenized_output/swissai-fineweb-2-quality_33-filterrobots-merge_euro-high_part_*",
-        "es_data_directory": "/iopsstor/scratch/cscs/inesaltemir/es-data-septemberv1-swissai-fineweb-2-quality_33-filterrobots-merge_euro-high_part_011-927567",
-        "first_file": "/capstor/scratch/cscs/inesaltemir/detokenized_output/swissai-fineweb-2-quality_33-filterrobots-merge_euro-high_part_006/dump-116-merged.parquet",
-        "last_file": "/capstor/scratch/cscs/inesaltemir/detokenized_output/swissai-fineweb-2-quality_33-filterrobots-merge_euro-high_part_006/dump-117-merged.parquet"
+        "data_directory": "/detokenized_output/fineweb-2-quality_33-filterrobots-merge_euro-high_part_*",
+        "es_data_directory": "/es-data-septemberv1-fineweb-2-quality_33-filterrobots-merge_euro-high_part_011-927567",
+        "first_file": "/detokenized_output/fineweb-2-quality_33-filterrobots-merge_euro-high_part_006/dump-116-merged.parquet",
+        "last_file": "/detokenized_output/fineweb-2-quality_33-filterrobots-merge_euro-high_part_006/dump-117-merged.parquet"
       },
       "error": "Validation failed: Document count mismatch detected"
     },
@@ -462,7 +462,7 @@
         "index_to_raw_ratio": 0.00107919703648743
       },
       "configuration": {
-        "index_name": "swissai-fineweb-2-quality_33-filterrobots-merge_euro-high_part_012",
+        "index_name": "fineweb-2-quality_33-filterrobots-merge_euro-high_part_012",
         "file_start_range": 22,
         "file_end_range": 24,
         "max_chunk_bytes": 100,
@@ -471,10 +471,10 @@
         "batch_size": 10000
       },
       "file_paths": {
-        "data_directory": "/capstor/scratch/cscs/inesaltemir/detokenized_output/swissai-fineweb-2-quality_33-filterrobots-merge_euro-high_part_*",
-        "es_data_directory": "/iopsstor/scratch/cscs/inesaltemir/es-data-septemberv1-swissai-fineweb-2-quality_33-filterrobots-merge_euro-high_part_012-927568",
-        "first_file": "/capstor/scratch/cscs/inesaltemir/detokenized_output/swissai-fineweb-2-quality_33-filterrobots-merge_euro-high_part_007/dump-118-merged.parquet",
-        "last_file": "/capstor/scratch/cscs/inesaltemir/detokenized_output/swissai-fineweb-2-quality_33-filterrobots-merge_euro-high_part_007/dump-119-merged.parquet"
+        "data_directory": "/detokenized_output/fineweb-2-quality_33-filterrobots-merge_euro-high_part_*",
+        "es_data_directory": "/es-data-septemberv1-fineweb-2-quality_33-filterrobots-merge_euro-high_part_012-927568",
+        "first_file": "/detokenized_output/fineweb-2-quality_33-filterrobots-merge_euro-high_part_007/dump-118-merged.parquet",
+        "last_file": "/detokenized_output/fineweb-2-quality_33-filterrobots-merge_euro-high_part_007/dump-119-merged.parquet"
       },
       "error": "Validation failed: Document count mismatch detected"
     },
@@ -499,7 +499,7 @@
         "index_to_raw_ratio": 0.0011695855648746968
       },
       "configuration": {
-        "index_name": "swissai-fineweb-2-quality_33-filterrobots-merge_euro-high_part_013",
+        "index_name": "fineweb-2-quality_33-filterrobots-merge_euro-high_part_013",
         "file_start_range": 24,
         "file_end_range": 26,
         "max_chunk_bytes": 100,
@@ -508,10 +508,10 @@
         "batch_size": 10000
       },
       "file_paths": {
-        "data_directory": "/capstor/scratch/cscs/inesaltemir/detokenized_output/swissai-fineweb-2-quality_33-filterrobots-merge_euro-high_part_*",
-        "es_data_directory": "/iopsstor/scratch/cscs/inesaltemir/es-data-septemberv1-swissai-fineweb-2-quality_33-filterrobots-merge_euro-high_part_013-927569",
-        "first_file": "/capstor/scratch/cscs/inesaltemir/detokenized_output/swissai-fineweb-2-quality_33-filterrobots-merge_euro-high_part_007/dump-12-merged.parquet",
-        "last_file": "/capstor/scratch/cscs/inesaltemir/detokenized_output/swissai-fineweb-2-quality_33-filterrobots-merge_euro-high_part_007/dump-120-merged.parquet"
+        "data_directory": "/detokenized_output/fineweb-2-quality_33-filterrobots-merge_euro-high_part_*",
+        "es_data_directory": "/es-data-septemberv1-fineweb-2-quality_33-filterrobots-merge_euro-high_part_013-927569",
+        "first_file": "/detokenized_output/fineweb-2-quality_33-filterrobots-merge_euro-high_part_007/dump-12-merged.parquet",
+        "last_file": "/detokenized_output/fineweb-2-quality_33-filterrobots-merge_euro-high_part_007/dump-120-merged.parquet"
       },
       "error": "Validation failed: Document count mismatch detected"
     },
@@ -536,7 +536,7 @@
         "index_to_raw_ratio": 0.001084083734556686
       },
       "configuration": {
-        "index_name": "swissai-fineweb-2-quality_33-filterrobots-merge_euro-high_part_014",
+        "index_name": "fineweb-2-quality_33-filterrobots-merge_euro-high_part_014",
         "file_start_range": 26,
         "file_end_range": 28,
         "max_chunk_bytes": 100,
@@ -545,10 +545,10 @@
         "batch_size": 10000
       },
       "file_paths": {
-        "data_directory": "/capstor/scratch/cscs/inesaltemir/detokenized_output/swissai-fineweb-2-quality_33-filterrobots-merge_euro-high_part_*",
-        "es_data_directory": "/iopsstor/scratch/cscs/inesaltemir/es-data-septemberv1-swissai-fineweb-2-quality_33-filterrobots-merge_euro-high_part_014-927570",
-        "first_file": "/capstor/scratch/cscs/inesaltemir/detokenized_output/swissai-fineweb-2-quality_33-filterrobots-merge_euro-high_part_008/dump-121-merged.parquet",
-        "last_file": "/capstor/scratch/cscs/inesaltemir/detokenized_output/swissai-fineweb-2-quality_33-filterrobots-merge_euro-high_part_008/dump-122-merged.parquet"
+        "data_directory": "/detokenized_output/fineweb-2-quality_33-filterrobots-merge_euro-high_part_*",
+        "es_data_directory": "/es-data-septemberv1-fineweb-2-quality_33-filterrobots-merge_euro-high_part_014-927570",
+        "first_file": "/detokenized_output/fineweb-2-quality_33-filterrobots-merge_euro-high_part_008/dump-121-merged.parquet",
+        "last_file": "/detokenized_output/fineweb-2-quality_33-filterrobots-merge_euro-high_part_008/dump-122-merged.parquet"
       },
       "error": "Validation failed: Document count mismatch detected"
     },
@@ -573,7 +573,7 @@
         "index_to_raw_ratio": 0.001147398130282984
       },
       "configuration": {
-        "index_name": "swissai-fineweb-2-quality_33-filterrobots-merge_euro-high_part_015",
+        "index_name": "fineweb-2-quality_33-filterrobots-merge_euro-high_part_015",
         "file_start_range": 28,
         "file_end_range": 30,
         "max_chunk_bytes": 100,
@@ -582,10 +582,10 @@
         "batch_size": 10000
       },
       "file_paths": {
-        "data_directory": "/capstor/scratch/cscs/inesaltemir/detokenized_output/swissai-fineweb-2-quality_33-filterrobots-merge_euro-high_part_*",
-        "es_data_directory": "/iopsstor/scratch/cscs/inesaltemir/es-data-septemberv1-swissai-fineweb-2-quality_33-filterrobots-merge_euro-high_part_015-927571",
-        "first_file": "/capstor/scratch/cscs/inesaltemir/detokenized_output/swissai-fineweb-2-quality_33-filterrobots-merge_euro-high_part_008/dump-123-merged.parquet",
-        "last_file": "/capstor/scratch/cscs/inesaltemir/detokenized_output/swissai-fineweb-2-quality_33-filterrobots-merge_euro-high_part_009/dump-124-merged.parquet"
+        "data_directory": "/detokenized_output/fineweb-2-quality_33-filterrobots-merge_euro-high_part_*",
+        "es_data_directory": "/es-data-septemberv1-fineweb-2-quality_33-filterrobots-merge_euro-high_part_015-927571",
+        "first_file": "/detokenized_output/fineweb-2-quality_33-filterrobots-merge_euro-high_part_008/dump-123-merged.parquet",
+        "last_file": "/detokenized_output/fineweb-2-quality_33-filterrobots-merge_euro-high_part_009/dump-124-merged.parquet"
       },
       "error": "Validation failed: Document count mismatch detected"
     },
@@ -610,7 +610,7 @@
         "index_to_raw_ratio": 0.0010775741544380814
       },
       "configuration": {
-        "index_name": "swissai-fineweb-2-quality_33-filterrobots-merge_euro-high_part_016",
+        "index_name": "fineweb-2-quality_33-filterrobots-merge_euro-high_part_016",
         "file_start_range": 30,
         "file_end_range": 32,
         "max_chunk_bytes": 100,
@@ -619,10 +619,10 @@
         "batch_size": 10000
       },
       "file_paths": {
-        "data_directory": "/capstor/scratch/cscs/inesaltemir/detokenized_output/swissai-fineweb-2-quality_33-filterrobots-merge_euro-high_part_*",
-        "es_data_directory": "/iopsstor/scratch/cscs/inesaltemir/es-data-septemberv1-swissai-fineweb-2-quality_33-filterrobots-merge_euro-high_part_016-927572",
-        "first_file": "/capstor/scratch/cscs/inesaltemir/detokenized_output/swissai-fineweb-2-quality_33-filterrobots-merge_euro-high_part_009/dump-125-merged.parquet",
-        "last_file": "/capstor/scratch/cscs/inesaltemir/detokenized_output/swissai-fineweb-2-quality_33-filterrobots-merge_euro-high_part_009/dump-126-merged.parquet"
+        "data_directory": "/detokenized_output/fineweb-2-quality_33-filterrobots-merge_euro-high_part_*",
+        "es_data_directory": "/es-data-septemberv1-fineweb-2-quality_33-filterrobots-merge_euro-high_part_016-927572",
+        "first_file": "/detokenized_output/fineweb-2-quality_33-filterrobots-merge_euro-high_part_009/dump-125-merged.parquet",
+        "last_file": "/detokenized_output/fineweb-2-quality_33-filterrobots-merge_euro-high_part_009/dump-126-merged.parquet"
       },
       "error": "Validation failed: Document count mismatch detected"
     },
@@ -647,7 +647,7 @@
         "index_to_raw_ratio": 0.0011356818656093489
       },
       "configuration": {
-        "index_name": "swissai-fineweb-2-quality_33-filterrobots-merge_euro-high_part_017",
+        "index_name": "fineweb-2-quality_33-filterrobots-merge_euro-high_part_017",
         "file_start_range": 32,
         "file_end_range": 34,
         "max_chunk_bytes": 100,
@@ -656,10 +656,10 @@
         "batch_size": 10000
       },
       "file_paths": {
-        "data_directory": "/capstor/scratch/cscs/inesaltemir/detokenized_output/swissai-fineweb-2-quality_33-filterrobots-merge_euro-high_part_*",
-        "es_data_directory": "/iopsstor/scratch/cscs/inesaltemir/es-data-septemberv1-swissai-fineweb-2-quality_33-filterrobots-merge_euro-high_part_017-927573",
-        "first_file": "/capstor/scratch/cscs/inesaltemir/detokenized_output/swissai-fineweb-2-quality_33-filterrobots-merge_euro-high_part_009/dump-127-merged.parquet",
-        "last_file": "/capstor/scratch/cscs/inesaltemir/detokenized_output/swissai-fineweb-2-quality_33-filterrobots-merge_euro-high_part_010/dump-128-merged.parquet"
+        "data_directory": "/detokenized_output/fineweb-2-quality_33-filterrobots-merge_euro-high_part_*",
+        "es_data_directory": "/es-data-septemberv1-fineweb-2-quality_33-filterrobots-merge_euro-high_part_017-927573",
+        "first_file": "/detokenized_output/fineweb-2-quality_33-filterrobots-merge_euro-high_part_009/dump-127-merged.parquet",
+        "last_file": "/detokenized_output/fineweb-2-quality_33-filterrobots-merge_euro-high_part_010/dump-128-merged.parquet"
       },
       "error": "Validation failed: Document count mismatch detected"
     },
@@ -684,7 +684,7 @@
         "index_to_raw_ratio": 0.0010823299716428833
       },
       "configuration": {
-        "index_name": "swissai-fineweb-2-quality_33-filterrobots-merge_euro-high_part_018",
+        "index_name": "fineweb-2-quality_33-filterrobots-merge_euro-high_part_018",
         "file_start_range": 34,
         "file_end_range": 36,
         "max_chunk_bytes": 100,
@@ -693,10 +693,10 @@
         "batch_size": 10000
       },
       "file_paths": {
-        "data_directory": "/capstor/scratch/cscs/inesaltemir/detokenized_output/swissai-fineweb-2-quality_33-filterrobots-merge_euro-high_part_*",
-        "es_data_directory": "/iopsstor/scratch/cscs/inesaltemir/es-data-septemberv1-swissai-fineweb-2-quality_33-filterrobots-merge_euro-high_part_018-927574",
-        "first_file": "/capstor/scratch/cscs/inesaltemir/detokenized_output/swissai-fineweb-2-quality_33-filterrobots-merge_euro-high_part_010/dump-129-merged.parquet",
-        "last_file": "/capstor/scratch/cscs/inesaltemir/detokenized_output/swissai-fineweb-2-quality_33-filterrobots-merge_euro-high_part_010/dump-13-merged.parquet"
+        "data_directory": "/detokenized_output/fineweb-2-quality_33-filterrobots-merge_euro-high_part_*",
+        "es_data_directory": "/es-data-septemberv1-fineweb-2-quality_33-filterrobots-merge_euro-high_part_018-927574",
+        "first_file": "/detokenized_output/fineweb-2-quality_33-filterrobots-merge_euro-high_part_010/dump-129-merged.parquet",
+        "last_file": "/detokenized_output/fineweb-2-quality_33-filterrobots-merge_euro-high_part_010/dump-13-merged.parquet"
       },
       "error": "Validation failed: Document count mismatch detected"
     },
@@ -721,7 +721,7 @@
         "index_to_raw_ratio": 0.0010475325593251761
       },
       "configuration": {
-        "index_name": "swissai-fineweb-2-quality_33-filterrobots-merge_euro-high_part_019",
+        "index_name": "fineweb-2-quality_33-filterrobots-merge_euro-high_part_019",
         "file_start_range": 36,
         "file_end_range": 38,
         "max_chunk_bytes": 100,
@@ -730,10 +730,10 @@
         "batch_size": 10000
       },
       "file_paths": {
-        "data_directory": "/capstor/scratch/cscs/inesaltemir/detokenized_output/swissai-fineweb-2-quality_33-filterrobots-merge_euro-high_part_*",
-        "es_data_directory": "/iopsstor/scratch/cscs/inesaltemir/es-data-septemberv1-swissai-fineweb-2-quality_33-filterrobots-merge_euro-high_part_019-927575",
-        "first_file": "/capstor/scratch/cscs/inesaltemir/detokenized_output/swissai-fineweb-2-quality_33-filterrobots-merge_euro-high_part_010/dump-130-merged.parquet",
-        "last_file": "/capstor/scratch/cscs/inesaltemir/detokenized_output/swissai-fineweb-2-quality_33-filterrobots-merge_euro-high_part_011/dump-131-merged.parquet"
+        "data_directory": "/detokenized_output/fineweb-2-quality_33-filterrobots-merge_euro-high_part_*",
+        "es_data_directory": "/es-data-septemberv1-fineweb-2-quality_33-filterrobots-merge_euro-high_part_019-927575",
+        "first_file": "/detokenized_output/fineweb-2-quality_33-filterrobots-merge_euro-high_part_010/dump-130-merged.parquet",
+        "last_file": "/detokenized_output/fineweb-2-quality_33-filterrobots-merge_euro-high_part_011/dump-131-merged.parquet"
       },
       "error": "Validation failed: Document count mismatch detected"
     },
@@ -758,7 +758,7 @@
         "index_to_raw_ratio": 0.0010378770846958796
       },
       "configuration": {
-        "index_name": "swissai-fineweb-2-quality_33-filterrobots-merge_euro-high_part_020",
+        "index_name": "fineweb-2-quality_33-filterrobots-merge_euro-high_part_020",
         "file_start_range": 38,
         "file_end_range": 40,
         "max_chunk_bytes": 100,
@@ -767,10 +767,10 @@
         "batch_size": 10000
       },
       "file_paths": {
-        "data_directory": "/capstor/scratch/cscs/inesaltemir/detokenized_output/swissai-fineweb-2-quality_33-filterrobots-merge_euro-high_part_*",
-        "es_data_directory": "/iopsstor/scratch/cscs/inesaltemir/es-data-septemberv1-swissai-fineweb-2-quality_33-filterrobots-merge_euro-high_part_020-927576",
-        "first_file": "/capstor/scratch/cscs/inesaltemir/detokenized_output/swissai-fineweb-2-quality_33-filterrobots-merge_euro-high_part_011/dump-132-merged.parquet",
-        "last_file": "/capstor/scratch/cscs/inesaltemir/detokenized_output/swissai-fineweb-2-quality_33-filterrobots-merge_euro-high_part_011/dump-133-merged.parquet"
+        "data_directory": "/detokenized_output/fineweb-2-quality_33-filterrobots-merge_euro-high_part_*",
+        "es_data_directory": "/es-data-septemberv1-fineweb-2-quality_33-filterrobots-merge_euro-high_part_020-927576",
+        "first_file": "/detokenized_output/fineweb-2-quality_33-filterrobots-merge_euro-high_part_011/dump-132-merged.parquet",
+        "last_file": "/detokenized_output/fineweb-2-quality_33-filterrobots-merge_euro-high_part_011/dump-133-merged.parquet"
       },
       "error": "Validation failed: Document count mismatch detected"
     },
@@ -795,7 +795,7 @@
         "index_to_raw_ratio": 0.0011217182185374152
       },
       "configuration": {
-        "index_name": "swissai-fineweb-2-quality_33-filterrobots-merge_euro-high_part_021",
+        "index_name": "fineweb-2-quality_33-filterrobots-merge_euro-high_part_021",
         "file_start_range": 40,
         "file_end_range": 42,
         "max_chunk_bytes": 100,
@@ -804,10 +804,10 @@
         "batch_size": 10000
       },
       "file_paths": {
-        "data_directory": "/capstor/scratch/cscs/inesaltemir/detokenized_output/swissai-fineweb-2-quality_33-filterrobots-merge_euro-high_part_*",
-        "es_data_directory": "/iopsstor/scratch/cscs/inesaltemir/es-data-septemberv1-swissai-fineweb-2-quality_33-filterrobots-merge_euro-high_part_021-927577",
-        "first_file": "/capstor/scratch/cscs/inesaltemir/detokenized_output/swissai-fineweb-2-quality_33-filterrobots-merge_euro-high_part_012/dump-134-merged.parquet",
-        "last_file": "/capstor/scratch/cscs/inesaltemir/detokenized_output/swissai-fineweb-2-quality_33-filterrobots-merge_euro-high_part_012/dump-135-merged.parquet"
+        "data_directory": "/detokenized_output/fineweb-2-quality_33-filterrobots-merge_euro-high_part_*",
+        "es_data_directory": "/es-data-septemberv1-fineweb-2-quality_33-filterrobots-merge_euro-high_part_021-927577",
+        "first_file": "/detokenized_output/fineweb-2-quality_33-filterrobots-merge_euro-high_part_012/dump-134-merged.parquet",
+        "last_file": "/detokenized_output/fineweb-2-quality_33-filterrobots-merge_euro-high_part_012/dump-135-merged.parquet"
       },
       "error": "Validation failed: Document count mismatch detected"
     },
@@ -832,7 +832,7 @@
         "index_to_raw_ratio": 0.0010645859906462584
       },
       "configuration": {
-        "index_name": "swissai-fineweb-2-quality_33-filterrobots-merge_euro-high_part_022",
+        "index_name": "fineweb-2-quality_33-filterrobots-merge_euro-high_part_022",
         "file_start_range": 42,
         "file_end_range": 44,
         "max_chunk_bytes": 100,
@@ -841,10 +841,10 @@
         "batch_size": 10000
       },
       "file_paths": {
-        "data_directory": "/capstor/scratch/cscs/inesaltemir/detokenized_output/swissai-fineweb-2-quality_33-filterrobots-merge_euro-high_part_*",
-        "es_data_directory": "/iopsstor/scratch/cscs/inesaltemir/es-data-septemberv1-swissai-fineweb-2-quality_33-filterrobots-merge_euro-high_part_022-927578",
-        "first_file": "/capstor/scratch/cscs/inesaltemir/detokenized_output/swissai-fineweb-2-quality_33-filterrobots-merge_euro-high_part_012/dump-136-merged.parquet",
-        "last_file": "/capstor/scratch/cscs/inesaltemir/detokenized_output/swissai-fineweb-2-quality_33-filterrobots-merge_euro-high_part_012/dump-137-merged.parquet"
+        "data_directory": "/detokenized_output/fineweb-2-quality_33-filterrobots-merge_euro-high_part_*",
+        "es_data_directory": "/es-data-septemberv1-fineweb-2-quality_33-filterrobots-merge_euro-high_part_022-927578",
+        "first_file": "/detokenized_output/fineweb-2-quality_33-filterrobots-merge_euro-high_part_012/dump-136-merged.parquet",
+        "last_file": "/detokenized_output/fineweb-2-quality_33-filterrobots-merge_euro-high_part_012/dump-137-merged.parquet"
       },
       "error": "Validation failed: Document count mismatch detected"
     },
@@ -869,7 +869,7 @@
         "index_to_raw_ratio": 0.001027905000900252
       },
       "configuration": {
-        "index_name": "swissai-fineweb-2-quality_33-filterrobots-merge_euro-high_part_023",
+        "index_name": "fineweb-2-quality_33-filterrobots-merge_euro-high_part_023",
         "file_start_range": 44,
         "file_end_range": 46,
         "max_chunk_bytes": 100,
@@ -878,10 +878,10 @@
         "batch_size": 10000
       },
       "file_paths": {
-        "data_directory": "/capstor/scratch/cscs/inesaltemir/detokenized_output/swissai-fineweb-2-quality_33-filterrobots-merge_euro-high_part_*",
-        "es_data_directory": "/iopsstor/scratch/cscs/inesaltemir/es-data-septemberv1-swissai-fineweb-2-quality_33-filterrobots-merge_euro-high_part_023-927579",
-        "first_file": "/capstor/scratch/cscs/inesaltemir/detokenized_output/swissai-fineweb-2-quality_33-filterrobots-merge_euro-high_part_013/dump-138-merged.parquet",
-        "last_file": "/capstor/scratch/cscs/inesaltemir/detokenized_output/swissai-fineweb-2-quality_33-filterrobots-merge_euro-high_part_013/dump-139-merged.parquet"
+        "data_directory": "/detokenized_output/fineweb-2-quality_33-filterrobots-merge_euro-high_part_*",
+        "es_data_directory": "/es-data-septemberv1-fineweb-2-quality_33-filterrobots-merge_euro-high_part_023-927579",
+        "first_file": "/detokenized_output/fineweb-2-quality_33-filterrobots-merge_euro-high_part_013/dump-138-merged.parquet",
+        "last_file": "/detokenized_output/fineweb-2-quality_33-filterrobots-merge_euro-high_part_013/dump-139-merged.parquet"
       },
       "error": "Validation failed: Document count mismatch detected"
     },
@@ -906,7 +906,7 @@
         "index_to_raw_ratio": 0.0011545391506002183
       },
       "configuration": {
-        "index_name": "swissai-fineweb-2-quality_33-filterrobots-merge_euro-high_part_024",
+        "index_name": "fineweb-2-quality_33-filterrobots-merge_euro-high_part_024",
         "file_start_range": 46,
         "file_end_range": 48,
         "max_chunk_bytes": 100,
@@ -915,10 +915,10 @@
         "batch_size": 10000
       },
       "file_paths": {
-        "data_directory": "/capstor/scratch/cscs/inesaltemir/detokenized_output/swissai-fineweb-2-quality_33-filterrobots-merge_euro-high_part_*",
-        "es_data_directory": "/iopsstor/scratch/cscs/inesaltemir/es-data-septemberv1-swissai-fineweb-2-quality_33-filterrobots-merge_euro-high_part_024-927580",
-        "first_file": "/capstor/scratch/cscs/inesaltemir/detokenized_output/swissai-fineweb-2-quality_33-filterrobots-merge_euro-high_part_013/dump-14-merged.parquet",
-        "last_file": "/capstor/scratch/cscs/inesaltemir/detokenized_output/swissai-fineweb-2-quality_33-filterrobots-merge_euro-high_part_013/dump-140-merged.parquet"
+        "data_directory": "/detokenized_output/fineweb-2-quality_33-filterrobots-merge_euro-high_part_*",
+        "es_data_directory": "/es-data-septemberv1-fineweb-2-quality_33-filterrobots-merge_euro-high_part_024-927580",
+        "first_file": "/detokenized_output/fineweb-2-quality_33-filterrobots-merge_euro-high_part_013/dump-14-merged.parquet",
+        "last_file": "/detokenized_output/fineweb-2-quality_33-filterrobots-merge_euro-high_part_013/dump-140-merged.parquet"
       },
       "error": "Validation failed: Document count mismatch detected"
     },
@@ -943,7 +943,7 @@
         "index_to_raw_ratio": 0.0011273338681175595
       },
       "configuration": {
-        "index_name": "swissai-fineweb-2-quality_33-filterrobots-merge_euro-high_part_025",
+        "index_name": "fineweb-2-quality_33-filterrobots-merge_euro-high_part_025",
         "file_start_range": 48,
         "file_end_range": 50,
         "max_chunk_bytes": 100,
@@ -952,10 +952,10 @@
         "batch_size": 10000
       },
       "file_paths": {
-        "data_directory": "/capstor/scratch/cscs/inesaltemir/detokenized_output/swissai-fineweb-2-quality_33-filterrobots-merge_euro-high_part_*",
-        "es_data_directory": "/iopsstor/scratch/cscs/inesaltemir/es-data-septemberv1-swissai-fineweb-2-quality_33-filterrobots-merge_euro-high_part_025-927581",
-        "first_file": "/capstor/scratch/cscs/inesaltemir/detokenized_output/swissai-fineweb-2-quality_33-filterrobots-merge_euro-high_part_014/dump-141-merged.parquet",
-        "last_file": "/capstor/scratch/cscs/inesaltemir/detokenized_output/swissai-fineweb-2-quality_33-filterrobots-merge_euro-high_part_014/dump-142-merged.parquet"
+        "data_directory": "/detokenized_output/fineweb-2-quality_33-filterrobots-merge_euro-high_part_*",
+        "es_data_directory": "/es-data-septemberv1-fineweb-2-quality_33-filterrobots-merge_euro-high_part_025-927581",
+        "first_file": "/detokenized_output/fineweb-2-quality_33-filterrobots-merge_euro-high_part_014/dump-141-merged.parquet",
+        "last_file": "/detokenized_output/fineweb-2-quality_33-filterrobots-merge_euro-high_part_014/dump-142-merged.parquet"
       },
       "error": "Validation failed: Document count mismatch detected"
     },
@@ -980,7 +980,7 @@
         "index_to_raw_ratio": 0.001150334192212826
       },
       "configuration": {
-        "index_name": "swissai-fineweb-2-quality_33-filterrobots-merge_euro-high_part_026",
+        "index_name": "fineweb-2-quality_33-filterrobots-merge_euro-high_part_026",
         "file_start_range": 50,
         "file_end_range": 52,
         "max_chunk_bytes": 100,
@@ -989,10 +989,10 @@
         "batch_size": 10000
       },
       "file_paths": {
-        "data_directory": "/capstor/scratch/cscs/inesaltemir/detokenized_output/swissai-fineweb-2-quality_33-filterrobots-merge_euro-high_part_*",
-        "es_data_directory": "/iopsstor/scratch/cscs/inesaltemir/es-data-septemberv1-swissai-fineweb-2-quality_33-filterrobots-merge_euro-high_part_026-927582",
-        "first_file": "/capstor/scratch/cscs/inesaltemir/detokenized_output/swissai-fineweb-2-quality_33-filterrobots-merge_euro-high_part_014/dump-143-merged.parquet",
-        "last_file": "/capstor/scratch/cscs/inesaltemir/detokenized_output/swissai-fineweb-2-quality_33-filterrobots-merge_euro-high_part_014/dump-144-merged.parquet"
+        "data_directory": "/detokenized_output/fineweb-2-quality_33-filterrobots-merge_euro-high_part_*",
+        "es_data_directory": "/es-data-septemberv1-fineweb-2-quality_33-filterrobots-merge_euro-high_part_026-927582",
+        "first_file": "/detokenized_output/fineweb-2-quality_33-filterrobots-merge_euro-high_part_014/dump-143-merged.parquet",
+        "last_file": "/detokenized_output/fineweb-2-quality_33-filterrobots-merge_euro-high_part_014/dump-144-merged.parquet"
       },
       "error": "Validation failed: Document count mismatch detected"
     },
@@ -1017,7 +1017,7 @@
         "index_to_raw_ratio": 0.0011324605855855855
       },
       "configuration": {
-        "index_name": "swissai-fineweb-2-quality_33-filterrobots-merge_euro-high_part_027",
+        "index_name": "fineweb-2-quality_33-filterrobots-merge_euro-high_part_027",
         "file_start_range": 52,
         "file_end_range": 54,
         "max_chunk_bytes": 100,
@@ -1026,10 +1026,10 @@
         "batch_size": 10000
       },
       "file_paths": {
-        "data_directory": "/capstor/scratch/cscs/inesaltemir/detokenized_output/swissai-fineweb-2-quality_33-filterrobots-merge_euro-high_part_*",
-        "es_data_directory": "/iopsstor/scratch/cscs/inesaltemir/es-data-septemberv1-swissai-fineweb-2-quality_33-filterrobots-merge_euro-high_part_027-927583",
-        "first_file": "/capstor/scratch/cscs/inesaltemir/detokenized_output/swissai-fineweb-2-quality_33-filterrobots-merge_euro-high_part_015/dump-145-merged.parquet",
-        "last_file": "/capstor/scratch/cscs/inesaltemir/detokenized_output/swissai-fineweb-2-quality_33-filterrobots-merge_euro-high_part_015/dump-146-merged.parquet"
+        "data_directory": "/detokenized_output/fineweb-2-quality_33-filterrobots-merge_euro-high_part_*",
+        "es_data_directory": "/es-data-septemberv1-fineweb-2-quality_33-filterrobots-merge_euro-high_part_027-927583",
+        "first_file": "/detokenized_output/fineweb-2-quality_33-filterrobots-merge_euro-high_part_015/dump-145-merged.parquet",
+        "last_file": "/detokenized_output/fineweb-2-quality_33-filterrobots-merge_euro-high_part_015/dump-146-merged.parquet"
       },
       "error": "Validation failed: Document count mismatch detected"
     },
@@ -1054,7 +1054,7 @@
         "index_to_raw_ratio": 0.0010660748786843997
       },
       "configuration": {
-        "index_name": "swissai-fineweb-2-quality_33-filterrobots-merge_euro-high_part_028",
+        "index_name": "fineweb-2-quality_33-filterrobots-merge_euro-high_part_028",
         "file_start_range": 54,
         "file_end_range": 56,
         "max_chunk_bytes": 100,
@@ -1063,10 +1063,10 @@
         "batch_size": 10000
       },
       "file_paths": {
-        "data_directory": "/capstor/scratch/cscs/inesaltemir/detokenized_output/swissai-fineweb-2-quality_33-filterrobots-merge_euro-high_part_*",
-        "es_data_directory": "/iopsstor/scratch/cscs/inesaltemir/es-data-septemberv1-swissai-fineweb-2-quality_33-filterrobots-merge_euro-high_part_028-927584",
-        "first_file": "/capstor/scratch/cscs/inesaltemir/detokenized_output/swissai-fineweb-2-quality_33-filterrobots-merge_euro-high_part_015/dump-147-merged.parquet",
-        "last_file": "/capstor/scratch/cscs/inesaltemir/detokenized_output/swissai-fineweb-2-quality_33-filterrobots-merge_euro-high_part_016/dump-148-merged.parquet"
+        "data_directory": "/detokenized_output/fineweb-2-quality_33-filterrobots-merge_euro-high_part_*",
+        "es_data_directory": "/es-data-septemberv1-fineweb-2-quality_33-filterrobots-merge_euro-high_part_028-927584",
+        "first_file": "/detokenized_output/fineweb-2-quality_33-filterrobots-merge_euro-high_part_015/dump-147-merged.parquet",
+        "last_file": "/detokenized_output/fineweb-2-quality_33-filterrobots-merge_euro-high_part_016/dump-148-merged.parquet"
       },
       "error": "Validation failed: Document count mismatch detected"
     },
@@ -1091,7 +1091,7 @@
         "index_to_raw_ratio": 0.0010767798603192704
       },
       "configuration": {
-        "index_name": "swissai-fineweb-2-quality_33-filterrobots-merge_euro-high_part_029",
+        "index_name": "fineweb-2-quality_33-filterrobots-merge_euro-high_part_029",
         "file_start_range": 56,
         "file_end_range": 58,
         "max_chunk_bytes": 100,
@@ -1100,10 +1100,10 @@
         "batch_size": 10000
       },
       "file_paths": {
-        "data_directory": "/capstor/scratch/cscs/inesaltemir/detokenized_output/swissai-fineweb-2-quality_33-filterrobots-merge_euro-high_part_*",
-        "es_data_directory": "/iopsstor/scratch/cscs/inesaltemir/es-data-septemberv1-swissai-fineweb-2-quality_33-filterrobots-merge_euro-high_part_029-927585",
-        "first_file": "/capstor/scratch/cscs/inesaltemir/detokenized_output/swissai-fineweb-2-quality_33-filterrobots-merge_euro-high_part_016/dump-149-merged.parquet",
-        "last_file": "/capstor/scratch/cscs/inesaltemir/detokenized_output/swissai-fineweb-2-quality_33-filterrobots-merge_euro-high_part_016/dump-15-merged.parquet"
+        "data_directory": "/detokenized_output/fineweb-2-quality_33-filterrobots-merge_euro-high_part_*",
+        "es_data_directory": "/es-data-septemberv1-fineweb-2-quality_33-filterrobots-merge_euro-high_part_029-927585",
+        "first_file": "/detokenized_output/fineweb-2-quality_33-filterrobots-merge_euro-high_part_016/dump-149-merged.parquet",
+        "last_file": "/detokenized_output/fineweb-2-quality_33-filterrobots-merge_euro-high_part_016/dump-15-merged.parquet"
       },
       "error": "Validation failed: Document count mismatch detected"
     },
@@ -1128,7 +1128,7 @@
         "index_to_raw_ratio": 0.0010448489477257298
       },
       "configuration": {
-        "index_name": "swissai-fineweb-2-quality_33-filterrobots-merge_euro-high_part_030",
+        "index_name": "fineweb-2-quality_33-filterrobots-merge_euro-high_part_030",
         "file_start_range": 58,
         "file_end_range": 60,
         "max_chunk_bytes": 100,
@@ -1137,10 +1137,10 @@
         "batch_size": 10000
       },
       "file_paths": {
-        "data_directory": "/capstor/scratch/cscs/inesaltemir/detokenized_output/swissai-fineweb-2-quality_33-filterrobots-merge_euro-high_part_*",
-        "es_data_directory": "/iopsstor/scratch/cscs/inesaltemir/es-data-septemberv1-swissai-fineweb-2-quality_33-filterrobots-merge_euro-high_part_030-927586",
-        "first_file": "/capstor/scratch/cscs/inesaltemir/detokenized_output/swissai-fineweb-2-quality_33-filterrobots-merge_euro-high_part_016/dump-150-merged.parquet",
-        "last_file": "/capstor/scratch/cscs/inesaltemir/detokenized_output/swissai-fineweb-2-quality_33-filterrobots-merge_euro-high_part_017/dump-151-merged.parquet"
+        "data_directory": "/detokenized_output/fineweb-2-quality_33-filterrobots-merge_euro-high_part_*",
+        "es_data_directory": "/es-data-septemberv1-fineweb-2-quality_33-filterrobots-merge_euro-high_part_030-927586",
+        "first_file": "/detokenized_output/fineweb-2-quality_33-filterrobots-merge_euro-high_part_016/dump-150-merged.parquet",
+        "last_file": "/detokenized_output/fineweb-2-quality_33-filterrobots-merge_euro-high_part_017/dump-151-merged.parquet"
       },
       "error": "Validation failed: Document count mismatch detected"
     },
@@ -1165,7 +1165,7 @@
         "index_to_raw_ratio": 0.0010218142750373692
       },
       "configuration": {
-        "index_name": "swissai-fineweb-2-quality_33-filterrobots-merge_euro-high_part_031",
+        "index_name": "fineweb-2-quality_33-filterrobots-merge_euro-high_part_031",
         "file_start_range": 60,
         "file_end_range": 62,
         "max_chunk_bytes": 100,
@@ -1174,10 +1174,10 @@
         "batch_size": 10000
       },
       "file_paths": {
-        "data_directory": "/capstor/scratch/cscs/inesaltemir/detokenized_output/swissai-fineweb-2-quality_33-filterrobots-merge_euro-high_part_*",
-        "es_data_directory": "/iopsstor/scratch/cscs/inesaltemir/es-data-septemberv1-swissai-fineweb-2-quality_33-filterrobots-merge_euro-high_part_031-927587",
-        "first_file": "/capstor/scratch/cscs/inesaltemir/detokenized_output/swissai-fineweb-2-quality_33-filterrobots-merge_euro-high_part_017/dump-152-merged.parquet",
-        "last_file": "/capstor/scratch/cscs/inesaltemir/detokenized_output/swissai-fineweb-2-quality_33-filterrobots-merge_euro-high_part_017/dump-153-merged.parquet"
+        "data_directory": "/detokenized_output/fineweb-2-quality_33-filterrobots-merge_euro-high_part_*",
+        "es_data_directory": "/es-data-septemberv1-fineweb-2-quality_33-filterrobots-merge_euro-high_part_031-927587",
+        "first_file": "/detokenized_output/fineweb-2-quality_33-filterrobots-merge_euro-high_part_017/dump-152-merged.parquet",
+        "last_file": "/detokenized_output/fineweb-2-quality_33-filterrobots-merge_euro-high_part_017/dump-153-merged.parquet"
       },
       "error": "Validation failed: Document count mismatch detected"
     },
@@ -1202,7 +1202,7 @@
         "index_to_raw_ratio": 0.0010443574426864707
       },
       "configuration": {
-        "index_name": "swissai-fineweb-2-quality_33-filterrobots-merge_euro-high_part_032",
+        "index_name": "fineweb-2-quality_33-filterrobots-merge_euro-high_part_032",
         "file_start_range": 62,
         "file_end_range": 64,
         "max_chunk_bytes": 100,
@@ -1211,10 +1211,10 @@
         "batch_size": 10000
       },
       "file_paths": {
-        "data_directory": "/capstor/scratch/cscs/inesaltemir/detokenized_output/swissai-fineweb-2-quality_33-filterrobots-merge_euro-high_part_*",
-        "es_data_directory": "/iopsstor/scratch/cscs/inesaltemir/es-data-septemberv1-swissai-fineweb-2-quality_33-filterrobots-merge_euro-high_part_032-927588",
-        "first_file": "/capstor/scratch/cscs/inesaltemir/detokenized_output/swissai-fineweb-2-quality_33-filterrobots-merge_euro-high_part_017/dump-154-merged.parquet",
-        "last_file": "/capstor/scratch/cscs/inesaltemir/detokenized_output/swissai-fineweb-2-quality_33-filterrobots-merge_euro-high_part_018/dump-155-merged.parquet"
+        "data_directory": "/detokenized_output/fineweb-2-quality_33-filterrobots-merge_euro-high_part_*",
+        "es_data_directory": "/es-data-septemberv1-fineweb-2-quality_33-filterrobots-merge_euro-high_part_032-927588",
+        "first_file": "/detokenized_output/fineweb-2-quality_33-filterrobots-merge_euro-high_part_017/dump-154-merged.parquet",
+        "last_file": "/detokenized_output/fineweb-2-quality_33-filterrobots-merge_euro-high_part_018/dump-155-merged.parquet"
       },
       "error": "Validation failed: Document count mismatch detected"
     },
@@ -1239,7 +1239,7 @@
         "index_to_raw_ratio": 0.0012599623378286105
       },
       "configuration": {
-        "index_name": "swissai-fineweb-2-quality_33-filterrobots-merge_euro-high_part_033",
+        "index_name": "fineweb-2-quality_33-filterrobots-merge_euro-high_part_033",
         "file_start_range": 64,
         "file_end_range": 66,
         "max_chunk_bytes": 100,
@@ -1248,10 +1248,10 @@
         "batch_size": 10000
       },
       "file_paths": {
-        "data_directory": "/capstor/scratch/cscs/inesaltemir/detokenized_output/swissai-fineweb-2-quality_33-filterrobots-merge_euro-high_part_*",
-        "es_data_directory": "/iopsstor/scratch/cscs/inesaltemir/es-data-septemberv1-swissai-fineweb-2-quality_33-filterrobots-merge_euro-high_part_033-927589",
-        "first_file": "/capstor/scratch/cscs/inesaltemir/detokenized_output/swissai-fineweb-2-quality_33-filterrobots-merge_euro-high_part_018/dump-156-merged.parquet",
-        "last_file": "/capstor/scratch/cscs/inesaltemir/detokenized_output/swissai-fineweb-2-quality_33-filterrobots-merge_euro-high_part_018/dump-157-merged.parquet"
+        "data_directory": "/detokenized_output/fineweb-2-quality_33-filterrobots-merge_euro-high_part_*",
+        "es_data_directory": "/es-data-septemberv1-fineweb-2-quality_33-filterrobots-merge_euro-high_part_033-927589",
+        "first_file": "/detokenized_output/fineweb-2-quality_33-filterrobots-merge_euro-high_part_018/dump-156-merged.parquet",
+        "last_file": "/detokenized_output/fineweb-2-quality_33-filterrobots-merge_euro-high_part_018/dump-157-merged.parquet"
       },
       "error": "Validation failed: Document count mismatch detected"
     },
@@ -1276,7 +1276,7 @@
         "index_to_raw_ratio": 0.0010707828935437068
       },
       "configuration": {
-        "index_name": "swissai-fineweb-2-quality_33-filterrobots-merge_euro-high_part_034",
+        "index_name": "fineweb-2-quality_33-filterrobots-merge_euro-high_part_034",
         "file_start_range": 66,
         "file_end_range": 68,
         "max_chunk_bytes": 100,
@@ -1285,10 +1285,10 @@
         "batch_size": 10000
       },
       "file_paths": {
-        "data_directory": "/capstor/scratch/cscs/inesaltemir/detokenized_output/swissai-fineweb-2-quality_33-filterrobots-merge_euro-high_part_*",
-        "es_data_directory": "/iopsstor/scratch/cscs/inesaltemir/es-data-septemberv1-swissai-fineweb-2-quality_33-filterrobots-merge_euro-high_part_034-927590",
-        "first_file": "/capstor/scratch/cscs/inesaltemir/detokenized_output/swissai-fineweb-2-quality_33-filterrobots-merge_euro-high_part_019/dump-158-merged.parquet",
-        "last_file": "/capstor/scratch/cscs/inesaltemir/detokenized_output/swissai-fineweb-2-quality_33-filterrobots-merge_euro-high_part_019/dump-159-merged.parquet"
+        "data_directory": "/detokenized_output/fineweb-2-quality_33-filterrobots-merge_euro-high_part_*",
+        "es_data_directory": "/es-data-septemberv1-fineweb-2-quality_33-filterrobots-merge_euro-high_part_034-927590",
+        "first_file": "/detokenized_output/fineweb-2-quality_33-filterrobots-merge_euro-high_part_019/dump-158-merged.parquet",
+        "last_file": "/detokenized_output/fineweb-2-quality_33-filterrobots-merge_euro-high_part_019/dump-159-merged.parquet"
       },
       "error": "Validation failed: Document count mismatch detected"
     },
@@ -1313,7 +1313,7 @@
         "index_to_raw_ratio": 0.0011289782342986084
       },
       "configuration": {
-        "index_name": "swissai-fineweb-2-quality_33-filterrobots-merge_euro-high_part_035",
+        "index_name": "fineweb-2-quality_33-filterrobots-merge_euro-high_part_035",
         "file_start_range": 68,
         "file_end_range": 70,
         "max_chunk_bytes": 100,
@@ -1322,10 +1322,10 @@
         "batch_size": 10000
       },
       "file_paths": {
-        "data_directory": "/capstor/scratch/cscs/inesaltemir/detokenized_output/swissai-fineweb-2-quality_33-filterrobots-merge_euro-high_part_*",
-        "es_data_directory": "/iopsstor/scratch/cscs/inesaltemir/es-data-septemberv1-swissai-fineweb-2-quality_33-filterrobots-merge_euro-high_part_035-927591",
-        "first_file": "/capstor/scratch/cscs/inesaltemir/detokenized_output/swissai-fineweb-2-quality_33-filterrobots-merge_euro-high_part_019/dump-16-merged.parquet",
-        "last_file": "/capstor/scratch/cscs/inesaltemir/detokenized_output/swissai-fineweb-2-quality_33-filterrobots-merge_euro-high_part_019/dump-160-merged.parquet"
+        "data_directory": "/detokenized_output/fineweb-2-quality_33-filterrobots-merge_euro-high_part_*",
+        "es_data_directory": "/es-data-septemberv1-fineweb-2-quality_33-filterrobots-merge_euro-high_part_035-927591",
+        "first_file": "/detokenized_output/fineweb-2-quality_33-filterrobots-merge_euro-high_part_019/dump-16-merged.parquet",
+        "last_file": "/detokenized_output/fineweb-2-quality_33-filterrobots-merge_euro-high_part_019/dump-160-merged.parquet"
       },
       "error": "Validation failed: Document count mismatch detected"
     },
@@ -1350,7 +1350,7 @@
         "index_to_raw_ratio": 0.0010219515328923846
       },
       "configuration": {
-        "index_name": "swissai-fineweb-2-quality_33-filterrobots-merge_euro-high_part_036",
+        "index_name": "fineweb-2-quality_33-filterrobots-merge_euro-high_part_036",
         "file_start_range": 70,
         "file_end_range": 72,
         "max_chunk_bytes": 100,
@@ -1359,10 +1359,10 @@
         "batch_size": 10000
       },
       "file_paths": {
-        "data_directory": "/capstor/scratch/cscs/inesaltemir/detokenized_output/swissai-fineweb-2-quality_33-filterrobots-merge_euro-high_part_*",
-        "es_data_directory": "/iopsstor/scratch/cscs/inesaltemir/es-data-septemberv1-swissai-fineweb-2-quality_33-filterrobots-merge_euro-high_part_036-927592",
-        "first_file": "/capstor/scratch/cscs/inesaltemir/detokenized_output/swissai-fineweb-2-quality_33-filterrobots-merge_euro-high_part_020/dump-161-merged.parquet",
-        "last_file": "/capstor/scratch/cscs/inesaltemir/detokenized_output/swissai-fineweb-2-quality_33-filterrobots-merge_euro-high_part_020/dump-162-merged.parquet"
+        "data_directory": "/detokenized_output/fineweb-2-quality_33-filterrobots-merge_euro-high_part_*",
+        "es_data_directory": "/es-data-septemberv1-fineweb-2-quality_33-filterrobots-merge_euro-high_part_036-927592",
+        "first_file": "/detokenized_output/fineweb-2-quality_33-filterrobots-merge_euro-high_part_020/dump-161-merged.parquet",
+        "last_file": "/detokenized_output/fineweb-2-quality_33-filterrobots-merge_euro-high_part_020/dump-162-merged.parquet"
       },
       "error": "Validation failed: Document count mismatch detected"
     },
@@ -1387,7 +1387,7 @@
         "index_to_raw_ratio": 0.0010529639414163885
       },
       "configuration": {
-        "index_name": "swissai-fineweb-2-quality_33-filterrobots-merge_euro-high_part_037",
+        "index_name": "fineweb-2-quality_33-filterrobots-merge_euro-high_part_037",
         "file_start_range": 72,
         "file_end_range": 74,
         "max_chunk_bytes": 100,
@@ -1396,10 +1396,10 @@
         "batch_size": 10000
       },
       "file_paths": {
-        "data_directory": "/capstor/scratch/cscs/inesaltemir/detokenized_output/swissai-fineweb-2-quality_33-filterrobots-merge_euro-high_part_*",
-        "es_data_directory": "/iopsstor/scratch/cscs/inesaltemir/es-data-septemberv1-swissai-fineweb-2-quality_33-filterrobots-merge_euro-high_part_037-927593",
-        "first_file": "/capstor/scratch/cscs/inesaltemir/detokenized_output/swissai-fineweb-2-quality_33-filterrobots-merge_euro-high_part_020/dump-163-merged.parquet",
-        "last_file": "/capstor/scratch/cscs/inesaltemir/detokenized_output/swissai-fineweb-2-quality_33-filterrobots-merge_euro-high_part_020/dump-164-merged.parquet"
+        "data_directory": "/detokenized_output/fineweb-2-quality_33-filterrobots-merge_euro-high_part_*",
+        "es_data_directory": "/es-data-septemberv1-fineweb-2-quality_33-filterrobots-merge_euro-high_part_037-927593",
+        "first_file": "/detokenized_output/fineweb-2-quality_33-filterrobots-merge_euro-high_part_020/dump-163-merged.parquet",
+        "last_file": "/detokenized_output/fineweb-2-quality_33-filterrobots-merge_euro-high_part_020/dump-164-merged.parquet"
       },
       "error": "Validation failed: Document count mismatch detected"
     },
@@ -1424,7 +1424,7 @@
         "index_to_raw_ratio": 0.0010272972162475183
       },
       "configuration": {
-        "index_name": "swissai-fineweb-2-quality_33-filterrobots-merge_euro-high_part_038",
+        "index_name": "fineweb-2-quality_33-filterrobots-merge_euro-high_part_038",
         "file_start_range": 74,
         "file_end_range": 76,
         "max_chunk_bytes": 100,
@@ -1433,10 +1433,10 @@
         "batch_size": 10000
       },
       "file_paths": {
-        "data_directory": "/capstor/scratch/cscs/inesaltemir/detokenized_output/swissai-fineweb-2-quality_33-filterrobots-merge_euro-high_part_*",
-        "es_data_directory": "/iopsstor/scratch/cscs/inesaltemir/es-data-septemberv1-swissai-fineweb-2-quality_33-filterrobots-merge_euro-high_part_038-927594",
-        "first_file": "/capstor/scratch/cscs/inesaltemir/detokenized_output/swissai-fineweb-2-quality_33-filterrobots-merge_euro-high_part_021/dump-165-merged.parquet",
-        "last_file": "/capstor/scratch/cscs/inesaltemir/detokenized_output/swissai-fineweb-2-quality_33-filterrobots-merge_euro-high_part_021/dump-166-merged.parquet"
+        "data_directory": "/detokenized_output/fineweb-2-quality_33-filterrobots-merge_euro-high_part_*",
+        "es_data_directory": "/es-data-septemberv1-fineweb-2-quality_33-filterrobots-merge_euro-high_part_038-927594",
+        "first_file": "/detokenized_output/fineweb-2-quality_33-filterrobots-merge_euro-high_part_021/dump-165-merged.parquet",
+        "last_file": "/detokenized_output/fineweb-2-quality_33-filterrobots-merge_euro-high_part_021/dump-166-merged.parquet"
       },
       "error": "Validation failed: Document count mismatch detected"
     },
@@ -1461,7 +1461,7 @@
         "index_to_raw_ratio": 0.0010877058024296676
       },
       "configuration": {
-        "index_name": "swissai-fineweb-2-quality_33-filterrobots-merge_euro-high_part_039",
+        "index_name": "fineweb-2-quality_33-filterrobots-merge_euro-high_part_039",
         "file_start_range": 76,
         "file_end_range": 78,
         "max_chunk_bytes": 100,
@@ -1470,10 +1470,10 @@
         "batch_size": 10000
       },
       "file_paths": {
-        "data_directory": "/capstor/scratch/cscs/inesaltemir/detokenized_output/swissai-fineweb-2-quality_33-filterrobots-merge_euro-high_part_*",
-        "es_data_directory": "/iopsstor/scratch/cscs/inesaltemir/es-data-septemberv1-swissai-fineweb-2-quality_33-filterrobots-merge_euro-high_part_039-927595",
-        "first_file": "/capstor/scratch/cscs/inesaltemir/detokenized_output/swissai-fineweb-2-quality_33-filterrobots-merge_euro-high_part_021/dump-167-merged.parquet",
-        "last_file": "/capstor/scratch/cscs/inesaltemir/detokenized_output/swissai-fineweb-2-quality_33-filterrobots-merge_euro-high_part_021/dump-168-merged.parquet"
+        "data_directory": "/detokenized_output/fineweb-2-quality_33-filterrobots-merge_euro-high_part_*",
+        "es_data_directory": "/es-data-septemberv1-fineweb-2-quality_33-filterrobots-merge_euro-high_part_039-927595",
+        "first_file": "/detokenized_output/fineweb-2-quality_33-filterrobots-merge_euro-high_part_021/dump-167-merged.parquet",
+        "last_file": "/detokenized_output/fineweb-2-quality_33-filterrobots-merge_euro-high_part_021/dump-168-merged.parquet"
       },
       "error": "Validation failed: Document count mismatch detected"
     },
@@ -1498,7 +1498,7 @@
         "index_to_raw_ratio": 0.001107800148221344
       },
       "configuration": {
-        "index_name": "swissai-fineweb-2-quality_33-filterrobots-merge_euro-high_part_040",
+        "index_name": "fineweb-2-quality_33-filterrobots-merge_euro-high_part_040",
         "file_start_range": 78,
         "file_end_range": 80,
         "max_chunk_bytes": 100,
@@ -1507,10 +1507,10 @@
         "batch_size": 10000
       },
       "file_paths": {
-        "data_directory": "/capstor/scratch/cscs/inesaltemir/detokenized_output/swissai-fineweb-2-quality_33-filterrobots-merge_euro-high_part_*",
-        "es_data_directory": "/iopsstor/scratch/cscs/inesaltemir/es-data-septemberv1-swissai-fineweb-2-quality_33-filterrobots-merge_euro-high_part_040-927596",
-        "first_file": "/capstor/scratch/cscs/inesaltemir/detokenized_output/swissai-fineweb-2-quality_33-filterrobots-merge_euro-high_part_022/dump-169-merged.parquet",
-        "last_file": "/capstor/scratch/cscs/inesaltemir/detokenized_output/swissai-fineweb-2-quality_33-filterrobots-merge_euro-high_part_022/dump-17-merged.parquet"
+        "data_directory": "/detokenized_output/fineweb-2-quality_33-filterrobots-merge_euro-high_part_*",
+        "es_data_directory": "/es-data-septemberv1-fineweb-2-quality_33-filterrobots-merge_euro-high_part_040-927596",
+        "first_file": "/detokenized_output/fineweb-2-quality_33-filterrobots-merge_euro-high_part_022/dump-169-merged.parquet",
+        "last_file": "/detokenized_output/fineweb-2-quality_33-filterrobots-merge_euro-high_part_022/dump-17-merged.parquet"
       },
       "error": "Validation failed: Document count mismatch detected"
     },
@@ -1535,7 +1535,7 @@
         "index_to_raw_ratio": 0.0010925233071638863
       },
       "configuration": {
-        "index_name": "swissai-fineweb-2-quality_33-filterrobots-merge_euro-high_part_041",
+        "index_name": "fineweb-2-quality_33-filterrobots-merge_euro-high_part_041",
         "file_start_range": 80,
         "file_end_range": 82,
         "max_chunk_bytes": 100,
@@ -1544,10 +1544,10 @@
         "batch_size": 10000
       },
       "file_paths": {
-        "data_directory": "/capstor/scratch/cscs/inesaltemir/detokenized_output/swissai-fineweb-2-quality_33-filterrobots-merge_euro-high_part_*",
-        "es_data_directory": "/iopsstor/scratch/cscs/inesaltemir/es-data-septemberv1-swissai-fineweb-2-quality_33-filterrobots-merge_euro-high_part_041-927597",
-        "first_file": "/capstor/scratch/cscs/inesaltemir/detokenized_output/swissai-fineweb-2-quality_33-filterrobots-merge_euro-high_part_022/dump-170-merged.parquet",
-        "last_file": "/capstor/scratch/cscs/inesaltemir/detokenized_output/swissai-fineweb-2-quality_33-filterrobots-merge_euro-high_part_023/dump-171-merged.parquet"
+        "data_directory": "/detokenized_output/fineweb-2-quality_33-filterrobots-merge_euro-high_part_*",
+        "es_data_directory": "/es-data-septemberv1-fineweb-2-quality_33-filterrobots-merge_euro-high_part_041-927597",
+        "first_file": "/detokenized_output/fineweb-2-quality_33-filterrobots-merge_euro-high_part_022/dump-170-merged.parquet",
+        "last_file": "/detokenized_output/fineweb-2-quality_33-filterrobots-merge_euro-high_part_023/dump-171-merged.parquet"
       },
       "error": "Validation failed: Document count mismatch detected"
     },
@@ -1572,7 +1572,7 @@
         "index_to_raw_ratio": 0.0010870682565789474
       },
       "configuration": {
-        "index_name": "swissai-fineweb-2-quality_33-filterrobots-merge_euro-high_part_042",
+        "index_name": "fineweb-2-quality_33-filterrobots-merge_euro-high_part_042",
         "file_start_range": 82,
         "file_end_range": 84,
         "max_chunk_bytes": 100,
@@ -1581,10 +1581,10 @@
         "batch_size": 10000
       },
       "file_paths": {
-        "data_directory": "/capstor/scratch/cscs/inesaltemir/detokenized_output/swissai-fineweb-2-quality_33-filterrobots-merge_euro-high_part_*",
-        "es_data_directory": "/iopsstor/scratch/cscs/inesaltemir/es-data-septemberv1-swissai-fineweb-2-quality_33-filterrobots-merge_euro-high_part_042-927598",
-        "first_file": "/capstor/scratch/cscs/inesaltemir/detokenized_output/swissai-fineweb-2-quality_33-filterrobots-merge_euro-high_part_023/dump-172-merged.parquet",
-        "last_file": "/capstor/scratch/cscs/inesaltemir/detokenized_output/swissai-fineweb-2-quality_33-filterrobots-merge_euro-high_part_023/dump-173-merged.parquet"
+        "data_directory": "/detokenized_output/fineweb-2-quality_33-filterrobots-merge_euro-high_part_*",
+        "es_data_directory": "/es-data-septemberv1-fineweb-2-quality_33-filterrobots-merge_euro-high_part_042-927598",
+        "first_file": "/detokenized_output/fineweb-2-quality_33-filterrobots-merge_euro-high_part_023/dump-172-merged.parquet",
+        "last_file": "/detokenized_output/fineweb-2-quality_33-filterrobots-merge_euro-high_part_023/dump-173-merged.parquet"
       },
       "error": "Validation failed: Document count mismatch detected"
     },
@@ -1609,7 +1609,7 @@
         "index_to_raw_ratio": 0.0011172224132004127
       },
       "configuration": {
-        "index_name": "swissai-fineweb-2-quality_33-filterrobots-merge_euro-high_part_043",
+        "index_name": "fineweb-2-quality_33-filterrobots-merge_euro-high_part_043",
         "file_start_range": 84,
         "file_end_range": 86,
         "max_chunk_bytes": 100,
@@ -1618,10 +1618,10 @@
         "batch_size": 10000
       },
       "file_paths": {
-        "data_directory": "/capstor/scratch/cscs/inesaltemir/detokenized_output/swissai-fineweb-2-quality_33-filterrobots-merge_euro-high_part_*",
-        "es_data_directory": "/iopsstor/scratch/cscs/inesaltemir/es-data-septemberv1-swissai-fineweb-2-quality_33-filterrobots-merge_euro-high_part_043-927599",
-        "first_file": "/capstor/scratch/cscs/inesaltemir/detokenized_output/swissai-fineweb-2-quality_33-filterrobots-merge_euro-high_part_023/dump-174-merged.parquet",
-        "last_file": "/capstor/scratch/cscs/inesaltemir/detokenized_output/swissai-fineweb-2-quality_33-filterrobots-merge_euro-high_part_024/dump-175-merged.parquet"
+        "data_directory": "/detokenized_output/fineweb-2-quality_33-filterrobots-merge_euro-high_part_*",
+        "es_data_directory": "/es-data-septemberv1-fineweb-2-quality_33-filterrobots-merge_euro-high_part_043-927599",
+        "first_file": "/detokenized_output/fineweb-2-quality_33-filterrobots-merge_euro-high_part_023/dump-174-merged.parquet",
+        "last_file": "/detokenized_output/fineweb-2-quality_33-filterrobots-merge_euro-high_part_024/dump-175-merged.parquet"
       },
       "error": "Validation failed: Document count mismatch detected"
     },
@@ -1646,7 +1646,7 @@
         "index_to_raw_ratio": 0.001070397253971329
       },
       "configuration": {
-        "index_name": "swissai-fineweb-2-quality_33-filterrobots-merge_euro-high_part_044",
+        "index_name": "fineweb-2-quality_33-filterrobots-merge_euro-high_part_044",
         "file_start_range": 86,
         "file_end_range": 88,
         "max_chunk_bytes": 100,
@@ -1655,10 +1655,10 @@
         "batch_size": 10000
       },
       "file_paths": {
-        "data_directory": "/capstor/scratch/cscs/inesaltemir/detokenized_output/swissai-fineweb-2-quality_33-filterrobots-merge_euro-high_part_*",
-        "es_data_directory": "/iopsstor/scratch/cscs/inesaltemir/es-data-septemberv1-swissai-fineweb-2-quality_33-filterrobots-merge_euro-high_part_044-927600",
-        "first_file": "/capstor/scratch/cscs/inesaltemir/detokenized_output/swissai-fineweb-2-quality_33-filterrobots-merge_euro-high_part_024/dump-176-merged.parquet",
-        "last_file": "/capstor/scratch/cscs/inesaltemir/detokenized_output/swissai-fineweb-2-quality_33-filterrobots-merge_euro-high_part_024/dump-177-merged.parquet"
+        "data_directory": "/detokenized_output/fineweb-2-quality_33-filterrobots-merge_euro-high_part_*",
+        "es_data_directory": "/es-data-septemberv1-fineweb-2-quality_33-filterrobots-merge_euro-high_part_044-927600",
+        "first_file": "/detokenized_output/fineweb-2-quality_33-filterrobots-merge_euro-high_part_024/dump-176-merged.parquet",
+        "last_file": "/detokenized_output/fineweb-2-quality_33-filterrobots-merge_euro-high_part_024/dump-177-merged.parquet"
       },
       "error": "Validation failed: Document count mismatch detected"
     },
@@ -1683,7 +1683,7 @@
         "index_to_raw_ratio": 0.0010757024775552486
       },
       "configuration": {
-        "index_name": "swissai-fineweb-2-quality_33-filterrobots-merge_euro-high_part_045",
+        "index_name": "fineweb-2-quality_33-filterrobots-merge_euro-high_part_045",
         "file_start_range": 88,
         "file_end_range": 90,
         "max_chunk_bytes": 100,
@@ -1692,10 +1692,10 @@
         "batch_size": 10000
       },
       "file_paths": {
-        "data_directory": "/capstor/scratch/cscs/inesaltemir/detokenized_output/swissai-fineweb-2-quality_33-filterrobots-merge_euro-high_part_*",
-        "es_data_directory": "/iopsstor/scratch/cscs/inesaltemir/es-data-septemberv1-swissai-fineweb-2-quality_33-filterrobots-merge_euro-high_part_045-927601",
-        "first_file": "/capstor/scratch/cscs/inesaltemir/detokenized_output/swissai-fineweb-2-quality_33-filterrobots-merge_euro-high_part_024/dump-178-merged.parquet",
-        "last_file": "/capstor/scratch/cscs/inesaltemir/detokenized_output/swissai-fineweb-2-quality_33-filterrobots-merge_euro-high_part_025/dump-179-merged.parquet"
+        "data_directory": "/detokenized_output/fineweb-2-quality_33-filterrobots-merge_euro-high_part_*",
+        "es_data_directory": "/es-data-septemberv1-fineweb-2-quality_33-filterrobots-merge_euro-high_part_045-927601",
+        "first_file": "/detokenized_output/fineweb-2-quality_33-filterrobots-merge_euro-high_part_024/dump-178-merged.parquet",
+        "last_file": "/detokenized_output/fineweb-2-quality_33-filterrobots-merge_euro-high_part_025/dump-179-merged.parquet"
       },
       "error": "Validation failed: Document count mismatch detected"
     },
@@ -1720,7 +1720,7 @@
         "index_to_raw_ratio": 0.0011399392211703958
       },
       "configuration": {
-        "index_name": "swissai-fineweb-2-quality_33-filterrobots-merge_euro-high_part_046",
+        "index_name": "fineweb-2-quality_33-filterrobots-merge_euro-high_part_046",
         "file_start_range": 90,
         "file_end_range": 92,
         "max_chunk_bytes": 100,
@@ -1729,10 +1729,10 @@
         "batch_size": 10000
       },
       "file_paths": {
-        "data_directory": "/capstor/scratch/cscs/inesaltemir/detokenized_output/swissai-fineweb-2-quality_33-filterrobots-merge_euro-high_part_*",
-        "es_data_directory": "/iopsstor/scratch/cscs/inesaltemir/es-data-septemberv1-swissai-fineweb-2-quality_33-filterrobots-merge_euro-high_part_046-927602",
-        "first_file": "/capstor/scratch/cscs/inesaltemir/detokenized_output/swissai-fineweb-2-quality_33-filterrobots-merge_euro-high_part_025/dump-18-merged.parquet",
-        "last_file": "/capstor/scratch/cscs/inesaltemir/detokenized_output/swissai-fineweb-2-quality_33-filterrobots-merge_euro-high_part_025/dump-180-merged.parquet"
+        "data_directory": "/detokenized_output/fineweb-2-quality_33-filterrobots-merge_euro-high_part_*",
+        "es_data_directory": "/es-data-septemberv1-fineweb-2-quality_33-filterrobots-merge_euro-high_part_046-927602",
+        "first_file": "/detokenized_output/fineweb-2-quality_33-filterrobots-merge_euro-high_part_025/dump-18-merged.parquet",
+        "last_file": "/detokenized_output/fineweb-2-quality_33-filterrobots-merge_euro-high_part_025/dump-180-merged.parquet"
       },
       "error": "Validation failed: Document count mismatch detected"
     },
@@ -1757,7 +1757,7 @@
         "index_to_raw_ratio": 0.0010203938509874327
       },
       "configuration": {
-        "index_name": "swissai-fineweb-2-quality_33-filterrobots-merge_euro-high_part_047",
+        "index_name": "fineweb-2-quality_33-filterrobots-merge_euro-high_part_047",
         "file_start_range": 92,
         "file_end_range": 94,
         "max_chunk_bytes": 100,
@@ -1766,10 +1766,10 @@
         "batch_size": 10000
       },
       "file_paths": {
-        "data_directory": "/capstor/scratch/cscs/inesaltemir/detokenized_output/swissai-fineweb-2-quality_33-filterrobots-merge_euro-high_part_*",
-        "es_data_directory": "/iopsstor/scratch/cscs/inesaltemir/es-data-septemberv1-swissai-fineweb-2-quality_33-filterrobots-merge_euro-high_part_047-927603",
-        "first_file": "/capstor/scratch/cscs/inesaltemir/detokenized_output/swissai-fineweb-2-quality_33-filterrobots-merge_euro-high_part_025/dump-181-merged.parquet",
-        "last_file": "/capstor/scratch/cscs/inesaltemir/detokenized_output/swissai-fineweb-2-quality_33-filterrobots-merge_euro-high_part_026/dump-182-merged.parquet"
+        "data_directory": "/detokenized_output/fineweb-2-quality_33-filterrobots-merge_euro-high_part_*",
+        "es_data_directory": "/es-data-septemberv1-fineweb-2-quality_33-filterrobots-merge_euro-high_part_047-927603",
+        "first_file": "/detokenized_output/fineweb-2-quality_33-filterrobots-merge_euro-high_part_025/dump-181-merged.parquet",
+        "last_file": "/detokenized_output/fineweb-2-quality_33-filterrobots-merge_euro-high_part_026/dump-182-merged.parquet"
       },
       "error": "Validation failed: Document count mismatch detected"
     },
@@ -1794,7 +1794,7 @@
         "index_to_raw_ratio": 0.0010555416955918084
       },
       "configuration": {
-        "index_name": "swissai-fineweb-2-quality_33-filterrobots-merge_euro-high_part_048",
+        "index_name": "fineweb-2-quality_33-filterrobots-merge_euro-high_part_048",
         "file_start_range": 94,
         "file_end_range": 96,
         "max_chunk_bytes": 100,
@@ -1803,10 +1803,10 @@
         "batch_size": 10000
       },
       "file_paths": {
-        "data_directory": "/capstor/scratch/cscs/inesaltemir/detokenized_output/swissai-fineweb-2-quality_33-filterrobots-merge_euro-high_part_*",
-        "es_data_directory": "/iopsstor/scratch/cscs/inesaltemir/es-data-septemberv1-swissai-fineweb-2-quality_33-filterrobots-merge_euro-high_part_048-927604",
-        "first_file": "/capstor/scratch/cscs/inesaltemir/detokenized_output/swissai-fineweb-2-quality_33-filterrobots-merge_euro-high_part_026/dump-183-merged.parquet",
-        "last_file": "/capstor/scratch/cscs/inesaltemir/detokenized_output/swissai-fineweb-2-quality_33-filterrobots-merge_euro-high_part_026/dump-184-merged.parquet"
+        "data_directory": "/detokenized_output/fineweb-2-quality_33-filterrobots-merge_euro-high_part_*",
+        "es_data_directory": "/es-data-septemberv1-fineweb-2-quality_33-filterrobots-merge_euro-high_part_048-927604",
+        "first_file": "/detokenized_output/fineweb-2-quality_33-filterrobots-merge_euro-high_part_026/dump-183-merged.parquet",
+        "last_file": "/detokenized_output/fineweb-2-quality_33-filterrobots-merge_euro-high_part_026/dump-184-merged.parquet"
       },
       "error": "Validation failed: Document count mismatch detected"
     },
@@ -1831,7 +1831,7 @@
         "index_to_raw_ratio": 0.001042597050365981
       },
       "configuration": {
-        "index_name": "swissai-fineweb-2-quality_33-filterrobots-merge_euro-high_part_049",
+        "index_name": "fineweb-2-quality_33-filterrobots-merge_euro-high_part_049",
         "file_start_range": 96,
         "file_end_range": 98,
         "max_chunk_bytes": 100,
@@ -1840,10 +1840,10 @@
         "batch_size": 10000
       },
       "file_paths": {
-        "data_directory": "/capstor/scratch/cscs/inesaltemir/detokenized_output/swissai-fineweb-2-quality_33-filterrobots-merge_euro-high_part_*",
-        "es_data_directory": "/iopsstor/scratch/cscs/inesaltemir/es-data-septemberv1-swissai-fineweb-2-quality_33-filterrobots-merge_euro-high_part_049-927605",
-        "first_file": "/capstor/scratch/cscs/inesaltemir/detokenized_output/swissai-fineweb-2-quality_33-filterrobots-merge_euro-high_part_027/dump-185-merged.parquet",
-        "last_file": "/capstor/scratch/cscs/inesaltemir/detokenized_output/swissai-fineweb-2-quality_33-filterrobots-merge_euro-high_part_027/dump-19-merged.parquet"
+        "data_directory": "/detokenized_output/fineweb-2-quality_33-filterrobots-merge_euro-high_part_*",
+        "es_data_directory": "/es-data-septemberv1-fineweb-2-quality_33-filterrobots-merge_euro-high_part_049-927605",
+        "first_file": "/detokenized_output/fineweb-2-quality_33-filterrobots-merge_euro-high_part_027/dump-185-merged.parquet",
+        "last_file": "/detokenized_output/fineweb-2-quality_33-filterrobots-merge_euro-high_part_027/dump-19-merged.parquet"
       },
       "error": "Validation failed: Document count mismatch detected"
     },
@@ -1868,7 +1868,7 @@
         "index_to_raw_ratio": 0.0010224602313810558
       },
       "configuration": {
-        "index_name": "swissai-fineweb-2-quality_33-filterrobots-merge_euro-high_part_050",
+        "index_name": "fineweb-2-quality_33-filterrobots-merge_euro-high_part_050",
         "file_start_range": 98,
         "file_end_range": 100,
         "max_chunk_bytes": 100,
@@ -1877,10 +1877,10 @@
         "batch_size": 10000
       },
       "file_paths": {
-        "data_directory": "/capstor/scratch/cscs/inesaltemir/detokenized_output/swissai-fineweb-2-quality_33-filterrobots-merge_euro-high_part_*",
-        "es_data_directory": "/iopsstor/scratch/cscs/inesaltemir/es-data-septemberv1-swissai-fineweb-2-quality_33-filterrobots-merge_euro-high_part_050-927606",
-        "first_file": "/capstor/scratch/cscs/inesaltemir/detokenized_output/swissai-fineweb-2-quality_33-filterrobots-merge_euro-high_part_027/dump-2-merged.parquet",
-        "last_file": "/capstor/scratch/cscs/inesaltemir/detokenized_output/swissai-fineweb-2-quality_33-filterrobots-merge_euro-high_part_027/dump-20-merged.parquet"
+        "data_directory": "/detokenized_output/fineweb-2-quality_33-filterrobots-merge_euro-high_part_*",
+        "es_data_directory": "/es-data-septemberv1-fineweb-2-quality_33-filterrobots-merge_euro-high_part_050-927606",
+        "first_file": "/detokenized_output/fineweb-2-quality_33-filterrobots-merge_euro-high_part_027/dump-2-merged.parquet",
+        "last_file": "/detokenized_output/fineweb-2-quality_33-filterrobots-merge_euro-high_part_027/dump-20-merged.parquet"
       },
       "error": "Validation failed: Document count mismatch detected"
     },
@@ -1905,7 +1905,7 @@
         "index_to_raw_ratio": 0.0010750152936378468
       },
       "configuration": {
-        "index_name": "swissai-fineweb-2-quality_33-filterrobots-merge_euro-high_part_051",
+        "index_name": "fineweb-2-quality_33-filterrobots-merge_euro-high_part_051",
         "file_start_range": 100,
         "file_end_range": 102,
         "max_chunk_bytes": 100,
@@ -1914,10 +1914,10 @@
         "batch_size": 10000
       },
       "file_paths": {
-        "data_directory": "/capstor/scratch/cscs/inesaltemir/detokenized_output/swissai-fineweb-2-quality_33-filterrobots-merge_euro-high_part_*",
-        "es_data_directory": "/iopsstor/scratch/cscs/inesaltemir/es-data-septemberv1-swissai-fineweb-2-quality_33-filterrobots-merge_euro-high_part_051-927607",
-        "first_file": "/capstor/scratch/cscs/inesaltemir/detokenized_output/swissai-fineweb-2-quality_33-filterrobots-merge_euro-high_part_028/dump-21-merged.parquet",
-        "last_file": "/capstor/scratch/cscs/inesaltemir/detokenized_output/swissai-fineweb-2-quality_33-filterrobots-merge_euro-high_part_028/dump-22-merged.parquet"
+        "data_directory": "/detokenized_output/fineweb-2-quality_33-filterrobots-merge_euro-high_part_*",
+        "es_data_directory": "/es-data-septemberv1-fineweb-2-quality_33-filterrobots-merge_euro-high_part_051-927607",
+        "first_file": "/detokenized_output/fineweb-2-quality_33-filterrobots-merge_euro-high_part_028/dump-21-merged.parquet",
+        "last_file": "/detokenized_output/fineweb-2-quality_33-filterrobots-merge_euro-high_part_028/dump-22-merged.parquet"
       },
       "error": "Validation failed: Document count mismatch detected"
     },
@@ -1942,7 +1942,7 @@
         "index_to_raw_ratio": 0.0011434479091238234
       },
       "configuration": {
-        "index_name": "swissai-fineweb-2-quality_33-filterrobots-merge_euro-high_part_052",
+        "index_name": "fineweb-2-quality_33-filterrobots-merge_euro-high_part_052",
         "file_start_range": 102,
         "file_end_range": 104,
         "max_chunk_bytes": 100,
@@ -1951,10 +1951,10 @@
         "batch_size": 10000
       },
       "file_paths": {
-        "data_directory": "/capstor/scratch/cscs/inesaltemir/detokenized_output/swissai-fineweb-2-quality_33-filterrobots-merge_euro-high_part_*",
-        "es_data_directory": "/iopsstor/scratch/cscs/inesaltemir/es-data-septemberv1-swissai-fineweb-2-quality_33-filterrobots-merge_euro-high_part_052-927608",
-        "first_file": "/capstor/scratch/cscs/inesaltemir/detokenized_output/swissai-fineweb-2-quality_33-filterrobots-merge_euro-high_part_028/dump-23-merged.parquet",
-        "last_file": "/capstor/scratch/cscs/inesaltemir/detokenized_output/swissai-fineweb-2-quality_33-filterrobots-merge_euro-high_part_028/dump-24-merged.parquet"
+        "data_directory": "/detokenized_output/fineweb-2-quality_33-filterrobots-merge_euro-high_part_*",
+        "es_data_directory": "/es-data-septemberv1-fineweb-2-quality_33-filterrobots-merge_euro-high_part_052-927608",
+        "first_file": "/detokenized_output/fineweb-2-quality_33-filterrobots-merge_euro-high_part_028/dump-23-merged.parquet",
+        "last_file": "/detokenized_output/fineweb-2-quality_33-filterrobots-merge_euro-high_part_028/dump-24-merged.parquet"
       },
       "error": "Validation failed: Document count mismatch detected"
     },
@@ -1979,7 +1979,7 @@
         "index_to_raw_ratio": 0.0010157046110733695
       },
       "configuration": {
-        "index_name": "swissai-fineweb-2-quality_33-filterrobots-merge_euro-high_part_053",
+        "index_name": "fineweb-2-quality_33-filterrobots-merge_euro-high_part_053",
         "file_start_range": 104,
         "file_end_range": 106,
         "max_chunk_bytes": 100,
@@ -1988,10 +1988,10 @@
         "batch_size": 10000
       },
       "file_paths": {
-        "data_directory": "/capstor/scratch/cscs/inesaltemir/detokenized_output/swissai-fineweb-2-quality_33-filterrobots-merge_euro-high_part_*",
-        "es_data_directory": "/iopsstor/scratch/cscs/inesaltemir/es-data-septemberv1-swissai-fineweb-2-quality_33-filterrobots-merge_euro-high_part_053-927609",
-        "first_file": "/capstor/scratch/cscs/inesaltemir/detokenized_output/swissai-fineweb-2-quality_33-filterrobots-merge_euro-high_part_029/dump-25-merged.parquet",
-        "last_file": "/capstor/scratch/cscs/inesaltemir/detokenized_output/swissai-fineweb-2-quality_33-filterrobots-merge_euro-high_part_029/dump-26-merged.parquet"
+        "data_directory": "/detokenized_output/fineweb-2-quality_33-filterrobots-merge_euro-high_part_*",
+        "es_data_directory": "/es-data-septemberv1-fineweb-2-quality_33-filterrobots-merge_euro-high_part_053-927609",
+        "first_file": "/detokenized_output/fineweb-2-quality_33-filterrobots-merge_euro-high_part_029/dump-25-merged.parquet",
+        "last_file": "/detokenized_output/fineweb-2-quality_33-filterrobots-merge_euro-high_part_029/dump-26-merged.parquet"
       },
       "error": "Validation failed: Document count mismatch detected"
     },
@@ -2016,7 +2016,7 @@
         "index_to_raw_ratio": 0.0010767389112903225
       },
       "configuration": {
-        "index_name": "swissai-fineweb-2-quality_33-filterrobots-merge_euro-high_part_054",
+        "index_name": "fineweb-2-quality_33-filterrobots-merge_euro-high_part_054",
         "file_start_range": 106,
         "file_end_range": 108,
         "max_chunk_bytes": 100,
@@ -2025,10 +2025,10 @@
         "batch_size": 10000
       },
       "file_paths": {
-        "data_directory": "/capstor/scratch/cscs/inesaltemir/detokenized_output/swissai-fineweb-2-quality_33-filterrobots-merge_euro-high_part_*",
-        "es_data_directory": "/iopsstor/scratch/cscs/inesaltemir/es-data-septemberv1-swissai-fineweb-2-quality_33-filterrobots-merge_euro-high_part_054-927610",
-        "first_file": "/capstor/scratch/cscs/inesaltemir/detokenized_output/swissai-fineweb-2-quality_33-filterrobots-merge_euro-high_part_029/dump-27-merged.parquet",
-        "last_file": "/capstor/scratch/cscs/inesaltemir/detokenized_output/swissai-fineweb-2-quality_33-filterrobots-merge_euro-high_part_030/dump-28-merged.parquet"
+        "data_directory": "/detokenized_output/fineweb-2-quality_33-filterrobots-merge_euro-high_part_*",
+        "es_data_directory": "/es-data-septemberv1-fineweb-2-quality_33-filterrobots-merge_euro-high_part_054-927610",
+        "first_file": "/detokenized_output/fineweb-2-quality_33-filterrobots-merge_euro-high_part_029/dump-27-merged.parquet",
+        "last_file": "/detokenized_output/fineweb-2-quality_33-filterrobots-merge_euro-high_part_030/dump-28-merged.parquet"
       },
       "error": "Validation failed: Document count mismatch detected"
     },
@@ -2053,7 +2053,7 @@
         "index_to_raw_ratio": 0.0011172685019663925
       },
       "configuration": {
-        "index_name": "swissai-fineweb-2-quality_33-filterrobots-merge_euro-high_part_055",
+        "index_name": "fineweb-2-quality_33-filterrobots-merge_euro-high_part_055",
         "file_start_range": 108,
         "file_end_range": 110,
         "max_chunk_bytes": 100,
@@ -2062,10 +2062,10 @@
         "batch_size": 10000
       },
       "file_paths": {
-        "data_directory": "/capstor/scratch/cscs/inesaltemir/detokenized_output/swissai-fineweb-2-quality_33-filterrobots-merge_euro-high_part_*",
-        "es_data_directory": "/iopsstor/scratch/cscs/inesaltemir/es-data-septemberv1-swissai-fineweb-2-quality_33-filterrobots-merge_euro-high_part_055-927611",
-        "first_file": "/capstor/scratch/cscs/inesaltemir/detokenized_output/swissai-fineweb-2-quality_33-filterrobots-merge_euro-high_part_030/dump-29-merged.parquet",
-        "last_file": "/capstor/scratch/cscs/inesaltemir/detokenized_output/swissai-fineweb-2-quality_33-filterrobots-merge_euro-high_part_030/dump-3-merged.parquet"
+        "data_directory": "/detokenized_output/fineweb-2-quality_33-filterrobots-merge_euro-high_part_*",
+        "es_data_directory": "/es-data-septemberv1-fineweb-2-quality_33-filterrobots-merge_euro-high_part_055-927611",
+        "first_file": "/detokenized_output/fineweb-2-quality_33-filterrobots-merge_euro-high_part_030/dump-29-merged.parquet",
+        "last_file": "/detokenized_output/fineweb-2-quality_33-filterrobots-merge_euro-high_part_030/dump-3-merged.parquet"
       },
       "error": "Validation failed: Document count mismatch detected"
     },
@@ -2090,7 +2090,7 @@
         "index_to_raw_ratio": 0.001136430387047163
       },
       "configuration": {
-        "index_name": "swissai-fineweb-2-quality_33-filterrobots-merge_euro-high_part_056",
+        "index_name": "fineweb-2-quality_33-filterrobots-merge_euro-high_part_056",
         "file_start_range": 110,
         "file_end_range": 112,
         "max_chunk_bytes": 100,
@@ -2099,10 +2099,10 @@
         "batch_size": 10000
       },
       "file_paths": {
-        "data_directory": "/capstor/scratch/cscs/inesaltemir/detokenized_output/swissai-fineweb-2-quality_33-filterrobots-merge_euro-high_part_*",
-        "es_data_directory": "/iopsstor/scratch/cscs/inesaltemir/es-data-septemberv1-swissai-fineweb-2-quality_33-filterrobots-merge_euro-high_part_056-927612",
-        "first_file": "/capstor/scratch/cscs/inesaltemir/detokenized_output/swissai-fineweb-2-quality_33-filterrobots-merge_euro-high_part_030/dump-30-merged.parquet",
-        "last_file": "/capstor/scratch/cscs/inesaltemir/detokenized_output/swissai-fineweb-2-quality_33-filterrobots-merge_euro-high_part_031/dump-31-merged.parquet"
+        "data_directory": "/detokenized_output/fineweb-2-quality_33-filterrobots-merge_euro-high_part_*",
+        "es_data_directory": "/es-data-septemberv1-fineweb-2-quality_33-filterrobots-merge_euro-high_part_056-927612",
+        "first_file": "/detokenized_output/fineweb-2-quality_33-filterrobots-merge_euro-high_part_030/dump-30-merged.parquet",
+        "last_file": "/detokenized_output/fineweb-2-quality_33-filterrobots-merge_euro-high_part_031/dump-31-merged.parquet"
       },
       "error": "Validation failed: Document count mismatch detected"
     },
@@ -2127,7 +2127,7 @@
         "index_to_raw_ratio": 0.0011002678913126676
       },
       "configuration": {
-        "index_name": "swissai-fineweb-2-quality_33-filterrobots-merge_euro-high_part_057",
+        "index_name": "fineweb-2-quality_33-filterrobots-merge_euro-high_part_057",
         "file_start_range": 112,
         "file_end_range": 114,
         "max_chunk_bytes": 100,
@@ -2136,10 +2136,10 @@
         "batch_size": 10000
       },
       "file_paths": {
-        "data_directory": "/capstor/scratch/cscs/inesaltemir/detokenized_output/swissai-fineweb-2-quality_33-filterrobots-merge_euro-high_part_*",
-        "es_data_directory": "/iopsstor/scratch/cscs/inesaltemir/es-data-septemberv1-swissai-fineweb-2-quality_33-filterrobots-merge_euro-high_part_057-927613",
-        "first_file": "/capstor/scratch/cscs/inesaltemir/detokenized_output/swissai-fineweb-2-quality_33-filterrobots-merge_euro-high_part_031/dump-32-merged.parquet",
-        "last_file": "/capstor/scratch/cscs/inesaltemir/detokenized_output/swissai-fineweb-2-quality_33-filterrobots-merge_euro-high_part_031/dump-33-merged.parquet"
+        "data_directory": "/detokenized_output/fineweb-2-quality_33-filterrobots-merge_euro-high_part_*",
+        "es_data_directory": "/es-data-septemberv1-fineweb-2-quality_33-filterrobots-merge_euro-high_part_057-927613",
+        "first_file": "/detokenized_output/fineweb-2-quality_33-filterrobots-merge_euro-high_part_031/dump-32-merged.parquet",
+        "last_file": "/detokenized_output/fineweb-2-quality_33-filterrobots-merge_euro-high_part_031/dump-33-merged.parquet"
       },
       "error": "Validation failed: Document count mismatch detected"
     },
@@ -2164,7 +2164,7 @@
         "index_to_raw_ratio": 0.0010969172297297298
       },
       "configuration": {
-        "index_name": "swissai-fineweb-2-quality_33-filterrobots-merge_euro-high_part_058",
+        "index_name": "fineweb-2-quality_33-filterrobots-merge_euro-high_part_058",
         "file_start_range": 114,
         "file_end_range": 116,
         "max_chunk_bytes": 100,
@@ -2173,10 +2173,10 @@
         "batch_size": 10000
       },
       "file_paths": {
-        "data_directory": "/capstor/scratch/cscs/inesaltemir/detokenized_output/swissai-fineweb-2-quality_33-filterrobots-merge_euro-high_part_*",
-        "es_data_directory": "/iopsstor/scratch/cscs/inesaltemir/es-data-septemberv1-swissai-fineweb-2-quality_33-filterrobots-merge_euro-high_part_058-927614",
-        "first_file": "/capstor/scratch/cscs/inesaltemir/detokenized_output/swissai-fineweb-2-quality_33-filterrobots-merge_euro-high_part_031/dump-34-merged.parquet",
-        "last_file": "/capstor/scratch/cscs/inesaltemir/detokenized_output/swissai-fineweb-2-quality_33-filterrobots-merge_euro-high_part_032/dump-35-merged.parquet"
+        "data_directory": "/detokenized_output/fineweb-2-quality_33-filterrobots-merge_euro-high_part_*",
+        "es_data_directory": "/es-data-septemberv1-fineweb-2-quality_33-filterrobots-merge_euro-high_part_058-927614",
+        "first_file": "/detokenized_output/fineweb-2-quality_33-filterrobots-merge_euro-high_part_031/dump-34-merged.parquet",
+        "last_file": "/detokenized_output/fineweb-2-quality_33-filterrobots-merge_euro-high_part_032/dump-35-merged.parquet"
       },
       "error": "Validation failed: Document count mismatch detected"
     },
@@ -2201,7 +2201,7 @@
         "index_to_raw_ratio": 0.0010769293885971492
       },
       "configuration": {
-        "index_name": "swissai-fineweb-2-quality_33-filterrobots-merge_euro-high_part_059",
+        "index_name": "fineweb-2-quality_33-filterrobots-merge_euro-high_part_059",
         "file_start_range": 116,
         "file_end_range": 118,
         "max_chunk_bytes": 100,
@@ -2210,10 +2210,10 @@
         "batch_size": 10000
       },
       "file_paths": {
-        "data_directory": "/capstor/scratch/cscs/inesaltemir/detokenized_output/swissai-fineweb-2-quality_33-filterrobots-merge_euro-high_part_*",
-        "es_data_directory": "/iopsstor/scratch/cscs/inesaltemir/es-data-septemberv1-swissai-fineweb-2-quality_33-filterrobots-merge_euro-high_part_059-927615",
-        "first_file": "/capstor/scratch/cscs/inesaltemir/detokenized_output/swissai-fineweb-2-quality_33-filterrobots-merge_euro-high_part_032/dump-36-merged.parquet",
-        "last_file": "/capstor/scratch/cscs/inesaltemir/detokenized_output/swissai-fineweb-2-quality_33-filterrobots-merge_euro-high_part_032/dump-37-merged.parquet"
+        "data_directory": "/detokenized_output/fineweb-2-quality_33-filterrobots-merge_euro-high_part_*",
+        "es_data_directory": "/es-data-septemberv1-fineweb-2-quality_33-filterrobots-merge_euro-high_part_059-927615",
+        "first_file": "/detokenized_output/fineweb-2-quality_33-filterrobots-merge_euro-high_part_032/dump-36-merged.parquet",
+        "last_file": "/detokenized_output/fineweb-2-quality_33-filterrobots-merge_euro-high_part_032/dump-37-merged.parquet"
       },
       "error": "Validation failed: Document count mismatch detected"
     },
@@ -2238,7 +2238,7 @@
         "index_to_raw_ratio": 0.001126039516513179
       },
       "configuration": {
-        "index_name": "swissai-fineweb-2-quality_33-filterrobots-merge_euro-high_part_060",
+        "index_name": "fineweb-2-quality_33-filterrobots-merge_euro-high_part_060",
         "file_start_range": 118,
         "file_end_range": 120,
         "max_chunk_bytes": 100,
@@ -2247,10 +2247,10 @@
         "batch_size": 10000
       },
       "file_paths": {
-        "data_directory": "/capstor/scratch/cscs/inesaltemir/detokenized_output/swissai-fineweb-2-quality_33-filterrobots-merge_euro-high_part_*",
-        "es_data_directory": "/iopsstor/scratch/cscs/inesaltemir/es-data-septemberv1-swissai-fineweb-2-quality_33-filterrobots-merge_euro-high_part_060-927616",
-        "first_file": "/capstor/scratch/cscs/inesaltemir/detokenized_output/swissai-fineweb-2-quality_33-filterrobots-merge_euro-high_part_032/dump-38-merged.parquet",
-        "last_file": "/capstor/scratch/cscs/inesaltemir/detokenized_output/swissai-fineweb-2-quality_33-filterrobots-merge_euro-high_part_033/dump-39-merged.parquet"
+        "data_directory": "/detokenized_output/fineweb-2-quality_33-filterrobots-merge_euro-high_part_*",
+        "es_data_directory": "/es-data-septemberv1-fineweb-2-quality_33-filterrobots-merge_euro-high_part_060-927616",
+        "first_file": "/detokenized_output/fineweb-2-quality_33-filterrobots-merge_euro-high_part_032/dump-38-merged.parquet",
+        "last_file": "/detokenized_output/fineweb-2-quality_33-filterrobots-merge_euro-high_part_033/dump-39-merged.parquet"
       },
       "error": "Validation failed: Document count mismatch detected"
     },
@@ -2275,7 +2275,7 @@
         "index_to_raw_ratio": 0.0010429628803531178
       },
       "configuration": {
-        "index_name": "swissai-fineweb-2-quality_33-filterrobots-merge_euro-high_part_061",
+        "index_name": "fineweb-2-quality_33-filterrobots-merge_euro-high_part_061",
         "file_start_range": 120,
         "file_end_range": 122,
         "max_chunk_bytes": 100,
@@ -2284,10 +2284,10 @@
         "batch_size": 10000
       },
       "file_paths": {
-        "data_directory": "/capstor/scratch/cscs/inesaltemir/detokenized_output/swissai-fineweb-2-quality_33-filterrobots-merge_euro-high_part_*",
-        "es_data_directory": "/iopsstor/scratch/cscs/inesaltemir/es-data-septemberv1-swissai-fineweb-2-quality_33-filterrobots-merge_euro-high_part_061-927617",
-        "first_file": "/capstor/scratch/cscs/inesaltemir/detokenized_output/swissai-fineweb-2-quality_33-filterrobots-merge_euro-high_part_033/dump-4-merged.parquet",
-        "last_file": "/capstor/scratch/cscs/inesaltemir/detokenized_output/swissai-fineweb-2-quality_33-filterrobots-merge_euro-high_part_033/dump-40-merged.parquet"
+        "data_directory": "/detokenized_output/fineweb-2-quality_33-filterrobots-merge_euro-high_part_*",
+        "es_data_directory": "/es-data-septemberv1-fineweb-2-quality_33-filterrobots-merge_euro-high_part_061-927617",
+        "first_file": "/detokenized_output/fineweb-2-quality_33-filterrobots-merge_euro-high_part_033/dump-4-merged.parquet",
+        "last_file": "/detokenized_output/fineweb-2-quality_33-filterrobots-merge_euro-high_part_033/dump-40-merged.parquet"
       },
       "error": "Validation failed: Document count mismatch detected"
     },
@@ -2312,7 +2312,7 @@
         "index_to_raw_ratio": 0.0010455800318761384
       },
       "configuration": {
-        "index_name": "swissai-fineweb-2-quality_33-filterrobots-merge_euro-high_part_062",
+        "index_name": "fineweb-2-quality_33-filterrobots-merge_euro-high_part_062",
         "file_start_range": 122,
         "file_end_range": 124,
         "max_chunk_bytes": 100,
@@ -2321,10 +2321,10 @@
         "batch_size": 10000
       },
       "file_paths": {
-        "data_directory": "/capstor/scratch/cscs/inesaltemir/detokenized_output/swissai-fineweb-2-quality_33-filterrobots-merge_euro-high_part_*",
-        "es_data_directory": "/iopsstor/scratch/cscs/inesaltemir/es-data-septemberv1-swissai-fineweb-2-quality_33-filterrobots-merge_euro-high_part_062-927618",
-        "first_file": "/capstor/scratch/cscs/inesaltemir/detokenized_output/swissai-fineweb-2-quality_33-filterrobots-merge_euro-high_part_034/dump-41-merged.parquet",
-        "last_file": "/capstor/scratch/cscs/inesaltemir/detokenized_output/swissai-fineweb-2-quality_33-filterrobots-merge_euro-high_part_034/dump-42-merged.parquet"
+        "data_directory": "/detokenized_output/fineweb-2-quality_33-filterrobots-merge_euro-high_part_*",
+        "es_data_directory": "/es-data-septemberv1-fineweb-2-quality_33-filterrobots-merge_euro-high_part_062-927618",
+        "first_file": "/detokenized_output/fineweb-2-quality_33-filterrobots-merge_euro-high_part_034/dump-41-merged.parquet",
+        "last_file": "/detokenized_output/fineweb-2-quality_33-filterrobots-merge_euro-high_part_034/dump-42-merged.parquet"
       },
       "error": "Validation failed: Document count mismatch detected"
     },
@@ -2349,7 +2349,7 @@
         "index_to_raw_ratio": 0.001124160465790491
       },
       "configuration": {
-        "index_name": "swissai-fineweb-2-quality_33-filterrobots-merge_euro-high_part_063",
+        "index_name": "fineweb-2-quality_33-filterrobots-merge_euro-high_part_063",
         "file_start_range": 124,
         "file_end_range": 126,
         "max_chunk_bytes": 100,
@@ -2358,10 +2358,10 @@
         "batch_size": 10000
       },
       "file_paths": {
-        "data_directory": "/capstor/scratch/cscs/inesaltemir/detokenized_output/swissai-fineweb-2-quality_33-filterrobots-merge_euro-high_part_*",
-        "es_data_directory": "/iopsstor/scratch/cscs/inesaltemir/es-data-septemberv1-swissai-fineweb-2-quality_33-filterrobots-merge_euro-high_part_063-927619",
-        "first_file": "/capstor/scratch/cscs/inesaltemir/detokenized_output/swissai-fineweb-2-quality_33-filterrobots-merge_euro-high_part_034/dump-43-merged.parquet",
-        "last_file": "/capstor/scratch/cscs/inesaltemir/detokenized_output/swissai-fineweb-2-quality_33-filterrobots-merge_euro-high_part_034/dump-44-merged.parquet"
+        "data_directory": "/detokenized_output/fineweb-2-quality_33-filterrobots-merge_euro-high_part_*",
+        "es_data_directory": "/es-data-septemberv1-fineweb-2-quality_33-filterrobots-merge_euro-high_part_063-927619",
+        "first_file": "/detokenized_output/fineweb-2-quality_33-filterrobots-merge_euro-high_part_034/dump-43-merged.parquet",
+        "last_file": "/detokenized_output/fineweb-2-quality_33-filterrobots-merge_euro-high_part_034/dump-44-merged.parquet"
       },
       "error": "Validation failed: Document count mismatch detected"
     },
@@ -2386,7 +2386,7 @@
         "index_to_raw_ratio": 0.0010565086958516886
       },
       "configuration": {
-        "index_name": "swissai-fineweb-2-quality_33-filterrobots-merge_euro-high_part_064",
+        "index_name": "fineweb-2-quality_33-filterrobots-merge_euro-high_part_064",
         "file_start_range": 126,
         "file_end_range": 128,
         "max_chunk_bytes": 100,
@@ -2395,10 +2395,10 @@
         "batch_size": 10000
       },
       "file_paths": {
-        "data_directory": "/capstor/scratch/cscs/inesaltemir/detokenized_output/swissai-fineweb-2-quality_33-filterrobots-merge_euro-high_part_*",
-        "es_data_directory": "/iopsstor/scratch/cscs/inesaltemir/es-data-septemberv1-swissai-fineweb-2-quality_33-filterrobots-merge_euro-high_part_064-927620",
-        "first_file": "/capstor/scratch/cscs/inesaltemir/detokenized_output/swissai-fineweb-2-quality_33-filterrobots-merge_euro-high_part_035/dump-45-merged.parquet",
-        "last_file": "/capstor/scratch/cscs/inesaltemir/detokenized_output/swissai-fineweb-2-quality_33-filterrobots-merge_euro-high_part_035/dump-46-merged.parquet"
+        "data_directory": "/detokenized_output/fineweb-2-quality_33-filterrobots-merge_euro-high_part_*",
+        "es_data_directory": "/es-data-septemberv1-fineweb-2-quality_33-filterrobots-merge_euro-high_part_064-927620",
+        "first_file": "/detokenized_output/fineweb-2-quality_33-filterrobots-merge_euro-high_part_035/dump-45-merged.parquet",
+        "last_file": "/detokenized_output/fineweb-2-quality_33-filterrobots-merge_euro-high_part_035/dump-46-merged.parquet"
       },
       "error": "Validation failed: Document count mismatch detected"
     },
@@ -2423,7 +2423,7 @@
         "index_to_raw_ratio": 0.0010091145833333332
       },
       "configuration": {
-        "index_name": "swissai-fineweb-2-quality_33-filterrobots-merge_euro-high_part_065",
+        "index_name": "fineweb-2-quality_33-filterrobots-merge_euro-high_part_065",
         "file_start_range": 128,
         "file_end_range": 130,
         "max_chunk_bytes": 100,
@@ -2432,10 +2432,10 @@
         "batch_size": 10000
       },
       "file_paths": {
-        "data_directory": "/capstor/scratch/cscs/inesaltemir/detokenized_output/swissai-fineweb-2-quality_33-filterrobots-merge_euro-high_part_*",
-        "es_data_directory": "/iopsstor/scratch/cscs/inesaltemir/es-data-septemberv1-swissai-fineweb-2-quality_33-filterrobots-merge_euro-high_part_065-927621",
-        "first_file": "/capstor/scratch/cscs/inesaltemir/detokenized_output/swissai-fineweb-2-quality_33-filterrobots-merge_euro-high_part_035/dump-47-merged.parquet",
-        "last_file": "/capstor/scratch/cscs/inesaltemir/detokenized_output/swissai-fineweb-2-quality_33-filterrobots-merge_euro-high_part_035/dump-48-merged.parquet"
+        "data_directory": "/detokenized_output/fineweb-2-quality_33-filterrobots-merge_euro-high_part_*",
+        "es_data_directory": "/es-data-septemberv1-fineweb-2-quality_33-filterrobots-merge_euro-high_part_065-927621",
+        "first_file": "/detokenized_output/fineweb-2-quality_33-filterrobots-merge_euro-high_part_035/dump-47-merged.parquet",
+        "last_file": "/detokenized_output/fineweb-2-quality_33-filterrobots-merge_euro-high_part_035/dump-48-merged.parquet"
       },
       "error": "Validation failed: Document count mismatch detected"
     },
@@ -2460,7 +2460,7 @@
         "index_to_raw_ratio": 0.001258469862459547
       },
       "configuration": {
-        "index_name": "swissai-fineweb-2-quality_33-filterrobots-merge_euro-high_part_066",
+        "index_name": "fineweb-2-quality_33-filterrobots-merge_euro-high_part_066",
         "file_start_range": 130,
         "file_end_range": 132,
         "max_chunk_bytes": 100,
@@ -2469,10 +2469,10 @@
         "batch_size": 10000
       },
       "file_paths": {
-        "data_directory": "/capstor/scratch/cscs/inesaltemir/detokenized_output/swissai-fineweb-2-quality_33-filterrobots-merge_euro-high_part_*",
-        "es_data_directory": "/iopsstor/scratch/cscs/inesaltemir/es-data-septemberv1-swissai-fineweb-2-quality_33-filterrobots-merge_euro-high_part_066-927622",
-        "first_file": "/capstor/scratch/cscs/inesaltemir/detokenized_output/swissai-fineweb-2-quality_33-filterrobots-merge_euro-high_part_036/dump-49-merged.parquet",
-        "last_file": "/capstor/scratch/cscs/inesaltemir/detokenized_output/swissai-fineweb-2-quality_33-filterrobots-merge_euro-high_part_036/dump-5-merged.parquet"
+        "data_directory": "/detokenized_output/fineweb-2-quality_33-filterrobots-merge_euro-high_part_*",
+        "es_data_directory": "/es-data-septemberv1-fineweb-2-quality_33-filterrobots-merge_euro-high_part_066-927622",
+        "first_file": "/detokenized_output/fineweb-2-quality_33-filterrobots-merge_euro-high_part_036/dump-49-merged.parquet",
+        "last_file": "/detokenized_output/fineweb-2-quality_33-filterrobots-merge_euro-high_part_036/dump-5-merged.parquet"
       },
       "error": "Validation failed: Document count mismatch detected"
     },
@@ -2497,7 +2497,7 @@
         "index_to_raw_ratio": 0.0011528113489871086
       },
       "configuration": {
-        "index_name": "swissai-fineweb-2-quality_33-filterrobots-merge_euro-high_part_067",
+        "index_name": "fineweb-2-quality_33-filterrobots-merge_euro-high_part_067",
         "file_start_range": 132,
         "file_end_range": 134,
         "max_chunk_bytes": 100,
@@ -2506,10 +2506,10 @@
         "batch_size": 10000
       },
       "file_paths": {
-        "data_directory": "/capstor/scratch/cscs/inesaltemir/detokenized_output/swissai-fineweb-2-quality_33-filterrobots-merge_euro-high_part_*",
-        "es_data_directory": "/iopsstor/scratch/cscs/inesaltemir/es-data-septemberv1-swissai-fineweb-2-quality_33-filterrobots-merge_euro-high_part_067-927623",
-        "first_file": "/capstor/scratch/cscs/inesaltemir/detokenized_output/swissai-fineweb-2-quality_33-filterrobots-merge_euro-high_part_036/dump-50-merged.parquet",
-        "last_file": "/capstor/scratch/cscs/inesaltemir/detokenized_output/swissai-fineweb-2-quality_33-filterrobots-merge_euro-high_part_037/dump-51-merged.parquet"
+        "data_directory": "/detokenized_output/fineweb-2-quality_33-filterrobots-merge_euro-high_part_*",
+        "es_data_directory": "/es-data-septemberv1-fineweb-2-quality_33-filterrobots-merge_euro-high_part_067-927623",
+        "first_file": "/detokenized_output/fineweb-2-quality_33-filterrobots-merge_euro-high_part_036/dump-50-merged.parquet",
+        "last_file": "/detokenized_output/fineweb-2-quality_33-filterrobots-merge_euro-high_part_037/dump-51-merged.parquet"
       },
       "error": "Validation failed: Document count mismatch detected"
     },
@@ -2534,7 +2534,7 @@
         "index_to_raw_ratio": 0.001085211052202284
       },
       "configuration": {
-        "index_name": "swissai-fineweb-2-quality_33-filterrobots-merge_euro-high_part_068",
+        "index_name": "fineweb-2-quality_33-filterrobots-merge_euro-high_part_068",
         "file_start_range": 134,
         "file_end_range": 136,
         "max_chunk_bytes": 100,
@@ -2543,10 +2543,10 @@
         "batch_size": 10000
       },
       "file_paths": {
-        "data_directory": "/capstor/scratch/cscs/inesaltemir/detokenized_output/swissai-fineweb-2-quality_33-filterrobots-merge_euro-high_part_*",
-        "es_data_directory": "/iopsstor/scratch/cscs/inesaltemir/es-data-septemberv1-swissai-fineweb-2-quality_33-filterrobots-merge_euro-high_part_068-927624",
-        "first_file": "/capstor/scratch/cscs/inesaltemir/detokenized_output/swissai-fineweb-2-quality_33-filterrobots-merge_euro-high_part_037/dump-52-merged.parquet",
-        "last_file": "/capstor/scratch/cscs/inesaltemir/detokenized_output/swissai-fineweb-2-quality_33-filterrobots-merge_euro-high_part_037/dump-53-merged.parquet"
+        "data_directory": "/detokenized_output/fineweb-2-quality_33-filterrobots-merge_euro-high_part_*",
+        "es_data_directory": "/es-data-septemberv1-fineweb-2-quality_33-filterrobots-merge_euro-high_part_068-927624",
+        "first_file": "/detokenized_output/fineweb-2-quality_33-filterrobots-merge_euro-high_part_037/dump-52-merged.parquet",
+        "last_file": "/detokenized_output/fineweb-2-quality_33-filterrobots-merge_euro-high_part_037/dump-53-merged.parquet"
       },
       "error": "Validation failed: Document count mismatch detected"
     },
@@ -2571,7 +2571,7 @@
         "index_to_raw_ratio": 0.0011439545321392701
       },
       "configuration": {
-        "index_name": "swissai-fineweb-2-quality_33-filterrobots-merge_euro-high_part_069",
+        "index_name": "fineweb-2-quality_33-filterrobots-merge_euro-high_part_069",
         "file_start_range": 136,
         "file_end_range": 138,
         "max_chunk_bytes": 100,
@@ -2580,10 +2580,10 @@
         "batch_size": 10000
       },
       "file_paths": {
-        "data_directory": "/capstor/scratch/cscs/inesaltemir/detokenized_output/swissai-fineweb-2-quality_33-filterrobots-merge_euro-high_part_*",
-        "es_data_directory": "/iopsstor/scratch/cscs/inesaltemir/es-data-septemberv1-swissai-fineweb-2-quality_33-filterrobots-merge_euro-high_part_069-927625",
-        "first_file": "/capstor/scratch/cscs/inesaltemir/detokenized_output/swissai-fineweb-2-quality_33-filterrobots-merge_euro-high_part_037/dump-54-merged.parquet",
-        "last_file": "/capstor/scratch/cscs/inesaltemir/detokenized_output/swissai-fineweb-2-quality_33-filterrobots-merge_euro-high_part_038/dump-55-merged.parquet"
+        "data_directory": "/detokenized_output/fineweb-2-quality_33-filterrobots-merge_euro-high_part_*",
+        "es_data_directory": "/es-data-septemberv1-fineweb-2-quality_33-filterrobots-merge_euro-high_part_069-927625",
+        "first_file": "/detokenized_output/fineweb-2-quality_33-filterrobots-merge_euro-high_part_037/dump-54-merged.parquet",
+        "last_file": "/detokenized_output/fineweb-2-quality_33-filterrobots-merge_euro-high_part_038/dump-55-merged.parquet"
       },
       "error": "Validation failed: Document count mismatch detected"
     },
@@ -2608,7 +2608,7 @@
         "index_to_raw_ratio": 0.001065340909090909
       },
       "configuration": {
-        "index_name": "swissai-fineweb-2-quality_33-filterrobots-merge_euro-high_part_070",
+        "index_name": "fineweb-2-quality_33-filterrobots-merge_euro-high_part_070",
         "file_start_range": 138,
         "file_end_range": 140,
         "max_chunk_bytes": 100,
@@ -2617,10 +2617,10 @@
         "batch_size": 10000
       },
       "file_paths": {
-        "data_directory": "/capstor/scratch/cscs/inesaltemir/detokenized_output/swissai-fineweb-2-quality_33-filterrobots-merge_euro-high_part_*",
-        "es_data_directory": "/iopsstor/scratch/cscs/inesaltemir/es-data-septemberv1-swissai-fineweb-2-quality_33-filterrobots-merge_euro-high_part_070-927626",
-        "first_file": "/capstor/scratch/cscs/inesaltemir/detokenized_output/swissai-fineweb-2-quality_33-filterrobots-merge_euro-high_part_038/dump-56-merged.parquet",
-        "last_file": "/capstor/scratch/cscs/inesaltemir/detokenized_output/swissai-fineweb-2-quality_33-filterrobots-merge_euro-high_part_038/dump-57-merged.parquet"
+        "data_directory": "/detokenized_output/fineweb-2-quality_33-filterrobots-merge_euro-high_part_*",
+        "es_data_directory": "/es-data-septemberv1-fineweb-2-quality_33-filterrobots-merge_euro-high_part_070-927626",
+        "first_file": "/detokenized_output/fineweb-2-quality_33-filterrobots-merge_euro-high_part_038/dump-56-merged.parquet",
+        "last_file": "/detokenized_output/fineweb-2-quality_33-filterrobots-merge_euro-high_part_038/dump-57-merged.parquet"
       },
       "error": "Validation failed: Document count mismatch detected"
     },
@@ -2645,7 +2645,7 @@
         "index_to_raw_ratio": 0.0010976483744959678
       },
       "configuration": {
-        "index_name": "swissai-fineweb-2-quality_33-filterrobots-merge_euro-high_part_071",
+        "index_name": "fineweb-2-quality_33-filterrobots-merge_euro-high_part_071",
         "file_start_range": 140,
         "file_end_range": 142,
         "max_chunk_bytes": 100,
@@ -2654,10 +2654,10 @@
         "batch_size": 10000
       },
       "file_paths": {
-        "data_directory": "/capstor/scratch/cscs/inesaltemir/detokenized_output/swissai-fineweb-2-quality_33-filterrobots-merge_euro-high_part_*",
-        "es_data_directory": "/iopsstor/scratch/cscs/inesaltemir/es-data-septemberv1-swissai-fineweb-2-quality_33-filterrobots-merge_euro-high_part_071-927627",
-        "first_file": "/capstor/scratch/cscs/inesaltemir/detokenized_output/swissai-fineweb-2-quality_33-filterrobots-merge_euro-high_part_038/dump-58-merged.parquet",
-        "last_file": "/capstor/scratch/cscs/inesaltemir/detokenized_output/swissai-fineweb-2-quality_33-filterrobots-merge_euro-high_part_039/dump-59-merged.parquet"
+        "data_directory": "/detokenized_output/fineweb-2-quality_33-filterrobots-merge_euro-high_part_*",
+        "es_data_directory": "/es-data-septemberv1-fineweb-2-quality_33-filterrobots-merge_euro-high_part_071-927627",
+        "first_file": "/detokenized_output/fineweb-2-quality_33-filterrobots-merge_euro-high_part_038/dump-58-merged.parquet",
+        "last_file": "/detokenized_output/fineweb-2-quality_33-filterrobots-merge_euro-high_part_039/dump-59-merged.parquet"
       },
       "error": "Validation failed: Document count mismatch detected"
     },
@@ -2682,7 +2682,7 @@
         "index_to_raw_ratio": 0.0010602270650584796
       },
       "configuration": {
-        "index_name": "swissai-fineweb-2-quality_33-filterrobots-merge_euro-high_part_072",
+        "index_name": "fineweb-2-quality_33-filterrobots-merge_euro-high_part_072",
         "file_start_range": 142,
         "file_end_range": 144,
         "max_chunk_bytes": 100,
@@ -2691,10 +2691,10 @@
         "batch_size": 10000
       },
       "file_paths": {
-        "data_directory": "/capstor/scratch/cscs/inesaltemir/detokenized_output/swissai-fineweb-2-quality_33-filterrobots-merge_euro-high_part_*",
-        "es_data_directory": "/iopsstor/scratch/cscs/inesaltemir/es-data-septemberv1-swissai-fineweb-2-quality_33-filterrobots-merge_euro-high_part_072-927628",
-        "first_file": "/capstor/scratch/cscs/inesaltemir/detokenized_output/swissai-fineweb-2-quality_33-filterrobots-merge_euro-high_part_039/dump-6-merged.parquet",
-        "last_file": "/capstor/scratch/cscs/inesaltemir/detokenized_output/swissai-fineweb-2-quality_33-filterrobots-merge_euro-high_part_039/dump-60-merged.parquet"
+        "data_directory": "/detokenized_output/fineweb-2-quality_33-filterrobots-merge_euro-high_part_*",
+        "es_data_directory": "/es-data-septemberv1-fineweb-2-quality_33-filterrobots-merge_euro-high_part_072-927628",
+        "first_file": "/detokenized_output/fineweb-2-quality_33-filterrobots-merge_euro-high_part_039/dump-6-merged.parquet",
+        "last_file": "/detokenized_output/fineweb-2-quality_33-filterrobots-merge_euro-high_part_039/dump-60-merged.parquet"
       },
       "error": "Validation failed: Document count mismatch detected"
     },
@@ -2719,7 +2719,7 @@
         "index_to_raw_ratio": 0.0010219136996904026
       },
       "configuration": {
-        "index_name": "swissai-fineweb-2-quality_33-filterrobots-merge_euro-high_part_073",
+        "index_name": "fineweb-2-quality_33-filterrobots-merge_euro-high_part_073",
         "file_start_range": 144,
         "file_end_range": 146,
         "max_chunk_bytes": 100,
@@ -2728,10 +2728,10 @@
         "batch_size": 10000
       },
       "file_paths": {
-        "data_directory": "/capstor/scratch/cscs/inesaltemir/detokenized_output/swissai-fineweb-2-quality_33-filterrobots-merge_euro-high_part_*",
-        "es_data_directory": "/iopsstor/scratch/cscs/inesaltemir/es-data-septemberv1-swissai-fineweb-2-quality_33-filterrobots-merge_euro-high_part_073-927629",
-        "first_file": "/capstor/scratch/cscs/inesaltemir/detokenized_output/swissai-fineweb-2-quality_33-filterrobots-merge_euro-high_part_039/dump-61-merged.parquet",
-        "last_file": "/capstor/scratch/cscs/inesaltemir/detokenized_output/swissai-fineweb-2-quality_33-filterrobots-merge_euro-high_part_040/dump-62-merged.parquet"
+        "data_directory": "/detokenized_output/fineweb-2-quality_33-filterrobots-merge_euro-high_part_*",
+        "es_data_directory": "/es-data-septemberv1-fineweb-2-quality_33-filterrobots-merge_euro-high_part_073-927629",
+        "first_file": "/detokenized_output/fineweb-2-quality_33-filterrobots-merge_euro-high_part_039/dump-61-merged.parquet",
+        "last_file": "/detokenized_output/fineweb-2-quality_33-filterrobots-merge_euro-high_part_040/dump-62-merged.parquet"
       },
       "error": "Validation failed: Document count mismatch detected"
     },
@@ -2756,7 +2756,7 @@
         "index_to_raw_ratio": 0.001060186405287058
       },
       "configuration": {
-        "index_name": "swissai-fineweb-2-quality_33-filterrobots-merge_euro-high_part_074",
+        "index_name": "fineweb-2-quality_33-filterrobots-merge_euro-high_part_074",
         "file_start_range": 146,
         "file_end_range": 148,
         "max_chunk_bytes": 100,
@@ -2765,10 +2765,10 @@
         "batch_size": 10000
       },
       "file_paths": {
-        "data_directory": "/capstor/scratch/cscs/inesaltemir/detokenized_output/swissai-fineweb-2-quality_33-filterrobots-merge_euro-high_part_*",
-        "es_data_directory": "/iopsstor/scratch/cscs/inesaltemir/es-data-septemberv1-swissai-fineweb-2-quality_33-filterrobots-merge_euro-high_part_074-927630",
-        "first_file": "/capstor/scratch/cscs/inesaltemir/detokenized_output/swissai-fineweb-2-quality_33-filterrobots-merge_euro-high_part_040/dump-63-merged.parquet",
-        "last_file": "/capstor/scratch/cscs/inesaltemir/detokenized_output/swissai-fineweb-2-quality_33-filterrobots-merge_euro-high_part_040/dump-64-merged.parquet"
+        "data_directory": "/detokenized_output/fineweb-2-quality_33-filterrobots-merge_euro-high_part_*",
+        "es_data_directory": "/es-data-septemberv1-fineweb-2-quality_33-filterrobots-merge_euro-high_part_074-927630",
+        "first_file": "/detokenized_output/fineweb-2-quality_33-filterrobots-merge_euro-high_part_040/dump-63-merged.parquet",
+        "last_file": "/detokenized_output/fineweb-2-quality_33-filterrobots-merge_euro-high_part_040/dump-64-merged.parquet"
       },
       "error": "Validation failed: Document count mismatch detected"
     },
@@ -2793,7 +2793,7 @@
         "index_to_raw_ratio": 0.001047283335957179
       },
       "configuration": {
-        "index_name": "swissai-fineweb-2-quality_33-filterrobots-merge_euro-high_part_075",
+        "index_name": "fineweb-2-quality_33-filterrobots-merge_euro-high_part_075",
         "file_start_range": 148,
         "file_end_range": 150,
         "max_chunk_bytes": 100,
@@ -2802,10 +2802,10 @@
         "batch_size": 10000
       },
       "file_paths": {
-        "data_directory": "/capstor/scratch/cscs/inesaltemir/detokenized_output/swissai-fineweb-2-quality_33-filterrobots-merge_euro-high_part_*",
-        "es_data_directory": "/iopsstor/scratch/cscs/inesaltemir/es-data-septemberv1-swissai-fineweb-2-quality_33-filterrobots-merge_euro-high_part_075-927631",
-        "first_file": "/capstor/scratch/cscs/inesaltemir/detokenized_output/swissai-fineweb-2-quality_33-filterrobots-merge_euro-high_part_041/dump-65-merged.parquet",
-        "last_file": "/capstor/scratch/cscs/inesaltemir/detokenized_output/swissai-fineweb-2-quality_33-filterrobots-merge_euro-high_part_041/dump-66-merged.parquet"
+        "data_directory": "/detokenized_output/fineweb-2-quality_33-filterrobots-merge_euro-high_part_*",
+        "es_data_directory": "/es-data-septemberv1-fineweb-2-quality_33-filterrobots-merge_euro-high_part_075-927631",
+        "first_file": "/detokenized_output/fineweb-2-quality_33-filterrobots-merge_euro-high_part_041/dump-65-merged.parquet",
+        "last_file": "/detokenized_output/fineweb-2-quality_33-filterrobots-merge_euro-high_part_041/dump-66-merged.parquet"
       },
       "error": "Validation failed: Document count mismatch detected"
     },
@@ -2830,7 +2830,7 @@
         "index_to_raw_ratio": 0.0010492339273954561
       },
       "configuration": {
-        "index_name": "swissai-fineweb-2-quality_33-filterrobots-merge_euro-high_part_076",
+        "index_name": "fineweb-2-quality_33-filterrobots-merge_euro-high_part_076",
         "file_start_range": 150,
         "file_end_range": 152,
         "max_chunk_bytes": 100,
@@ -2839,10 +2839,10 @@
         "batch_size": 10000
       },
       "file_paths": {
-        "data_directory": "/capstor/scratch/cscs/inesaltemir/detokenized_output/swissai-fineweb-2-quality_33-filterrobots-merge_euro-high_part_*",
-        "es_data_directory": "/iopsstor/scratch/cscs/inesaltemir/es-data-septemberv1-swissai-fineweb-2-quality_33-filterrobots-merge_euro-high_part_076-927632",
-        "first_file": "/capstor/scratch/cscs/inesaltemir/detokenized_output/swissai-fineweb-2-quality_33-filterrobots-merge_euro-high_part_041/dump-67-merged.parquet",
-        "last_file": "/capstor/scratch/cscs/inesaltemir/detokenized_output/swissai-fineweb-2-quality_33-filterrobots-merge_euro-high_part_041/dump-68-merged.parquet"
+        "data_directory": "/detokenized_output/fineweb-2-quality_33-filterrobots-merge_euro-high_part_*",
+        "es_data_directory": "/es-data-septemberv1-fineweb-2-quality_33-filterrobots-merge_euro-high_part_076-927632",
+        "first_file": "/detokenized_output/fineweb-2-quality_33-filterrobots-merge_euro-high_part_041/dump-67-merged.parquet",
+        "last_file": "/detokenized_output/fineweb-2-quality_33-filterrobots-merge_euro-high_part_041/dump-68-merged.parquet"
       },
       "error": "Validation failed: Document count mismatch detected"
     },
@@ -2867,7 +2867,7 @@
         "index_to_raw_ratio": 0.001027542372881356
       },
       "configuration": {
-        "index_name": "swissai-fineweb-2-quality_33-filterrobots-merge_euro-high_part_077",
+        "index_name": "fineweb-2-quality_33-filterrobots-merge_euro-high_part_077",
         "file_start_range": 152,
         "file_end_range": 154,
         "max_chunk_bytes": 100,
@@ -2876,10 +2876,10 @@
         "batch_size": 10000
       },
       "file_paths": {
-        "data_directory": "/capstor/scratch/cscs/inesaltemir/detokenized_output/swissai-fineweb-2-quality_33-filterrobots-merge_euro-high_part_*",
-        "es_data_directory": "/iopsstor/scratch/cscs/inesaltemir/es-data-septemberv1-swissai-fineweb-2-quality_33-filterrobots-merge_euro-high_part_077-927633",
-        "first_file": "/capstor/scratch/cscs/inesaltemir/detokenized_output/swissai-fineweb-2-quality_33-filterrobots-merge_euro-high_part_042/dump-69-merged.parquet",
-        "last_file": "/capstor/scratch/cscs/inesaltemir/detokenized_output/swissai-fineweb-2-quality_33-filterrobots-merge_euro-high_part_042/dump-7-merged.parquet"
+        "data_directory": "/detokenized_output/fineweb-2-quality_33-filterrobots-merge_euro-high_part_*",
+        "es_data_directory": "/es-data-septemberv1-fineweb-2-quality_33-filterrobots-merge_euro-high_part_077-927633",
+        "first_file": "/detokenized_output/fineweb-2-quality_33-filterrobots-merge_euro-high_part_042/dump-69-merged.parquet",
+        "last_file": "/detokenized_output/fineweb-2-quality_33-filterrobots-merge_euro-high_part_042/dump-7-merged.parquet"
       },
       "error": "Validation failed: Document count mismatch detected"
     },
@@ -2904,7 +2904,7 @@
         "index_to_raw_ratio": 0.0011090265619240693
       },
       "configuration": {
-        "index_name": "swissai-fineweb-2-quality_33-filterrobots-merge_euro-high_part_078",
+        "index_name": "fineweb-2-quality_33-filterrobots-merge_euro-high_part_078",
         "file_start_range": 154,
         "file_end_range": 156,
         "max_chunk_bytes": 100,
@@ -2913,10 +2913,10 @@
         "batch_size": 10000
       },
       "file_paths": {
-        "data_directory": "/capstor/scratch/cscs/inesaltemir/detokenized_output/swissai-fineweb-2-quality_33-filterrobots-merge_euro-high_part_*",
-        "es_data_directory": "/iopsstor/scratch/cscs/inesaltemir/es-data-septemberv1-swissai-fineweb-2-quality_33-filterrobots-merge_euro-high_part_078-927634",
-        "first_file": "/capstor/scratch/cscs/inesaltemir/detokenized_output/swissai-fineweb-2-quality_33-filterrobots-merge_euro-high_part_042/dump-70-merged.parquet",
-        "last_file": "/capstor/scratch/cscs/inesaltemir/detokenized_output/swissai-fineweb-2-quality_33-filterrobots-merge_euro-high_part_042/dump-71-merged.parquet"
+        "data_directory": "/detokenized_output/fineweb-2-quality_33-filterrobots-merge_euro-high_part_*",
+        "es_data_directory": "/es-data-septemberv1-fineweb-2-quality_33-filterrobots-merge_euro-high_part_078-927634",
+        "first_file": "/detokenized_output/fineweb-2-quality_33-filterrobots-merge_euro-high_part_042/dump-70-merged.parquet",
+        "last_file": "/detokenized_output/fineweb-2-quality_33-filterrobots-merge_euro-high_part_042/dump-71-merged.parquet"
       },
       "error": "Validation failed: Document count mismatch detected"
     },
@@ -2941,7 +2941,7 @@
         "index_to_raw_ratio": 0.0010909221965933287
       },
       "configuration": {
-        "index_name": "swissai-fineweb-2-quality_33-filterrobots-merge_euro-high_part_079",
+        "index_name": "fineweb-2-quality_33-filterrobots-merge_euro-high_part_079",
         "file_start_range": 156,
         "file_end_range": 158,
         "max_chunk_bytes": 100,
@@ -2950,10 +2950,10 @@
         "batch_size": 10000
       },
       "file_paths": {
-        "data_directory": "/capstor/scratch/cscs/inesaltemir/detokenized_output/swissai-fineweb-2-quality_33-filterrobots-merge_euro-high_part_*",
-        "es_data_directory": "/iopsstor/scratch/cscs/inesaltemir/es-data-septemberv1-swissai-fineweb-2-quality_33-filterrobots-merge_euro-high_part_079-927635",
-        "first_file": "/capstor/scratch/cscs/inesaltemir/detokenized_output/swissai-fineweb-2-quality_33-filterrobots-merge_euro-high_part_043/dump-72-merged.parquet",
-        "last_file": "/capstor/scratch/cscs/inesaltemir/detokenized_output/swissai-fineweb-2-quality_33-filterrobots-merge_euro-high_part_043/dump-73-merged.parquet"
+        "data_directory": "/detokenized_output/fineweb-2-quality_33-filterrobots-merge_euro-high_part_*",
+        "es_data_directory": "/es-data-septemberv1-fineweb-2-quality_33-filterrobots-merge_euro-high_part_079-927635",
+        "first_file": "/detokenized_output/fineweb-2-quality_33-filterrobots-merge_euro-high_part_043/dump-72-merged.parquet",
+        "last_file": "/detokenized_output/fineweb-2-quality_33-filterrobots-merge_euro-high_part_043/dump-73-merged.parquet"
       },
       "error": "Validation failed: Document count mismatch detected"
     },
@@ -2978,7 +2978,7 @@
         "index_to_raw_ratio": 0.0010760336624374553
       },
       "configuration": {
-        "index_name": "swissai-fineweb-2-quality_33-filterrobots-merge_euro-high_part_080",
+        "index_name": "fineweb-2-quality_33-filterrobots-merge_euro-high_part_080",
         "file_start_range": 158,
         "file_end_range": 160,
         "max_chunk_bytes": 100,
@@ -2987,10 +2987,10 @@
         "batch_size": 10000
       },
       "file_paths": {
-        "data_directory": "/capstor/scratch/cscs/inesaltemir/detokenized_output/swissai-fineweb-2-quality_33-filterrobots-merge_euro-high_part_*",
-        "es_data_directory": "/iopsstor/scratch/cscs/inesaltemir/es-data-septemberv1-swissai-fineweb-2-quality_33-filterrobots-merge_euro-high_part_080-927636",
-        "first_file": "/capstor/scratch/cscs/inesaltemir/detokenized_output/swissai-fineweb-2-quality_33-filterrobots-merge_euro-high_part_043/dump-74-merged.parquet",
-        "last_file": "/capstor/scratch/cscs/inesaltemir/detokenized_output/swissai-fineweb-2-quality_33-filterrobots-merge_euro-high_part_044/dump-75-merged.parquet"
+        "data_directory": "/detokenized_output/fineweb-2-quality_33-filterrobots-merge_euro-high_part_*",
+        "es_data_directory": "/es-data-septemberv1-fineweb-2-quality_33-filterrobots-merge_euro-high_part_080-927636",
+        "first_file": "/detokenized_output/fineweb-2-quality_33-filterrobots-merge_euro-high_part_043/dump-74-merged.parquet",
+        "last_file": "/detokenized_output/fineweb-2-quality_33-filterrobots-merge_euro-high_part_044/dump-75-merged.parquet"
       },
       "error": "Validation failed: Document count mismatch detected"
     },
@@ -3015,7 +3015,7 @@
         "index_to_raw_ratio": 0.0011205688437599746
       },
       "configuration": {
-        "index_name": "swissai-fineweb-2-quality_33-filterrobots-merge_euro-high_part_081",
+        "index_name": "fineweb-2-quality_33-filterrobots-merge_euro-high_part_081",
         "file_start_range": 160,
         "file_end_range": 162,
         "max_chunk_bytes": 100,
@@ -3024,10 +3024,10 @@
         "batch_size": 10000
       },
       "file_paths": {
-        "data_directory": "/capstor/scratch/cscs/inesaltemir/detokenized_output/swissai-fineweb-2-quality_33-filterrobots-merge_euro-high_part_*",
-        "es_data_directory": "/iopsstor/scratch/cscs/inesaltemir/es-data-septemberv1-swissai-fineweb-2-quality_33-filterrobots-merge_euro-high_part_081-927637",
-        "first_file": "/capstor/scratch/cscs/inesaltemir/detokenized_output/swissai-fineweb-2-quality_33-filterrobots-merge_euro-high_part_044/dump-76-merged.parquet",
-        "last_file": "/capstor/scratch/cscs/inesaltemir/detokenized_output/swissai-fineweb-2-quality_33-filterrobots-merge_euro-high_part_044/dump-77-merged.parquet"
+        "data_directory": "/detokenized_output/fineweb-2-quality_33-filterrobots-merge_euro-high_part_*",
+        "es_data_directory": "/es-data-septemberv1-fineweb-2-quality_33-filterrobots-merge_euro-high_part_081-927637",
+        "first_file": "/detokenized_output/fineweb-2-quality_33-filterrobots-merge_euro-high_part_044/dump-76-merged.parquet",
+        "last_file": "/detokenized_output/fineweb-2-quality_33-filterrobots-merge_euro-high_part_044/dump-77-merged.parquet"
       },
       "error": "Validation failed: Document count mismatch detected"
     },
@@ -3052,7 +3052,7 @@
         "index_to_raw_ratio": 0.0010173932057705598
       },
       "configuration": {
-        "index_name": "swissai-fineweb-2-quality_33-filterrobots-merge_euro-high_part_082",
+        "index_name": "fineweb-2-quality_33-filterrobots-merge_euro-high_part_082",
         "file_start_range": 162,
         "file_end_range": 164,
         "max_chunk_bytes": 100,
@@ -3061,10 +3061,10 @@
         "batch_size": 10000
       },
       "file_paths": {
-        "data_directory": "/capstor/scratch/cscs/inesaltemir/detokenized_output/swissai-fineweb-2-quality_33-filterrobots-merge_euro-high_part_*",
-        "es_data_directory": "/iopsstor/scratch/cscs/inesaltemir/es-data-septemberv1-swissai-fineweb-2-quality_33-filterrobots-merge_euro-high_part_082-927638",
-        "first_file": "/capstor/scratch/cscs/inesaltemir/detokenized_output/swissai-fineweb-2-quality_33-filterrobots-merge_euro-high_part_044/dump-78-merged.parquet",
-        "last_file": "/capstor/scratch/cscs/inesaltemir/detokenized_output/swissai-fineweb-2-quality_33-filterrobots-merge_euro-high_part_045/dump-79-merged.parquet"
+        "data_directory": "/detokenized_output/fineweb-2-quality_33-filterrobots-merge_euro-high_part_*",
+        "es_data_directory": "/es-data-septemberv1-fineweb-2-quality_33-filterrobots-merge_euro-high_part_082-927638",
+        "first_file": "/detokenized_output/fineweb-2-quality_33-filterrobots-merge_euro-high_part_044/dump-78-merged.parquet",
+        "last_file": "/detokenized_output/fineweb-2-quality_33-filterrobots-merge_euro-high_part_045/dump-79-merged.parquet"
       },
       "error": "Validation failed: Document count mismatch detected"
     },
@@ -3089,7 +3089,7 @@
         "index_to_raw_ratio": 0.0010614663874570446
       },
       "configuration": {
-        "index_name": "swissai-fineweb-2-quality_33-filterrobots-merge_euro-high_part_083",
+        "index_name": "fineweb-2-quality_33-filterrobots-merge_euro-high_part_083",
         "file_start_range": 164,
         "file_end_range": 166,
         "max_chunk_bytes": 100,
@@ -3098,10 +3098,10 @@
         "batch_size": 10000
       },
       "file_paths": {
-        "data_directory": "/capstor/scratch/cscs/inesaltemir/detokenized_output/swissai-fineweb-2-quality_33-filterrobots-merge_euro-high_part_*",
-        "es_data_directory": "/iopsstor/scratch/cscs/inesaltemir/es-data-septemberv1-swissai-fineweb-2-quality_33-filterrobots-merge_euro-high_part_083-927639",
-        "first_file": "/capstor/scratch/cscs/inesaltemir/detokenized_output/swissai-fineweb-2-quality_33-filterrobots-merge_euro-high_part_045/dump-8-merged.parquet",
-        "last_file": "/capstor/scratch/cscs/inesaltemir/detokenized_output/swissai-fineweb-2-quality_33-filterrobots-merge_euro-high_part_045/dump-80-merged.parquet"
+        "data_directory": "/detokenized_output/fineweb-2-quality_33-filterrobots-merge_euro-high_part_*",
+        "es_data_directory": "/es-data-septemberv1-fineweb-2-quality_33-filterrobots-merge_euro-high_part_083-927639",
+        "first_file": "/detokenized_output/fineweb-2-quality_33-filterrobots-merge_euro-high_part_045/dump-8-merged.parquet",
+        "last_file": "/detokenized_output/fineweb-2-quality_33-filterrobots-merge_euro-high_part_045/dump-80-merged.parquet"
       },
       "error": "Validation failed: Document count mismatch detected"
     },
@@ -3126,7 +3126,7 @@
         "index_to_raw_ratio": 0.0010676314306807585
       },
       "configuration": {
-        "index_name": "swissai-fineweb-2-quality_33-filterrobots-merge_euro-high_part_084",
+        "index_name": "fineweb-2-quality_33-filterrobots-merge_euro-high_part_084",
         "file_start_range": 166,
         "file_end_range": 168,
         "max_chunk_bytes": 100,
@@ -3135,10 +3135,10 @@
         "batch_size": 10000
       },
       "file_paths": {
-        "data_directory": "/capstor/scratch/cscs/inesaltemir/detokenized_output/swissai-fineweb-2-quality_33-filterrobots-merge_euro-high_part_*",
-        "es_data_directory": "/iopsstor/scratch/cscs/inesaltemir/es-data-septemberv1-swissai-fineweb-2-quality_33-filterrobots-merge_euro-high_part_084-927640",
-        "first_file": "/capstor/scratch/cscs/inesaltemir/detokenized_output/swissai-fineweb-2-quality_33-filterrobots-merge_euro-high_part_045/dump-81-merged.parquet",
-        "last_file": "/capstor/scratch/cscs/inesaltemir/detokenized_output/swissai-fineweb-2-quality_33-filterrobots-merge_euro-high_part_046/dump-82-merged.parquet"
+        "data_directory": "/detokenized_output/fineweb-2-quality_33-filterrobots-merge_euro-high_part_*",
+        "es_data_directory": "/es-data-septemberv1-fineweb-2-quality_33-filterrobots-merge_euro-high_part_084-927640",
+        "first_file": "/detokenized_output/fineweb-2-quality_33-filterrobots-merge_euro-high_part_045/dump-81-merged.parquet",
+        "last_file": "/detokenized_output/fineweb-2-quality_33-filterrobots-merge_euro-high_part_046/dump-82-merged.parquet"
       },
       "error": "Validation failed: Document count mismatch detected"
     },
@@ -3163,7 +3163,7 @@
         "index_to_raw_ratio": 0.0010367685475444095
       },
       "configuration": {
-        "index_name": "swissai-fineweb-2-quality_33-filterrobots-merge_euro-high_part_085",
+        "index_name": "fineweb-2-quality_33-filterrobots-merge_euro-high_part_085",
         "file_start_range": 168,
         "file_end_range": 170,
         "max_chunk_bytes": 100,
@@ -3172,10 +3172,10 @@
         "batch_size": 10000
       },
       "file_paths": {
-        "data_directory": "/capstor/scratch/cscs/inesaltemir/detokenized_output/swissai-fineweb-2-quality_33-filterrobots-merge_euro-high_part_*",
-        "es_data_directory": "/iopsstor/scratch/cscs/inesaltemir/es-data-septemberv1-swissai-fineweb-2-quality_33-filterrobots-merge_euro-high_part_085-927641",
-        "first_file": "/capstor/scratch/cscs/inesaltemir/detokenized_output/swissai-fineweb-2-quality_33-filterrobots-merge_euro-high_part_046/dump-83-merged.parquet",
-        "last_file": "/capstor/scratch/cscs/inesaltemir/detokenized_output/swissai-fineweb-2-quality_33-filterrobots-merge_euro-high_part_046/dump-84-merged.parquet"
+        "data_directory": "/detokenized_output/fineweb-2-quality_33-filterrobots-merge_euro-high_part_*",
+        "es_data_directory": "/es-data-septemberv1-fineweb-2-quality_33-filterrobots-merge_euro-high_part_085-927641",
+        "first_file": "/detokenized_output/fineweb-2-quality_33-filterrobots-merge_euro-high_part_046/dump-83-merged.parquet",
+        "last_file": "/detokenized_output/fineweb-2-quality_33-filterrobots-merge_euro-high_part_046/dump-84-merged.parquet"
       },
       "error": "Validation failed: Document count mismatch detected"
     },
@@ -3200,7 +3200,7 @@
         "index_to_raw_ratio": 0.0011975740131578948
       },
       "configuration": {
-        "index_name": "swissai-fineweb-2-quality_33-filterrobots-merge_euro-high_part_086",
+        "index_name": "fineweb-2-quality_33-filterrobots-merge_euro-high_part_086",
         "file_start_range": 170,
         "file_end_range": 172,
         "max_chunk_bytes": 100,
@@ -3209,10 +3209,10 @@
         "batch_size": 10000
       },
       "file_paths": {
-        "data_directory": "/capstor/scratch/cscs/inesaltemir/detokenized_output/swissai-fineweb-2-quality_33-filterrobots-merge_euro-high_part_*",
-        "es_data_directory": "/iopsstor/scratch/cscs/inesaltemir/es-data-septemberv1-swissai-fineweb-2-quality_33-filterrobots-merge_euro-high_part_086-927642",
-        "first_file": "/capstor/scratch/cscs/inesaltemir/detokenized_output/swissai-fineweb-2-quality_33-filterrobots-merge_euro-high_part_046/dump-85-merged.parquet",
-        "last_file": "/capstor/scratch/cscs/inesaltemir/detokenized_output/swissai-fineweb-2-quality_33-filterrobots-merge_euro-high_part_047/dump-86-merged.parquet"
+        "data_directory": "/detokenized_output/fineweb-2-quality_33-filterrobots-merge_euro-high_part_*",
+        "es_data_directory": "/es-data-septemberv1-fineweb-2-quality_33-filterrobots-merge_euro-high_part_086-927642",
+        "first_file": "/detokenized_output/fineweb-2-quality_33-filterrobots-merge_euro-high_part_046/dump-85-merged.parquet",
+        "last_file": "/detokenized_output/fineweb-2-quality_33-filterrobots-merge_euro-high_part_047/dump-86-merged.parquet"
       },
       "error": "Validation failed: Document count mismatch detected"
     },
@@ -3237,7 +3237,7 @@
         "index_to_raw_ratio": 0.0012148776437093274
       },
       "configuration": {
-        "index_name": "swissai-fineweb-2-quality_33-filterrobots-merge_euro-high_part_087",
+        "index_name": "fineweb-2-quality_33-filterrobots-merge_euro-high_part_087",
         "file_start_range": 172,
         "file_end_range": 174,
         "max_chunk_bytes": 100,
@@ -3246,10 +3246,10 @@
         "batch_size": 10000
       },
       "file_paths": {
-        "data_directory": "/capstor/scratch/cscs/inesaltemir/detokenized_output/swissai-fineweb-2-quality_33-filterrobots-merge_euro-high_part_*",
-        "es_data_directory": "/iopsstor/scratch/cscs/inesaltemir/es-data-septemberv1-swissai-fineweb-2-quality_33-filterrobots-merge_euro-high_part_087-927643",
-        "first_file": "/capstor/scratch/cscs/inesaltemir/detokenized_output/swissai-fineweb-2-quality_33-filterrobots-merge_euro-high_part_047/dump-87-merged.parquet",
-        "last_file": "/capstor/scratch/cscs/inesaltemir/detokenized_output/swissai-fineweb-2-quality_33-filterrobots-merge_euro-high_part_047/dump-88-merged.parquet"
+        "data_directory": "/detokenized_output/fineweb-2-quality_33-filterrobots-merge_euro-high_part_*",
+        "es_data_directory": "/es-data-septemberv1-fineweb-2-quality_33-filterrobots-merge_euro-high_part_087-927643",
+        "first_file": "/detokenized_output/fineweb-2-quality_33-filterrobots-merge_euro-high_part_047/dump-87-merged.parquet",
+        "last_file": "/detokenized_output/fineweb-2-quality_33-filterrobots-merge_euro-high_part_047/dump-88-merged.parquet"
       },
       "error": "Validation failed: Document count mismatch detected"
     },
@@ -3274,7 +3274,7 @@
         "index_to_raw_ratio": 0.0010939761793256131
       },
       "configuration": {
-        "index_name": "swissai-fineweb-2-quality_33-filterrobots-merge_euro-high_part_088",
+        "index_name": "fineweb-2-quality_33-filterrobots-merge_euro-high_part_088",
         "file_start_range": 174,
         "file_end_range": 176,
         "max_chunk_bytes": 100,
@@ -3283,10 +3283,10 @@
         "batch_size": 10000
       },
       "file_paths": {
-        "data_directory": "/capstor/scratch/cscs/inesaltemir/detokenized_output/swissai-fineweb-2-quality_33-filterrobots-merge_euro-high_part_*",
-        "es_data_directory": "/iopsstor/scratch/cscs/inesaltemir/es-data-septemberv1-swissai-fineweb-2-quality_33-filterrobots-merge_euro-high_part_088-927644",
-        "first_file": "/capstor/scratch/cscs/inesaltemir/detokenized_output/swissai-fineweb-2-quality_33-filterrobots-merge_euro-high_part_048/dump-89-merged.parquet",
-        "last_file": "/capstor/scratch/cscs/inesaltemir/detokenized_output/swissai-fineweb-2-quality_33-filterrobots-merge_euro-high_part_048/dump-9-merged.parquet"
+        "data_directory": "/detokenized_output/fineweb-2-quality_33-filterrobots-merge_euro-high_part_*",
+        "es_data_directory": "/es-data-septemberv1-fineweb-2-quality_33-filterrobots-merge_euro-high_part_088-927644",
+        "first_file": "/detokenized_output/fineweb-2-quality_33-filterrobots-merge_euro-high_part_048/dump-89-merged.parquet",
+        "last_file": "/detokenized_output/fineweb-2-quality_33-filterrobots-merge_euro-high_part_048/dump-9-merged.parquet"
       },
       "error": "Validation failed: Document count mismatch detected"
     },
@@ -3311,7 +3311,7 @@
         "index_to_raw_ratio": 0.0011249389233514615
       },
       "configuration": {
-        "index_name": "swissai-fineweb-2-quality_33-filterrobots-merge_euro-high_part_089",
+        "index_name": "fineweb-2-quality_33-filterrobots-merge_euro-high_part_089",
         "file_start_range": 176,
         "file_end_range": 178,
         "max_chunk_bytes": 100,
@@ -3320,10 +3320,10 @@
         "batch_size": 10000
       },
       "file_paths": {
-        "data_directory": "/capstor/scratch/cscs/inesaltemir/detokenized_output/swissai-fineweb-2-quality_33-filterrobots-merge_euro-high_part_*",
-        "es_data_directory": "/iopsstor/scratch/cscs/inesaltemir/es-data-septemberv1-swissai-fineweb-2-quality_33-filterrobots-merge_euro-high_part_089-927645",
-        "first_file": "/capstor/scratch/cscs/inesaltemir/detokenized_output/swissai-fineweb-2-quality_33-filterrobots-merge_euro-high_part_048/dump-90-merged.parquet",
-        "last_file": "/capstor/scratch/cscs/inesaltemir/detokenized_output/swissai-fineweb-2-quality_33-filterrobots-merge_euro-high_part_048/dump-91-merged.parquet"
+        "data_directory": "/detokenized_output/fineweb-2-quality_33-filterrobots-merge_euro-high_part_*",
+        "es_data_directory": "/es-data-septemberv1-fineweb-2-quality_33-filterrobots-merge_euro-high_part_089-927645",
+        "first_file": "/detokenized_output/fineweb-2-quality_33-filterrobots-merge_euro-high_part_048/dump-90-merged.parquet",
+        "last_file": "/detokenized_output/fineweb-2-quality_33-filterrobots-merge_euro-high_part_048/dump-91-merged.parquet"
       },
       "error": "Validation failed: Document count mismatch detected"
     },
@@ -3348,7 +3348,7 @@
         "index_to_raw_ratio": 0.0010123508935050798
       },
       "configuration": {
-        "index_name": "swissai-fineweb-2-quality_33-filterrobots-merge_euro-high_part_090",
+        "index_name": "fineweb-2-quality_33-filterrobots-merge_euro-high_part_090",
         "file_start_range": 178,
         "file_end_range": 180,
         "max_chunk_bytes": 100,
@@ -3357,10 +3357,10 @@
         "batch_size": 10000
       },
       "file_paths": {
-        "data_directory": "/capstor/scratch/cscs/inesaltemir/detokenized_output/swissai-fineweb-2-quality_33-filterrobots-merge_euro-high_part_*",
-        "es_data_directory": "/iopsstor/scratch/cscs/inesaltemir/es-data-septemberv1-swissai-fineweb-2-quality_33-filterrobots-merge_euro-high_part_090-927646",
-        "first_file": "/capstor/scratch/cscs/inesaltemir/detokenized_output/swissai-fineweb-2-quality_33-filterrobots-merge_euro-high_part_049/dump-92-merged.parquet",
-        "last_file": "/capstor/scratch/cscs/inesaltemir/detokenized_output/swissai-fineweb-2-quality_33-filterrobots-merge_euro-high_part_049/dump-93-merged.parquet"
+        "data_directory": "/detokenized_output/fineweb-2-quality_33-filterrobots-merge_euro-high_part_*",
+        "es_data_directory": "/es-data-septemberv1-fineweb-2-quality_33-filterrobots-merge_euro-high_part_090-927646",
+        "first_file": "/detokenized_output/fineweb-2-quality_33-filterrobots-merge_euro-high_part_049/dump-92-merged.parquet",
+        "last_file": "/detokenized_output/fineweb-2-quality_33-filterrobots-merge_euro-high_part_049/dump-93-merged.parquet"
       },
       "error": "Validation failed: Document count mismatch detected"
     },
@@ -3385,7 +3385,7 @@
         "index_to_raw_ratio": 0.001015755643812709
       },
       "configuration": {
-        "index_name": "swissai-fineweb-2-quality_33-filterrobots-merge_euro-high_part_091",
+        "index_name": "fineweb-2-quality_33-filterrobots-merge_euro-high_part_091",
         "file_start_range": 180,
         "file_end_range": 182,
         "max_chunk_bytes": 100,
@@ -3394,10 +3394,10 @@
         "batch_size": 10000
       },
       "file_paths": {
-        "data_directory": "/capstor/scratch/cscs/inesaltemir/detokenized_output/swissai-fineweb-2-quality_33-filterrobots-merge_euro-high_part_*",
-        "es_data_directory": "/iopsstor/scratch/cscs/inesaltemir/es-data-septemberv1-swissai-fineweb-2-quality_33-filterrobots-merge_euro-high_part_091-927647",
-        "first_file": "/capstor/scratch/cscs/inesaltemir/detokenized_output/swissai-fineweb-2-quality_33-filterrobots-merge_euro-high_part_049/dump-94-merged.parquet",
-        "last_file": "/capstor/scratch/cscs/inesaltemir/detokenized_output/swissai-fineweb-2-quality_33-filterrobots-merge_euro-high_part_049/dump-95-merged.parquet"
+        "data_directory": "/detokenized_output/fineweb-2-quality_33-filterrobots-merge_euro-high_part_*",
+        "es_data_directory": "/es-data-septemberv1-fineweb-2-quality_33-filterrobots-merge_euro-high_part_091-927647",
+        "first_file": "/detokenized_output/fineweb-2-quality_33-filterrobots-merge_euro-high_part_049/dump-94-merged.parquet",
+        "last_file": "/detokenized_output/fineweb-2-quality_33-filterrobots-merge_euro-high_part_049/dump-95-merged.parquet"
       },
       "error": "Validation failed: Document count mismatch detected"
     },
@@ -3422,7 +3422,7 @@
         "index_to_raw_ratio": 0.0010723039215686275
       },
       "configuration": {
-        "index_name": "swissai-fineweb-2-quality_33-filterrobots-merge_euro-high_part_092",
+        "index_name": "fineweb-2-quality_33-filterrobots-merge_euro-high_part_092",
         "file_start_range": 182,
         "file_end_range": 184,
         "max_chunk_bytes": 100,
@@ -3431,10 +3431,10 @@
         "batch_size": 10000
       },
       "file_paths": {
-        "data_directory": "/capstor/scratch/cscs/inesaltemir/detokenized_output/swissai-fineweb-2-quality_33-filterrobots-merge_euro-high_part_*",
-        "es_data_directory": "/iopsstor/scratch/cscs/inesaltemir/es-data-septemberv1-swissai-fineweb-2-quality_33-filterrobots-merge_euro-high_part_092-927648",
-        "first_file": "/capstor/scratch/cscs/inesaltemir/detokenized_output/swissai-fineweb-2-quality_33-filterrobots-merge_euro-high_part_050/dump-96-merged.parquet",
-        "last_file": "/capstor/scratch/cscs/inesaltemir/detokenized_output/swissai-fineweb-2-quality_33-filterrobots-merge_euro-high_part_050/dump-97-merged.parquet"
+        "data_directory": "/detokenized_output/fineweb-2-quality_33-filterrobots-merge_euro-high_part_*",
+        "es_data_directory": "/es-data-septemberv1-fineweb-2-quality_33-filterrobots-merge_euro-high_part_092-927648",
+        "first_file": "/detokenized_output/fineweb-2-quality_33-filterrobots-merge_euro-high_part_050/dump-96-merged.parquet",
+        "last_file": "/detokenized_output/fineweb-2-quality_33-filterrobots-merge_euro-high_part_050/dump-97-merged.parquet"
       },
       "error": "Validation failed: Document count mismatch detected"
     },
@@ -3459,7 +3459,7 @@
         "index_to_raw_ratio": 0.0010552002039730401
       },
       "configuration": {
-        "index_name": "swissai-fineweb-2-quality_33-filterrobots-merge_euro-high_part_093",
+        "index_name": "fineweb-2-quality_33-filterrobots-merge_euro-high_part_093",
         "file_start_range": 184,
         "file_end_range": 186,
         "max_chunk_bytes": 100,
@@ -3468,107 +3468,107 @@
         "batch_size": 10000
       },
       "file_paths": {
-        "data_directory": "/capstor/scratch/cscs/inesaltemir/detokenized_output/swissai-fineweb-2-quality_33-filterrobots-merge_euro-high_part_*",
-        "es_data_directory": "/iopsstor/scratch/cscs/inesaltemir/es-data-septemberv1-swissai-fineweb-2-quality_33-filterrobots-merge_euro-high_part_093-927649",
-        "first_file": "/capstor/scratch/cscs/inesaltemir/detokenized_output/swissai-fineweb-2-quality_33-filterrobots-merge_euro-high_part_050/dump-98-merged.parquet",
-        "last_file": "/capstor/scratch/cscs/inesaltemir/detokenized_output/swissai-fineweb-2-quality_33-filterrobots-merge_euro-high_part_050/dump-99-merged.parquet"
+        "data_directory": "/detokenized_output/fineweb-2-quality_33-filterrobots-merge_euro-high_part_*",
+        "es_data_directory": "/es-data-septemberv1-fineweb-2-quality_33-filterrobots-merge_euro-high_part_093-927649",
+        "first_file": "/detokenized_output/fineweb-2-quality_33-filterrobots-merge_euro-high_part_050/dump-98-merged.parquet",
+        "last_file": "/detokenized_output/fineweb-2-quality_33-filterrobots-merge_euro-high_part_050/dump-99-merged.parquet"
       },
       "error": "Validation failed: Document count mismatch detected"
     }
   ],
   "es_data_directories": [
-    "/iopsstor/scratch/cscs/inesaltemir/es-data-septemberv1-swissai-fineweb-2-quality_33-filterrobots-merge_euro-high_part_001-927557",
-    "/iopsstor/scratch/cscs/inesaltemir/es-data-septemberv1-swissai-fineweb-2-quality_33-filterrobots-merge_euro-high_part_002-927558",
-    "/iopsstor/scratch/cscs/inesaltemir/es-data-septemberv1-swissai-fineweb-2-quality_33-filterrobots-merge_euro-high_part_003-927559",
-    "/iopsstor/scratch/cscs/inesaltemir/es-data-septemberv1-swissai-fineweb-2-quality_33-filterrobots-merge_euro-high_part_004-927560",
-    "/iopsstor/scratch/cscs/inesaltemir/es-data-septemberv1-swissai-fineweb-2-quality_33-filterrobots-merge_euro-high_part_005-927561",
-    "/iopsstor/scratch/cscs/inesaltemir/es-data-septemberv1-swissai-fineweb-2-quality_33-filterrobots-merge_euro-high_part_006-927562",
-    "/iopsstor/scratch/cscs/inesaltemir/es-data-septemberv1-swissai-fineweb-2-quality_33-filterrobots-merge_euro-high_part_007-927563",
-    "/iopsstor/scratch/cscs/inesaltemir/es-data-septemberv1-swissai-fineweb-2-quality_33-filterrobots-merge_euro-high_part_008-927564",
-    "/iopsstor/scratch/cscs/inesaltemir/es-data-septemberv1-swissai-fineweb-2-quality_33-filterrobots-merge_euro-high_part_009-927565",
-    "/iopsstor/scratch/cscs/inesaltemir/es-data-septemberv1-swissai-fineweb-2-quality_33-filterrobots-merge_euro-high_part_010-927566",
-    "/iopsstor/scratch/cscs/inesaltemir/es-data-septemberv1-swissai-fineweb-2-quality_33-filterrobots-merge_euro-high_part_011-927567",
-    "/iopsstor/scratch/cscs/inesaltemir/es-data-septemberv1-swissai-fineweb-2-quality_33-filterrobots-merge_euro-high_part_012-927568",
-    "/iopsstor/scratch/cscs/inesaltemir/es-data-septemberv1-swissai-fineweb-2-quality_33-filterrobots-merge_euro-high_part_013-927569",
-    "/iopsstor/scratch/cscs/inesaltemir/es-data-septemberv1-swissai-fineweb-2-quality_33-filterrobots-merge_euro-high_part_014-927570",
-    "/iopsstor/scratch/cscs/inesaltemir/es-data-septemberv1-swissai-fineweb-2-quality_33-filterrobots-merge_euro-high_part_015-927571",
-    "/iopsstor/scratch/cscs/inesaltemir/es-data-septemberv1-swissai-fineweb-2-quality_33-filterrobots-merge_euro-high_part_016-927572",
-    "/iopsstor/scratch/cscs/inesaltemir/es-data-septemberv1-swissai-fineweb-2-quality_33-filterrobots-merge_euro-high_part_017-927573",
-    "/iopsstor/scratch/cscs/inesaltemir/es-data-septemberv1-swissai-fineweb-2-quality_33-filterrobots-merge_euro-high_part_018-927574",
-    "/iopsstor/scratch/cscs/inesaltemir/es-data-septemberv1-swissai-fineweb-2-quality_33-filterrobots-merge_euro-high_part_019-927575",
-    "/iopsstor/scratch/cscs/inesaltemir/es-data-septemberv1-swissai-fineweb-2-quality_33-filterrobots-merge_euro-high_part_020-927576",
-    "/iopsstor/scratch/cscs/inesaltemir/es-data-septemberv1-swissai-fineweb-2-quality_33-filterrobots-merge_euro-high_part_021-927577",
-    "/iopsstor/scratch/cscs/inesaltemir/es-data-septemberv1-swissai-fineweb-2-quality_33-filterrobots-merge_euro-high_part_022-927578",
-    "/iopsstor/scratch/cscs/inesaltemir/es-data-septemberv1-swissai-fineweb-2-quality_33-filterrobots-merge_euro-high_part_023-927579",
-    "/iopsstor/scratch/cscs/inesaltemir/es-data-septemberv1-swissai-fineweb-2-quality_33-filterrobots-merge_euro-high_part_024-927580",
-    "/iopsstor/scratch/cscs/inesaltemir/es-data-septemberv1-swissai-fineweb-2-quality_33-filterrobots-merge_euro-high_part_025-927581",
-    "/iopsstor/scratch/cscs/inesaltemir/es-data-septemberv1-swissai-fineweb-2-quality_33-filterrobots-merge_euro-high_part_026-927582",
-    "/iopsstor/scratch/cscs/inesaltemir/es-data-septemberv1-swissai-fineweb-2-quality_33-filterrobots-merge_euro-high_part_027-927583",
-    "/iopsstor/scratch/cscs/inesaltemir/es-data-septemberv1-swissai-fineweb-2-quality_33-filterrobots-merge_euro-high_part_028-927584",
-    "/iopsstor/scratch/cscs/inesaltemir/es-data-septemberv1-swissai-fineweb-2-quality_33-filterrobots-merge_euro-high_part_029-927585",
-    "/iopsstor/scratch/cscs/inesaltemir/es-data-septemberv1-swissai-fineweb-2-quality_33-filterrobots-merge_euro-high_part_030-927586",
-    "/iopsstor/scratch/cscs/inesaltemir/es-data-septemberv1-swissai-fineweb-2-quality_33-filterrobots-merge_euro-high_part_031-927587",
-    "/iopsstor/scratch/cscs/inesaltemir/es-data-septemberv1-swissai-fineweb-2-quality_33-filterrobots-merge_euro-high_part_032-927588",
-    "/iopsstor/scratch/cscs/inesaltemir/es-data-septemberv1-swissai-fineweb-2-quality_33-filterrobots-merge_euro-high_part_033-927589",
-    "/iopsstor/scratch/cscs/inesaltemir/es-data-septemberv1-swissai-fineweb-2-quality_33-filterrobots-merge_euro-high_part_034-927590",
-    "/iopsstor/scratch/cscs/inesaltemir/es-data-septemberv1-swissai-fineweb-2-quality_33-filterrobots-merge_euro-high_part_035-927591",
-    "/iopsstor/scratch/cscs/inesaltemir/es-data-septemberv1-swissai-fineweb-2-quality_33-filterrobots-merge_euro-high_part_036-927592",
-    "/iopsstor/scratch/cscs/inesaltemir/es-data-septemberv1-swissai-fineweb-2-quality_33-filterrobots-merge_euro-high_part_037-927593",
-    "/iopsstor/scratch/cscs/inesaltemir/es-data-septemberv1-swissai-fineweb-2-quality_33-filterrobots-merge_euro-high_part_038-927594",
-    "/iopsstor/scratch/cscs/inesaltemir/es-data-septemberv1-swissai-fineweb-2-quality_33-filterrobots-merge_euro-high_part_039-927595",
-    "/iopsstor/scratch/cscs/inesaltemir/es-data-septemberv1-swissai-fineweb-2-quality_33-filterrobots-merge_euro-high_part_040-927596",
-    "/iopsstor/scratch/cscs/inesaltemir/es-data-septemberv1-swissai-fineweb-2-quality_33-filterrobots-merge_euro-high_part_041-927597",
-    "/iopsstor/scratch/cscs/inesaltemir/es-data-septemberv1-swissai-fineweb-2-quality_33-filterrobots-merge_euro-high_part_042-927598",
-    "/iopsstor/scratch/cscs/inesaltemir/es-data-septemberv1-swissai-fineweb-2-quality_33-filterrobots-merge_euro-high_part_043-927599",
-    "/iopsstor/scratch/cscs/inesaltemir/es-data-septemberv1-swissai-fineweb-2-quality_33-filterrobots-merge_euro-high_part_044-927600",
-    "/iopsstor/scratch/cscs/inesaltemir/es-data-septemberv1-swissai-fineweb-2-quality_33-filterrobots-merge_euro-high_part_045-927601",
-    "/iopsstor/scratch/cscs/inesaltemir/es-data-septemberv1-swissai-fineweb-2-quality_33-filterrobots-merge_euro-high_part_046-927602",
-    "/iopsstor/scratch/cscs/inesaltemir/es-data-septemberv1-swissai-fineweb-2-quality_33-filterrobots-merge_euro-high_part_047-927603",
-    "/iopsstor/scratch/cscs/inesaltemir/es-data-septemberv1-swissai-fineweb-2-quality_33-filterrobots-merge_euro-high_part_048-927604",
-    "/iopsstor/scratch/cscs/inesaltemir/es-data-septemberv1-swissai-fineweb-2-quality_33-filterrobots-merge_euro-high_part_049-927605",
-    "/iopsstor/scratch/cscs/inesaltemir/es-data-septemberv1-swissai-fineweb-2-quality_33-filterrobots-merge_euro-high_part_050-927606",
-    "/iopsstor/scratch/cscs/inesaltemir/es-data-septemberv1-swissai-fineweb-2-quality_33-filterrobots-merge_euro-high_part_051-927607",
-    "/iopsstor/scratch/cscs/inesaltemir/es-data-septemberv1-swissai-fineweb-2-quality_33-filterrobots-merge_euro-high_part_052-927608",
-    "/iopsstor/scratch/cscs/inesaltemir/es-data-septemberv1-swissai-fineweb-2-quality_33-filterrobots-merge_euro-high_part_053-927609",
-    "/iopsstor/scratch/cscs/inesaltemir/es-data-septemberv1-swissai-fineweb-2-quality_33-filterrobots-merge_euro-high_part_054-927610",
-    "/iopsstor/scratch/cscs/inesaltemir/es-data-septemberv1-swissai-fineweb-2-quality_33-filterrobots-merge_euro-high_part_055-927611",
-    "/iopsstor/scratch/cscs/inesaltemir/es-data-septemberv1-swissai-fineweb-2-quality_33-filterrobots-merge_euro-high_part_056-927612",
-    "/iopsstor/scratch/cscs/inesaltemir/es-data-septemberv1-swissai-fineweb-2-quality_33-filterrobots-merge_euro-high_part_057-927613",
-    "/iopsstor/scratch/cscs/inesaltemir/es-data-septemberv1-swissai-fineweb-2-quality_33-filterrobots-merge_euro-high_part_058-927614",
-    "/iopsstor/scratch/cscs/inesaltemir/es-data-septemberv1-swissai-fineweb-2-quality_33-filterrobots-merge_euro-high_part_059-927615",
-    "/iopsstor/scratch/cscs/inesaltemir/es-data-septemberv1-swissai-fineweb-2-quality_33-filterrobots-merge_euro-high_part_060-927616",
-    "/iopsstor/scratch/cscs/inesaltemir/es-data-septemberv1-swissai-fineweb-2-quality_33-filterrobots-merge_euro-high_part_061-927617",
-    "/iopsstor/scratch/cscs/inesaltemir/es-data-septemberv1-swissai-fineweb-2-quality_33-filterrobots-merge_euro-high_part_062-927618",
-    "/iopsstor/scratch/cscs/inesaltemir/es-data-septemberv1-swissai-fineweb-2-quality_33-filterrobots-merge_euro-high_part_063-927619",
-    "/iopsstor/scratch/cscs/inesaltemir/es-data-septemberv1-swissai-fineweb-2-quality_33-filterrobots-merge_euro-high_part_064-927620",
-    "/iopsstor/scratch/cscs/inesaltemir/es-data-septemberv1-swissai-fineweb-2-quality_33-filterrobots-merge_euro-high_part_065-927621",
-    "/iopsstor/scratch/cscs/inesaltemir/es-data-septemberv1-swissai-fineweb-2-quality_33-filterrobots-merge_euro-high_part_066-927622",
-    "/iopsstor/scratch/cscs/inesaltemir/es-data-septemberv1-swissai-fineweb-2-quality_33-filterrobots-merge_euro-high_part_067-927623",
-    "/iopsstor/scratch/cscs/inesaltemir/es-data-septemberv1-swissai-fineweb-2-quality_33-filterrobots-merge_euro-high_part_068-927624",
-    "/iopsstor/scratch/cscs/inesaltemir/es-data-septemberv1-swissai-fineweb-2-quality_33-filterrobots-merge_euro-high_part_069-927625",
-    "/iopsstor/scratch/cscs/inesaltemir/es-data-septemberv1-swissai-fineweb-2-quality_33-filterrobots-merge_euro-high_part_070-927626",
-    "/iopsstor/scratch/cscs/inesaltemir/es-data-septemberv1-swissai-fineweb-2-quality_33-filterrobots-merge_euro-high_part_071-927627",
-    "/iopsstor/scratch/cscs/inesaltemir/es-data-septemberv1-swissai-fineweb-2-quality_33-filterrobots-merge_euro-high_part_072-927628",
-    "/iopsstor/scratch/cscs/inesaltemir/es-data-septemberv1-swissai-fineweb-2-quality_33-filterrobots-merge_euro-high_part_073-927629",
-    "/iopsstor/scratch/cscs/inesaltemir/es-data-septemberv1-swissai-fineweb-2-quality_33-filterrobots-merge_euro-high_part_074-927630",
-    "/iopsstor/scratch/cscs/inesaltemir/es-data-septemberv1-swissai-fineweb-2-quality_33-filterrobots-merge_euro-high_part_075-927631",
-    "/iopsstor/scratch/cscs/inesaltemir/es-data-septemberv1-swissai-fineweb-2-quality_33-filterrobots-merge_euro-high_part_076-927632",
-    "/iopsstor/scratch/cscs/inesaltemir/es-data-septemberv1-swissai-fineweb-2-quality_33-filterrobots-merge_euro-high_part_077-927633",
-    "/iopsstor/scratch/cscs/inesaltemir/es-data-septemberv1-swissai-fineweb-2-quality_33-filterrobots-merge_euro-high_part_078-927634",
-    "/iopsstor/scratch/cscs/inesaltemir/es-data-septemberv1-swissai-fineweb-2-quality_33-filterrobots-merge_euro-high_part_079-927635",
-    "/iopsstor/scratch/cscs/inesaltemir/es-data-septemberv1-swissai-fineweb-2-quality_33-filterrobots-merge_euro-high_part_080-927636",
-    "/iopsstor/scratch/cscs/inesaltemir/es-data-septemberv1-swissai-fineweb-2-quality_33-filterrobots-merge_euro-high_part_081-927637",
-    "/iopsstor/scratch/cscs/inesaltemir/es-data-septemberv1-swissai-fineweb-2-quality_33-filterrobots-merge_euro-high_part_082-927638",
-    "/iopsstor/scratch/cscs/inesaltemir/es-data-septemberv1-swissai-fineweb-2-quality_33-filterrobots-merge_euro-high_part_083-927639",
-    "/iopsstor/scratch/cscs/inesaltemir/es-data-septemberv1-swissai-fineweb-2-quality_33-filterrobots-merge_euro-high_part_084-927640",
-    "/iopsstor/scratch/cscs/inesaltemir/es-data-septemberv1-swissai-fineweb-2-quality_33-filterrobots-merge_euro-high_part_085-927641",
-    "/iopsstor/scratch/cscs/inesaltemir/es-data-septemberv1-swissai-fineweb-2-quality_33-filterrobots-merge_euro-high_part_086-927642",
-    "/iopsstor/scratch/cscs/inesaltemir/es-data-septemberv1-swissai-fineweb-2-quality_33-filterrobots-merge_euro-high_part_087-927643",
-    "/iopsstor/scratch/cscs/inesaltemir/es-data-septemberv1-swissai-fineweb-2-quality_33-filterrobots-merge_euro-high_part_088-927644",
-    "/iopsstor/scratch/cscs/inesaltemir/es-data-septemberv1-swissai-fineweb-2-quality_33-filterrobots-merge_euro-high_part_089-927645",
-    "/iopsstor/scratch/cscs/inesaltemir/es-data-septemberv1-swissai-fineweb-2-quality_33-filterrobots-merge_euro-high_part_090-927646",
-    "/iopsstor/scratch/cscs/inesaltemir/es-data-septemberv1-swissai-fineweb-2-quality_33-filterrobots-merge_euro-high_part_091-927647",
-    "/iopsstor/scratch/cscs/inesaltemir/es-data-septemberv1-swissai-fineweb-2-quality_33-filterrobots-merge_euro-high_part_092-927648",
-    "/iopsstor/scratch/cscs/inesaltemir/es-data-septemberv1-swissai-fineweb-2-quality_33-filterrobots-merge_euro-high_part_093-927649"
+    "/es-data-septemberv1-fineweb-2-quality_33-filterrobots-merge_euro-high_part_001-927557",
+    "/es-data-septemberv1-fineweb-2-quality_33-filterrobots-merge_euro-high_part_002-927558",
+    "/es-data-septemberv1-fineweb-2-quality_33-filterrobots-merge_euro-high_part_003-927559",
+    "/es-data-septemberv1-fineweb-2-quality_33-filterrobots-merge_euro-high_part_004-927560",
+    "/es-data-septemberv1-fineweb-2-quality_33-filterrobots-merge_euro-high_part_005-927561",
+    "/es-data-septemberv1-fineweb-2-quality_33-filterrobots-merge_euro-high_part_006-927562",
+    "/es-data-septemberv1-fineweb-2-quality_33-filterrobots-merge_euro-high_part_007-927563",
+    "/es-data-septemberv1-fineweb-2-quality_33-filterrobots-merge_euro-high_part_008-927564",
+    "/es-data-septemberv1-fineweb-2-quality_33-filterrobots-merge_euro-high_part_009-927565",
+    "/es-data-septemberv1-fineweb-2-quality_33-filterrobots-merge_euro-high_part_010-927566",
+    "/es-data-septemberv1-fineweb-2-quality_33-filterrobots-merge_euro-high_part_011-927567",
+    "/es-data-septemberv1-fineweb-2-quality_33-filterrobots-merge_euro-high_part_012-927568",
+    "/es-data-septemberv1-fineweb-2-quality_33-filterrobots-merge_euro-high_part_013-927569",
+    "/es-data-septemberv1-fineweb-2-quality_33-filterrobots-merge_euro-high_part_014-927570",
+    "/es-data-septemberv1-fineweb-2-quality_33-filterrobots-merge_euro-high_part_015-927571",
+    "/es-data-septemberv1-fineweb-2-quality_33-filterrobots-merge_euro-high_part_016-927572",
+    "/es-data-septemberv1-fineweb-2-quality_33-filterrobots-merge_euro-high_part_017-927573",
+    "/es-data-septemberv1-fineweb-2-quality_33-filterrobots-merge_euro-high_part_018-927574",
+    "/es-data-septemberv1-fineweb-2-quality_33-filterrobots-merge_euro-high_part_019-927575",
+    "/es-data-septemberv1-fineweb-2-quality_33-filterrobots-merge_euro-high_part_020-927576",
+    "/es-data-septemberv1-fineweb-2-quality_33-filterrobots-merge_euro-high_part_021-927577",
+    "/es-data-septemberv1-fineweb-2-quality_33-filterrobots-merge_euro-high_part_022-927578",
+    "/es-data-septemberv1-fineweb-2-quality_33-filterrobots-merge_euro-high_part_023-927579",
+    "/es-data-septemberv1-fineweb-2-quality_33-filterrobots-merge_euro-high_part_024-927580",
+    "/es-data-septemberv1-fineweb-2-quality_33-filterrobots-merge_euro-high_part_025-927581",
+    "/es-data-septemberv1-fineweb-2-quality_33-filterrobots-merge_euro-high_part_026-927582",
+    "/es-data-septemberv1-fineweb-2-quality_33-filterrobots-merge_euro-high_part_027-927583",
+    "/es-data-septemberv1-fineweb-2-quality_33-filterrobots-merge_euro-high_part_028-927584",
+    "/es-data-septemberv1-fineweb-2-quality_33-filterrobots-merge_euro-high_part_029-927585",
+    "/es-data-septemberv1-fineweb-2-quality_33-filterrobots-merge_euro-high_part_030-927586",
+    "/es-data-septemberv1-fineweb-2-quality_33-filterrobots-merge_euro-high_part_031-927587",
+    "/es-data-septemberv1-fineweb-2-quality_33-filterrobots-merge_euro-high_part_032-927588",
+    "/es-data-septemberv1-fineweb-2-quality_33-filterrobots-merge_euro-high_part_033-927589",
+    "/es-data-septemberv1-fineweb-2-quality_33-filterrobots-merge_euro-high_part_034-927590",
+    "/es-data-septemberv1-fineweb-2-quality_33-filterrobots-merge_euro-high_part_035-927591",
+    "/es-data-septemberv1-fineweb-2-quality_33-filterrobots-merge_euro-high_part_036-927592",
+    "/es-data-septemberv1-fineweb-2-quality_33-filterrobots-merge_euro-high_part_037-927593",
+    "/es-data-septemberv1-fineweb-2-quality_33-filterrobots-merge_euro-high_part_038-927594",
+    "/es-data-septemberv1-fineweb-2-quality_33-filterrobots-merge_euro-high_part_039-927595",
+    "/es-data-septemberv1-fineweb-2-quality_33-filterrobots-merge_euro-high_part_040-927596",
+    "/es-data-septemberv1-fineweb-2-quality_33-filterrobots-merge_euro-high_part_041-927597",
+    "/es-data-septemberv1-fineweb-2-quality_33-filterrobots-merge_euro-high_part_042-927598",
+    "/es-data-septemberv1-fineweb-2-quality_33-filterrobots-merge_euro-high_part_043-927599",
+    "/es-data-septemberv1-fineweb-2-quality_33-filterrobots-merge_euro-high_part_044-927600",
+    "/es-data-septemberv1-fineweb-2-quality_33-filterrobots-merge_euro-high_part_045-927601",
+    "/es-data-septemberv1-fineweb-2-quality_33-filterrobots-merge_euro-high_part_046-927602",
+    "/es-data-septemberv1-fineweb-2-quality_33-filterrobots-merge_euro-high_part_047-927603",
+    "/es-data-septemberv1-fineweb-2-quality_33-filterrobots-merge_euro-high_part_048-927604",
+    "/es-data-septemberv1-fineweb-2-quality_33-filterrobots-merge_euro-high_part_049-927605",
+    "/es-data-septemberv1-fineweb-2-quality_33-filterrobots-merge_euro-high_part_050-927606",
+    "/es-data-septemberv1-fineweb-2-quality_33-filterrobots-merge_euro-high_part_051-927607",
+    "/es-data-septemberv1-fineweb-2-quality_33-filterrobots-merge_euro-high_part_052-927608",
+    "/es-data-septemberv1-fineweb-2-quality_33-filterrobots-merge_euro-high_part_053-927609",
+    "/es-data-septemberv1-fineweb-2-quality_33-filterrobots-merge_euro-high_part_054-927610",
+    "/es-data-septemberv1-fineweb-2-quality_33-filterrobots-merge_euro-high_part_055-927611",
+    "/es-data-septemberv1-fineweb-2-quality_33-filterrobots-merge_euro-high_part_056-927612",
+    "/es-data-septemberv1-fineweb-2-quality_33-filterrobots-merge_euro-high_part_057-927613",
+    "/es-data-septemberv1-fineweb-2-quality_33-filterrobots-merge_euro-high_part_058-927614",
+    "/es-data-septemberv1-fineweb-2-quality_33-filterrobots-merge_euro-high_part_059-927615",
+    "/es-data-septemberv1-fineweb-2-quality_33-filterrobots-merge_euro-high_part_060-927616",
+    "/es-data-septemberv1-fineweb-2-quality_33-filterrobots-merge_euro-high_part_061-927617",
+    "/es-data-septemberv1-fineweb-2-quality_33-filterrobots-merge_euro-high_part_062-927618",
+    "/es-data-septemberv1-fineweb-2-quality_33-filterrobots-merge_euro-high_part_063-927619",
+    "/es-data-septemberv1-fineweb-2-quality_33-filterrobots-merge_euro-high_part_064-927620",
+    "/es-data-septemberv1-fineweb-2-quality_33-filterrobots-merge_euro-high_part_065-927621",
+    "/es-data-septemberv1-fineweb-2-quality_33-filterrobots-merge_euro-high_part_066-927622",
+    "/es-data-septemberv1-fineweb-2-quality_33-filterrobots-merge_euro-high_part_067-927623",
+    "/es-data-septemberv1-fineweb-2-quality_33-filterrobots-merge_euro-high_part_068-927624",
+    "/es-data-septemberv1-fineweb-2-quality_33-filterrobots-merge_euro-high_part_069-927625",
+    "/es-data-septemberv1-fineweb-2-quality_33-filterrobots-merge_euro-high_part_070-927626",
+    "/es-data-septemberv1-fineweb-2-quality_33-filterrobots-merge_euro-high_part_071-927627",
+    "/es-data-septemberv1-fineweb-2-quality_33-filterrobots-merge_euro-high_part_072-927628",
+    "/es-data-septemberv1-fineweb-2-quality_33-filterrobots-merge_euro-high_part_073-927629",
+    "/es-data-septemberv1-fineweb-2-quality_33-filterrobots-merge_euro-high_part_074-927630",
+    "/es-data-septemberv1-fineweb-2-quality_33-filterrobots-merge_euro-high_part_075-927631",
+    "/es-data-septemberv1-fineweb-2-quality_33-filterrobots-merge_euro-high_part_076-927632",
+    "/es-data-septemberv1-fineweb-2-quality_33-filterrobots-merge_euro-high_part_077-927633",
+    "/es-data-septemberv1-fineweb-2-quality_33-filterrobots-merge_euro-high_part_078-927634",
+    "/es-data-septemberv1-fineweb-2-quality_33-filterrobots-merge_euro-high_part_079-927635",
+    "/es-data-septemberv1-fineweb-2-quality_33-filterrobots-merge_euro-high_part_080-927636",
+    "/es-data-septemberv1-fineweb-2-quality_33-filterrobots-merge_euro-high_part_081-927637",
+    "/es-data-septemberv1-fineweb-2-quality_33-filterrobots-merge_euro-high_part_082-927638",
+    "/es-data-septemberv1-fineweb-2-quality_33-filterrobots-merge_euro-high_part_083-927639",
+    "/es-data-septemberv1-fineweb-2-quality_33-filterrobots-merge_euro-high_part_084-927640",
+    "/es-data-septemberv1-fineweb-2-quality_33-filterrobots-merge_euro-high_part_085-927641",
+    "/es-data-septemberv1-fineweb-2-quality_33-filterrobots-merge_euro-high_part_086-927642",
+    "/es-data-septemberv1-fineweb-2-quality_33-filterrobots-merge_euro-high_part_087-927643",
+    "/es-data-septemberv1-fineweb-2-quality_33-filterrobots-merge_euro-high_part_088-927644",
+    "/es-data-septemberv1-fineweb-2-quality_33-filterrobots-merge_euro-high_part_089-927645",
+    "/es-data-septemberv1-fineweb-2-quality_33-filterrobots-merge_euro-high_part_090-927646",
+    "/es-data-septemberv1-fineweb-2-quality_33-filterrobots-merge_euro-high_part_091-927647",
+    "/es-data-septemberv1-fineweb-2-quality_33-filterrobots-merge_euro-high_part_092-927648",
+    "/es-data-septemberv1-fineweb-2-quality_33-filterrobots-merge_euro-high_part_093-927649"
   ]
 }

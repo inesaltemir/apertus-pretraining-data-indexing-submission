@@ -320,16 +320,16 @@ if __name__ == "__main__":
         seed=args.seed
     )
 
-    # /capstor/scratch/cscs/inesaltemir/detokenized_output/swissai-fineweb-edu-score-2-filterrobots-merge_part_*
-    # to later query:  "/iopsstor/scratch/cscs/inesaltemir/es-data-septemberv1-swissai-fineweb-edu-score-2-filterrobots-merge_part_009-920290",
+    # /detokenized_output/fineweb-edu-score-2-filterrobots-merge_part_*
+    # to later query:  "/es-data-septemberv1-fineweb-edu-score-2-filterrobots-merge_part_009-920290",
     # "file_start_range": 80,
     #    "file_end_range": 90,
 
-    # python3 /capstor/scratch/cscs/inesaltemir/scripts/search_queries/verbatim_check/verbatim_sample_generator.py "/capstor/scratch/cscs/inesaltemir/detokenized_output/swissai-fineweb-edu-score-2-filterrobots-merge_part_*" /capstor/scratch/cscs/inesaltemir/scripts/search_queries/verbatim_check/fw-edu-score-2-009-920290.csv  --file-range-start 80  --file-range-end 90
+    # python3 /scripts/search_queries/verbatim_check/verbatim_sample_generator.py "/detokenized_output/fineweb-edu-score-2-filterrobots-merge_part_*" /scripts/search_queries/verbatim_check/fw-edu-score-2-009-920290.csv  --file-range-start 80  --file-range-end 90
 
-    # DO FIRST RUN ON SEPTEMBER BROUILLON 1 INDEX /capstor/scratch/cscs/inesaltemir/MERGE_logs/september_brouillon1/output/merge_001_923479.out
+    # DO FIRST RUN ON SEPTEMBER BROUILLON 1 INDEX /MERGE_logs/september_brouillon1/output/merge_001_923479.out
     
 
     # sample for verbatim check on 500GB index 
-    # python3 /capstor/scratch/cscs/inesaltemir/scripts/search_queries/verbatim_check/verbatim_sample_generator.py "/capstor/scratch/cscs/inesaltemir/detokenized_output/swissai-fineweb-edu-score-2-filterrobots-merge_part_*" /capstor/scratch/cscs/inesaltemir/scripts/search_queries/verbatim_check/fw-edu-score-2_single_index-920282.csv  --file-range-start 0  --file-range-end 10
+    # python3 /scripts/search_queries/verbatim_check/verbatim_sample_generator.py "/detokenized_output/fineweb-edu-score-2-filterrobots-merge_part_*" /scripts/search_queries/verbatim_check/fw-edu-score-2_single_index-920282.csv  --file-range-start 0  --file-range-end 10
     

@@ -5,24 +5,24 @@
 # SOURCE_DATA_PATTERN can be either:
 #   - A glob pattern (e.g., /path/to/es-data-*-part[1-8])
 #   - A path to a .txt file containing directory paths (one per line)
-# SOURCE_DATA_PATTERN="${SOURCE_DATA_PATTERN:-/iopsstor/scratch/cscs/inesaltemir/es-data-*-swissai-fineweb-*-deu_part[1-8]}"
+# SOURCE_DATA_PATTERN="${SOURCE_DATA_PATTERN:-/es-data-*-fineweb-*-deu_part[1-8]}"
 
-#fw-edu-score-2: have indexed first two (920282 920283 in /capstor/scratch/cscs/inesaltemir/MERGE_logs/september_brouillon1/output/merge_001_923479.out)
+#fw-edu-score-2: have indexed first two (920282 920283 in /MERGE_logs/september_brouillon1/output/merge_001_923479.out)
 # need to have even number of data dir, leave out the third 920284. Now 32 remaining data dir == 16 jobs
-SOURCE_DATA_FILE="${SOURCE_DATA_FILE:-/capstor/scratch/cscs/inesaltemir/scripts/indexing/job_status_logs/fw-other-high/list_dir_fw_other_high.txt}"  # Alternative: provide a .txt file with directory paths
+SOURCE_DATA_FILE="${SOURCE_DATA_FILE:-/scripts/indexing/job_status_logs/fw-other-high/list_dir_fw_other_high.txt}"  # Alternative: provide a .txt file with directory paths
 NUM_TARGET_INDEXES="${NUM_TARGET_INDEXES:-17}"
-TARGET_INDEX_BASE="${TARGET_INDEX_BASE:-merged_swissai-fineweb-2-quality_33-filterrobots-merge_other-high-merge}"
+TARGET_INDEX_BASE="${TARGET_INDEX_BASE:-merged_fineweb-2-quality_33-filterrobots-merge_other-high-merge}"
 
-# SOURCE_INDEX_PATTERNS="${SOURCE_INDEX_PATTERNS:-swissai-fineweb-edu-score-2-filterrobots-merge_part_001 swissai-fineweb-edu-score-2-filterrobots-merge_part_002}"
-SOURCE_INDEX_PATTERNS="${SOURCE_INDEX_PATTERNS:-swissai-fineweb-2-quality_33-filterrobots-merge_other-high_part}"
+# SOURCE_INDEX_PATTERNS="${SOURCE_INDEX_PATTERNS:-fineweb-edu-score-2-filterrobots-merge_part_001 fineweb-edu-score-2-filterrobots-merge_part_002}"
+SOURCE_INDEX_PATTERNS="${SOURCE_INDEX_PATTERNS:-fineweb-2-quality_33-filterrobots-merge_other-high_part}"
 
 # each have 40 ish shards - will do 70 target
 # Merge script path 922129 
-MERGE_SCRIPT="${MERGE_SCRIPT:-/capstor/scratch/cscs/inesaltemir/scripts/merge_indexes/new_merge_hardcoded_ports.sh}"
+MERGE_SCRIPT="${MERGE_SCRIPT:-/scripts/merge_indexes/new_merge_hardcoded_ports.sh}"
 
 # Output directories for logs
-OUTPUT_DIR="${OUTPUT_DIR:-/capstor/scratch/cscs/inesaltemir/MERGE_logs/${TARGET_INDEX_BASE}/output}"
-ERROR_DIR="${ERROR_DIR:-/capstor/scratch/cscs/inesaltemir/MERGE_logs/${TARGET_INDEX_BASE}/err}"
+OUTPUT_DIR="${OUTPUT_DIR:-/MERGE_logs/${TARGET_INDEX_BASE}/output}"
+ERROR_DIR="${ERROR_DIR:-/MERGE_logs/${TARGET_INDEX_BASE}/err}"
 
 # Performance parameters
 BATCH_SIZE="${BATCH_SIZE:-10000}"

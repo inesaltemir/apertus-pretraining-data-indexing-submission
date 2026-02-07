@@ -1,7 +1,7 @@
 [0;34m[INFO][0m === FineWeb Elasticsearch Indexing Started (Multi-Process) ===
 [0;34m[INFO][0m Timestamp: Thu Oct  2 17:46:11 CEST 2025
 [0;34m[INFO][0m Script: /var/spool/slurmd/job918985/slurm_script
-[0;34m[INFO][0m Working directory: /capstor/scratch/cscs/inesaltemir
+[0;34m[INFO][0m Working directory: 
 [0;34m[INFO][0m === SLURM Job Configuration ===
 Job ID: 918985
 Node: nid007615
@@ -9,7 +9,7 @@ CPUs: 10
 Memory: 262144MB
 =============================
 [0;34m[INFO][0m === Indexing Configuration ===
-Data Directory: /capstor/scratch/cscs/inesaltemir/detokenized_output/starcoder-extras-merge
+Data Directory: /detokenized_output/starcoder-extras-merge
 Batch Size: 25000
 Elasticsearch: localhost:9200
 Index Name: starcoder-extras-merge
@@ -33,7 +33,7 @@ Filesystem                                                                      
 fuse-overlayfs-1.13                                                                     428G  4.0M  428G   1% /
 devtmpfs                                                                                4.0M     0  4.0M   0% /dev
 tmpfs                                                                                   405G  203M  405G   1% /dev/shm
-tmpfs                                                                                   428G  4.0M  428G   1% /dev/shm/inesaltemir/enrootrun
+tmpfs                                                                                   428G  4.0M  428G   1% /dev/shm/enrootrun
 tmpfs                                                                                   428G     0  428G   0% /tmp
 tmpfs                                                                                   428G     0  428G   0% /run
 tmpfs                                                                                   428G     0  428G   0% /run/lock
@@ -81,7 +81,7 @@ NUMA node32 CPU(s):
 NUMA node33 CPU(s):                   
 NUMA node34 CPU(s):                   
 NUMA node35 CPU(s):                   
-[0;34m[INFO][0m Validating data directory: /capstor/scratch/cscs/inesaltemir/detokenized_output/starcoder-extras-merge
+[0;34m[INFO][0m Validating data directory: /detokenized_output/starcoder-extras-merge
 [0;32m[SUCCESS][0m Found 2 parquet files in data directory
 [0;34m[INFO][0m Starting Elasticsearch server with Java environment fix
 [0;34m[INFO][0m === Configuring Java Environment ===
@@ -92,8 +92,8 @@ Version: 7.17.28, Build: default/docker/139cb5a961d8de68b8e02c45cc47f5289a3623af
 [0;32m[SUCCESS][0m Elasticsearch binary test successful
 [0;34m[INFO][0m Using heap settings: -Xms30g -Xmx30g -XX:MaxGCPauseMillis=200
 [0;34m[INFO][0m Workers will use remaining memory (~8GB per worker for 8 workers)
-[0;34m[INFO][0m ES Data Directory: /iopsstor/scratch/cscs/inesaltemir/es-data-septemberv1-starcoder-extras-merge-918985
-[0;34m[INFO][0m ES Logs Directory: /iopsstor/scratch/cscs/inesaltemir/es-logs-septemberv1-starcoder-extras-merge-918985
+[0;34m[INFO][0m ES Data Directory: /es-data-septemberv1-starcoder-extras-merge-918985
+[0;34m[INFO][0m ES Logs Directory: /es-logs-septemberv1-starcoder-extras-merge-918985
 [0;34m[INFO][0m Elasticsearch started with PID: 163267
 [0;34m[INFO][0m Waiting for Elasticsearch to be ready...
 [0;32m[SUCCESS][0m Elasticsearch is ready at 127.0.0.1:9200
@@ -129,7 +129,7 @@ Version: 7.17.28, Build: default/docker/139cb5a961d8de68b8e02c45cc47f5289a3623af
 2025-10-02 17:46:17,579 - INFO - ==================================================
 2025-10-02 17:46:17,582 - INFO - Total raw data size: 49.45 GB
 2025-10-02 17:46:17,582 - INFO - === FineWeb Dataset Indexing Started with Multi-Process Support ===
-2025-10-02 17:46:17,582 - INFO - Data directory: /capstor/scratch/cscs/inesaltemir/detokenized_output/starcoder-extras-merge
+2025-10-02 17:46:17,582 - INFO - Data directory: /detokenized_output/starcoder-extras-merge
 2025-10-02 17:46:17,582 - INFO - Files to process: 2
 2025-10-02 17:46:17,582 - INFO - Batch size: 25000
 2025-10-02 17:46:17,582 - INFO - Chunk size: 50000
@@ -247,7 +247,7 @@ urllib3.exceptions.NewConnectionError: <urllib3.connection.HTTPConnection object
 {"type": "server", "timestamp": "2025-10-02T17:46:21,290+02:00", "level": "INFO", "component": "o.e.p.PluginsService", "cluster.name": "docker-cluster", "node.name": "nid007615", "message": "loaded module [x-pack-voting-only-node]" }
 {"type": "server", "timestamp": "2025-10-02T17:46:21,290+02:00", "level": "INFO", "component": "o.e.p.PluginsService", "cluster.name": "docker-cluster", "node.name": "nid007615", "message": "loaded module [x-pack-watcher]" }
 {"type": "server", "timestamp": "2025-10-02T17:46:21,291+02:00", "level": "INFO", "component": "o.e.p.PluginsService", "cluster.name": "docker-cluster", "node.name": "nid007615", "message": "no plugins loaded" }
-{"type": "server", "timestamp": "2025-10-02T17:46:21,458+02:00", "level": "INFO", "component": "o.e.e.NodeEnvironment", "cluster.name": "docker-cluster", "node.name": "nid007615", "message": "using [1] data paths, mounts [[/iopsstor/scratch/cscs/inesaltemir (172.28.2.66@tcp,172.28.2.67@tcp:172.28.2.68@tcp,172.28.2.69@tcp:/iopsstor/scratch/cscs)]], net usable_space [1pb], net total_space [2.9pb], types [lustre]" }
+{"type": "server", "timestamp": "2025-10-02T17:46:21,458+02:00", "level": "INFO", "component": "o.e.e.NodeEnvironment", "cluster.name": "docker-cluster", "node.name": "nid007615", "message": "using [1] data paths, mounts [[ (172.28.2.66@tcp,172.28.2.67@tcp:172.28.2.68@tcp,172.28.2.69@tcp:)]], net usable_space [1pb], net total_space [2.9pb], types [lustre]" }
 {"type": "server", "timestamp": "2025-10-02T17:46:21,458+02:00", "level": "INFO", "component": "o.e.e.NodeEnvironment", "cluster.name": "docker-cluster", "node.name": "nid007615", "message": "heap size [30gb], compressed ordinary object pointers [true]" }
 {"type": "server", "timestamp": "2025-10-02T17:46:21,474+02:00", "level": "INFO", "component": "o.e.n.Node", "cluster.name": "docker-cluster", "node.name": "nid007615", "message": "node name [nid007615], node ID [hrjBWfixQYyamLFaNiVopg], cluster name [docker-cluster], roles [transform, data_frozen, master, remote_cluster_client, data, ml, data_content, data_hot, data_warm, data_cold, ingest]" }
 {"type": "server", "timestamp": "2025-10-02T17:46:24,608+02:00", "level": "INFO", "component": "o.e.x.m.p.l.CppLogMessageHandler", "cluster.name": "docker-cluster", "node.name": "nid007615", "message": "[controller/163762] [Main.cc@122] controller (64 bit): Version 7.17.28 (Build 733d78ce56c25b) Copyright (c) 2025 Elasticsearch BV" }
@@ -374,7 +374,7 @@ urllib3.exceptions.NewConnectionError: <urllib3.connection.HTTPConnection object
 2025-10-02 17:46:29,951 - INFO - Workers: 8
 2025-10-02 17:46:29,951 - INFO - Files: 2
 2025-10-02 17:46:29,951 - INFO - Architecture: 8 parser workers -> shared queue -> 1 ES consumer
-/capstor/scratch/cscs/inesaltemir/scripts/indexing/index_detokenized_v2.py:355: DeprecationWarning: The 'body' parameter is deprecated for the 'create' API and will be removed in a future version. Instead use API parameters directly. See https://github.com/elastic/elasticsearch-py/issues/1698 for more information
+/scripts/indexing/index_detokenized_v2.py:355: DeprecationWarning: The 'body' parameter is deprecated for the 'create' API and will be removed in a future version. Instead use API parameters directly. See https://github.com/elastic/elasticsearch-py/issues/1698 for more information
   es.indices.create(index=index_name, body=config)
 2025-10-02 17:46:29,972 - INFO - Started parser worker 0 for dump-0-merged.parquet
 2025-10-02 17:46:29,973 - INFO - Worker 0 starting to parse dump-0-merged.parquet
@@ -14463,7 +14463,7 @@ Filesystem                                                                      
 fuse-overlayfs-1.13                                                                     428G  4.3M  428G   1% /
 devtmpfs                                                                                4.0M     0  4.0M   0% /dev
 tmpfs                                                                                   405G  203M  405G   1% /dev/shm
-tmpfs                                                                                   428G  4.3M  428G   1% /dev/shm/inesaltemir/enrootrun
+tmpfs                                                                                   428G  4.3M  428G   1% /dev/shm/enrootrun
 tmpfs                                                                                   428G   80M  428G   1% /tmp
 tmpfs                                                                                   428G     0  428G   0% /run
 tmpfs                                                                                   428G     0  428G   0% /run/lock

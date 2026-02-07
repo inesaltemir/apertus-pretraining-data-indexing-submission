@@ -59,14 +59,14 @@ export QUEUE_SIZE="16"
 2025-10-08 06:22:48,088 - INFO - ==================================================
 2025-10-08 06:22:48,088 - INFO - Peak memory usage during execution: 7.65 GB
 2025-10-08 06:22:48,090 - INFO - Indexing complete - performing final refresh
-2025-10-08 06:22:49,500 - INFO - POST http://localhost:9200/swissai-fineweb-2-quality_33-filterrobots-merge_rest_part_001_duplicated/_refresh [status:200 request:1.410s]
+2025-10-08 06:22:49,500 - INFO - POST http://localhost:9200/fineweb-2-quality_33-filterrobots-merge_rest_part_001_duplicated/_refresh [status:200 request:1.410s]
 2025-10-08 06:22:49,500 - INFO - Final refresh complete - all documents are now searchable
-2025-10-08 06:22:49,643 - INFO - GET http://localhost:9200/swissai-fineweb-2-quality_33-filterrobots-merge_rest_part_001_duplicated/_stats [status:200 request:0.143s]
+2025-10-08 06:22:49,643 - INFO - GET http://localhost:9200/fineweb-2-quality_33-filterrobots-merge_rest_part_001_duplicated/_stats [status:200 request:0.143s]
 2025-10-08 06:22:49,644 - INFO - Final index document count: 17,360,000
 2025-10-08 06:22:49,644 - INFO - Index size: 44163.88 MB
 2025-10-08 06:22:49,644 - INFO - 
 Step 2: Validating indexing results...
-2025-10-08 06:22:49,647 - INFO - GET http://localhost:9200/swissai-fineweb-2-quality_33-filterrobots-merge_rest_part_001_duplicated/_stats [status:200 request:0.003s]
+2025-10-08 06:22:49,647 - INFO - GET http://localhost:9200/fineweb-2-quality_33-filterrobots-merge_rest_part_001_duplicated/_stats [status:200 request:0.003s]
 2025-10-08 06:22:49,647 - INFO - ======================================================================
 2025-10-08 06:22:49,647 - INFO - === INDEXING VALIDATION RESULTS ===
 2025-10-08 06:22:49,647 - INFO - Ground truth (raw files):       17,360,000 documents
@@ -139,14 +139,14 @@ Step 2: Validating indexing results...
 2025-10-08 06:22:59,803 - INFO - ==================================================
 2025-10-08 06:22:59,803 - INFO - Peak memory usage during execution: 9.17 GB
 2025-10-08 06:22:59,805 - INFO - Indexing complete - performing final refresh
-2025-10-08 06:23:03,174 - INFO - POST http://localhost:9200/swissai-fineweb-2-quality_33-filterrobots-merge_rest_part_002_duplicated/_refresh [status:200 request:3.369s]
+2025-10-08 06:23:03,174 - INFO - POST http://localhost:9200/fineweb-2-quality_33-filterrobots-merge_rest_part_002_duplicated/_refresh [status:200 request:3.369s]
 2025-10-08 06:23:03,174 - INFO - Final refresh complete - all documents are now searchable
-2025-10-08 06:23:03,306 - INFO - GET http://localhost:9200/swissai-fineweb-2-quality_33-filterrobots-merge_rest_part_002_duplicated/_stats [status:200 request:0.131s]
+2025-10-08 06:23:03,306 - INFO - GET http://localhost:9200/fineweb-2-quality_33-filterrobots-merge_rest_part_002_duplicated/_stats [status:200 request:0.131s]
 2025-10-08 06:23:03,306 - INFO - Final index document count: 17,359,909
 2025-10-08 06:23:03,306 - INFO - Index size: 45305.09 MB
 2025-10-08 06:23:03,306 - INFO - 
 Step 2: Validating indexing results...
-2025-10-08 06:23:03,309 - INFO - GET http://localhost:9200/swissai-fineweb-2-quality_33-filterrobots-merge_rest_part_002_duplicated/_stats [status:200 request:0.002s]
+2025-10-08 06:23:03,309 - INFO - GET http://localhost:9200/fineweb-2-quality_33-filterrobots-merge_rest_part_002_duplicated/_stats [status:200 request:0.002s]
 2025-10-08 06:23:03,309 - INFO - ======================================================================
 2025-10-08 06:23:03,309 - INFO - === INDEXING VALIDATION RESULTS ===
 2025-10-08 06:23:03,309 - INFO - Ground truth (raw files):       17,359,909 documents
@@ -220,14 +220,14 @@ Step 2: Validating indexing results...
 2025-10-08 06:35:59,263 - INFO - ==================================================
 2025-10-08 06:35:59,264 - INFO - Peak memory usage during execution: 7.41 GB
 2025-10-08 06:35:59,265 - INFO - Indexing complete - performing final refresh
-2025-10-08 06:36:00,855 - INFO - POST http://localhost:9200/swissai-fineweb-2-quality_33-filterrobots-merge_rest_part_003_duplicated/_refresh [status:200 request:1.590s]
+2025-10-08 06:36:00,855 - INFO - POST http://localhost:9200/fineweb-2-quality_33-filterrobots-merge_rest_part_003_duplicated/_refresh [status:200 request:1.590s]
 2025-10-08 06:36:00,855 - INFO - Final refresh complete - all documents are now searchable
-2025-10-08 06:36:00,888 - INFO - GET http://localhost:9200/swissai-fineweb-2-quality_33-filterrobots-merge_rest_part_003_duplicated/_stats [status:200 request:0.033s]
+2025-10-08 06:36:00,888 - INFO - GET http://localhost:9200/fineweb-2-quality_33-filterrobots-merge_rest_part_003_duplicated/_stats [status:200 request:0.033s]
 2025-10-08 06:36:00,888 - INFO - Final index document count: 17,558,000
 2025-10-08 06:36:00,888 - INFO - Index size: 45258.19 MB
 2025-10-08 06:36:00,888 - INFO - 
 Step 2: Validating indexing results...
-2025-10-08 06:36:00,891 - INFO - GET http://localhost:9200/swissai-fineweb-2-quality_33-filterrobots-merge_rest_part_003_duplicated/_stats [status:200 request:0.002s]
+2025-10-08 06:36:00,891 - INFO - GET http://localhost:9200/fineweb-2-quality_33-filterrobots-merge_rest_part_003_duplicated/_stats [status:200 request:0.002s]
 2025-10-08 06:36:00,891 - INFO - ======================================================================
 2025-10-08 06:36:00,891 - INFO - === INDEXING VALIDATION RESULTS ===
 2025-10-08 06:36:00,891 - INFO - Ground truth (raw files):       17,558,000 documents
@@ -292,14 +292,14 @@ Step 2: Validating indexing results...
 2025-10-08 06:28:38,537 - INFO - ==================================================
 2025-10-08 06:28:38,537 - INFO - Peak memory usage during execution: 7.88 GB
 2025-10-08 06:28:38,539 - INFO - Indexing complete - performing final refresh
-2025-10-08 06:28:42,703 - INFO - POST http://localhost:9200/swissai-fineweb-2-quality_33-filterrobots-merge_rest_part_004_duplicated/_refresh [status:200 request:4.164s]
+2025-10-08 06:28:42,703 - INFO - POST http://localhost:9200/fineweb-2-quality_33-filterrobots-merge_rest_part_004_duplicated/_refresh [status:200 request:4.164s]
 2025-10-08 06:28:42,703 - INFO - Final refresh complete - all documents are now searchable
-2025-10-08 06:28:42,772 - INFO - GET http://localhost:9200/swissai-fineweb-2-quality_33-filterrobots-merge_rest_part_004_duplicated/_stats [status:200 request:0.069s]
+2025-10-08 06:28:42,772 - INFO - GET http://localhost:9200/fineweb-2-quality_33-filterrobots-merge_rest_part_004_duplicated/_stats [status:200 request:0.069s]
 2025-10-08 06:28:42,773 - INFO - Final index document count: 17,554,756
 2025-10-08 06:28:42,773 - INFO - Index size: 40954.90 MB
 2025-10-08 06:28:42,773 - INFO - 
 Step 2: Validating indexing results...
-2025-10-08 06:28:42,775 - INFO - GET http://localhost:9200/swissai-fineweb-2-quality_33-filterrobots-merge_rest_part_004_duplicated/_stats [status:200 request:0.002s]
+2025-10-08 06:28:42,775 - INFO - GET http://localhost:9200/fineweb-2-quality_33-filterrobots-merge_rest_part_004_duplicated/_stats [status:200 request:0.002s]
 2025-10-08 06:28:42,775 - INFO - ======================================================================
 2025-10-08 06:28:42,775 - INFO - === INDEXING VALIDATION RESULTS ===
 2025-10-08 06:28:42,775 - INFO - Ground truth (raw files):       17,554,756 documents

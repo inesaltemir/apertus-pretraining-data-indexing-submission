@@ -1,4 +1,4 @@
-/capstor/scratch/cscs/inesaltemir/detokenized_output/swissai-fineweb-2-quality_33-filterrobots-merge_euro-high_part_001/dump-0-merged.parquet
+/detokenized_output/fineweb-2-quality_33-filterrobots-merge_euro-high_part_001/dump-0-merged.parquet
 Duplication statistics:
   Total docs:      13815223
   Unique docs:     4362720

@@ -55,7 +55,7 @@
         "index_to_raw_ratio": 1.2675387136546066
       },
       "configuration": {
-        "index_name": "swissai-fineweb-edu-score-2-filterrobots-merge_part_001",
+        "index_name": "fineweb-edu-score-2-filterrobots-merge_part_001",
         "file_start_range": 0,
         "file_end_range": 10,
         "max_chunk_bytes": 100,
@@ -64,10 +64,10 @@
         "batch_size": 10000
       },
       "file_paths": {
-        "data_directory": "/capstor/scratch/cscs/inesaltemir/detokenized_output/swissai-fineweb-edu-score-2-filterrobots-merge_part_*",
-        "es_data_directory": "/iopsstor/scratch/cscs/inesaltemir/es-data-septemberv1-swissai-fineweb-edu-score-2-filterrobots-merge_part_001-920282",
-        "first_file": "/capstor/scratch/cscs/inesaltemir/detokenized_output/swissai-fineweb-edu-score-2-filterrobots-merge_part_001/dump-0-merged.parquet",
-        "last_file": "/capstor/scratch/cscs/inesaltemir/detokenized_output/swissai-fineweb-edu-score-2-filterrobots-merge_part_004/dump-106-merged.parquet"
+        "data_directory": "/detokenized_output/fineweb-edu-score-2-filterrobots-merge_part_*",
+        "es_data_directory": "/es-data-septemberv1-fineweb-edu-score-2-filterrobots-merge_part_001-920282",
+        "first_file": "/detokenized_output/fineweb-edu-score-2-filterrobots-merge_part_001/dump-0-merged.parquet",
+        "last_file": "/detokenized_output/fineweb-edu-score-2-filterrobots-merge_part_004/dump-106-merged.parquet"
       },
       "error": null
     },
@@ -92,7 +92,7 @@
         "index_to_raw_ratio": 1.2857223576818229
       },
       "configuration": {
-        "index_name": "swissai-fineweb-edu-score-2-filterrobots-merge_part_002",
+        "index_name": "fineweb-edu-score-2-filterrobots-merge_part_002",
         "file_start_range": 10,
         "file_end_range": 20,
         "max_chunk_bytes": 100,
@@ -101,10 +101,10 @@
         "batch_size": 10000
       },
       "file_paths": {
-        "data_directory": "/capstor/scratch/cscs/inesaltemir/detokenized_output/swissai-fineweb-edu-score-2-filterrobots-merge_part_*",
-        "es_data_directory": "/iopsstor/scratch/cscs/inesaltemir/es-data-septemberv1-swissai-fineweb-edu-score-2-filterrobots-merge_part_002-920283",
-        "first_file": "/capstor/scratch/cscs/inesaltemir/detokenized_output/swissai-fineweb-edu-score-2-filterrobots-merge_part_004/dump-107-merged.parquet",
-        "last_file": "/capstor/scratch/cscs/inesaltemir/detokenized_output/swissai-fineweb-edu-score-2-filterrobots-merge_part_007/dump-115-merged.parquet"
+        "data_directory": "/detokenized_output/fineweb-edu-score-2-filterrobots-merge_part_*",
+        "es_data_directory": "/es-data-septemberv1-fineweb-edu-score-2-filterrobots-merge_part_002-920283",
+        "first_file": "/detokenized_output/fineweb-edu-score-2-filterrobots-merge_part_004/dump-107-merged.parquet",
+        "last_file": "/detokenized_output/fineweb-edu-score-2-filterrobots-merge_part_007/dump-115-merged.parquet"
       },
       "error": null
     },
@@ -129,7 +129,7 @@
         "index_to_raw_ratio": 1.2827423863792449
       },
       "configuration": {
-        "index_name": "swissai-fineweb-edu-score-2-filterrobots-merge_part_003",
+        "index_name": "fineweb-edu-score-2-filterrobots-merge_part_003",
         "file_start_range": 20,
         "file_end_range": 30,
         "max_chunk_bytes": 100,
@@ -138,10 +138,10 @@
         "batch_size": 10000
       },
       "file_paths": {
-        "data_directory": "/capstor/scratch/cscs/inesaltemir/detokenized_output/swissai-fineweb-edu-score-2-filterrobots-merge_part_*",
-        "es_data_directory": "/iopsstor/scratch/cscs/inesaltemir/es-data-septemberv1-swissai-fineweb-edu-score-2-filterrobots-merge_part_003-920284",
-        "first_file": "/capstor/scratch/cscs/inesaltemir/detokenized_output/swissai-fineweb-edu-score-2-filterrobots-merge_part_007/dump-116-merged.parquet",
-        "last_file": "/capstor/scratch/cscs/inesaltemir/detokenized_output/swissai-fineweb-edu-score-2-filterrobots-merge_part_010/dump-124-merged.parquet"
+        "data_directory": "/detokenized_output/fineweb-edu-score-2-filterrobots-merge_part_*",
+        "es_data_directory": "/es-data-septemberv1-fineweb-edu-score-2-filterrobots-merge_part_003-920284",
+        "first_file": "/detokenized_output/fineweb-edu-score-2-filterrobots-merge_part_007/dump-116-merged.parquet",
+        "last_file": "/detokenized_output/fineweb-edu-score-2-filterrobots-merge_part_010/dump-124-merged.parquet"
       },
       "error": null
     },
@@ -166,7 +166,7 @@
         "index_to_raw_ratio": 1.2965452963400064
       },
       "configuration": {
-        "index_name": "swissai-fineweb-edu-score-2-filterrobots-merge_part_004",
+        "index_name": "fineweb-edu-score-2-filterrobots-merge_part_004",
         "file_start_range": 30,
         "file_end_range": 40,
         "max_chunk_bytes": 100,
@@ -175,10 +175,10 @@
         "batch_size": 10000
       },
       "file_paths": {
-        "data_directory": "/capstor/scratch/cscs/inesaltemir/detokenized_output/swissai-fineweb-edu-score-2-filterrobots-merge_part_*",
-        "es_data_directory": "/iopsstor/scratch/cscs/inesaltemir/es-data-septemberv1-swissai-fineweb-edu-score-2-filterrobots-merge_part_004-920285",
-        "first_file": "/capstor/scratch/cscs/inesaltemir/detokenized_output/swissai-fineweb-edu-score-2-filterrobots-merge_part_010/dump-125-merged.parquet",
-        "last_file": "/capstor/scratch/cscs/inesaltemir/detokenized_output/swissai-fineweb-edu-score-2-filterrobots-merge_part_013/dump-133-merged.parquet"
+        "data_directory": "/detokenized_output/fineweb-edu-score-2-filterrobots-merge_part_*",
+        "es_data_directory": "/es-data-septemberv1-fineweb-edu-score-2-filterrobots-merge_part_004-920285",
+        "first_file": "/detokenized_output/fineweb-edu-score-2-filterrobots-merge_part_010/dump-125-merged.parquet",
+        "last_file": "/detokenized_output/fineweb-edu-score-2-filterrobots-merge_part_013/dump-133-merged.parquet"
       },
       "error": null
     },
@@ -203,7 +203,7 @@
         "index_to_raw_ratio": 1.2892247382996895
       },
       "configuration": {
-        "index_name": "swissai-fineweb-edu-score-2-filterrobots-merge_part_005",
+        "index_name": "fineweb-edu-score-2-filterrobots-merge_part_005",
         "file_start_range": 40,
         "file_end_range": 50,
         "max_chunk_bytes": 100,
@@ -212,10 +212,10 @@
         "batch_size": 10000
       },
       "file_paths": {
-        "data_directory": "/capstor/scratch/cscs/inesaltemir/detokenized_output/swissai-fineweb-edu-score-2-filterrobots-merge_part_*",
-        "es_data_directory": "/iopsstor/scratch/cscs/inesaltemir/es-data-septemberv1-swissai-fineweb-edu-score-2-filterrobots-merge_part_005-920286",
-        "first_file": "/capstor/scratch/cscs/inesaltemir/detokenized_output/swissai-fineweb-edu-score-2-filterrobots-merge_part_013/dump-134-merged.parquet",
-        "last_file": "/capstor/scratch/cscs/inesaltemir/detokenized_output/swissai-fineweb-edu-score-2-filterrobots-merge_part_016/dump-142-merged.parquet"
+        "data_directory": "/detokenized_output/fineweb-edu-score-2-filterrobots-merge_part_*",
+        "es_data_directory": "/es-data-septemberv1-fineweb-edu-score-2-filterrobots-merge_part_005-920286",
+        "first_file": "/detokenized_output/fineweb-edu-score-2-filterrobots-merge_part_013/dump-134-merged.parquet",
+        "last_file": "/detokenized_output/fineweb-edu-score-2-filterrobots-merge_part_016/dump-142-merged.parquet"
       },
       "error": null
     },
@@ -240,7 +240,7 @@
         "index_to_raw_ratio": 1.3118756713595758
       },
       "configuration": {
-        "index_name": "swissai-fineweb-edu-score-2-filterrobots-merge_part_006",
+        "index_name": "fineweb-edu-score-2-filterrobots-merge_part_006",
         "file_start_range": 50,
         "file_end_range": 60,
         "max_chunk_bytes": 100,
@@ -249,10 +249,10 @@
         "batch_size": 10000
       },
       "file_paths": {
-        "data_directory": "/capstor/scratch/cscs/inesaltemir/detokenized_output/swissai-fineweb-edu-score-2-filterrobots-merge_part_*",
-        "es_data_directory": "/iopsstor/scratch/cscs/inesaltemir/es-data-septemberv1-swissai-fineweb-edu-score-2-filterrobots-merge_part_006-920287",
-        "first_file": "/capstor/scratch/cscs/inesaltemir/detokenized_output/swissai-fineweb-edu-score-2-filterrobots-merge_part_016/dump-143-merged.parquet",
-        "last_file": "/capstor/scratch/cscs/inesaltemir/detokenized_output/swissai-fineweb-edu-score-2-filterrobots-merge_part_019/dump-151-merged.parquet"
+        "data_directory": "/detokenized_output/fineweb-edu-score-2-filterrobots-merge_part_*",
+        "es_data_directory": "/es-data-septemberv1-fineweb-edu-score-2-filterrobots-merge_part_006-920287",
+        "first_file": "/detokenized_output/fineweb-edu-score-2-filterrobots-merge_part_016/dump-143-merged.parquet",
+        "last_file": "/detokenized_output/fineweb-edu-score-2-filterrobots-merge_part_019/dump-151-merged.parquet"
       },
       "error": null
     },
@@ -277,7 +277,7 @@
         "index_to_raw_ratio": 1.3097433306925654
       },
       "configuration": {
-        "index_name": "swissai-fineweb-edu-score-2-filterrobots-merge_part_007",
+        "index_name": "fineweb-edu-score-2-filterrobots-merge_part_007",
         "file_start_range": 60,
         "file_end_range": 70,
         "max_chunk_bytes": 100,
@@ -286,10 +286,10 @@
         "batch_size": 10000
       },
       "file_paths": {
-        "data_directory": "/capstor/scratch/cscs/inesaltemir/detokenized_output/swissai-fineweb-edu-score-2-filterrobots-merge_part_*",
-        "es_data_directory": "/iopsstor/scratch/cscs/inesaltemir/es-data-septemberv1-swissai-fineweb-edu-score-2-filterrobots-merge_part_007-920288",
-        "first_file": "/capstor/scratch/cscs/inesaltemir/detokenized_output/swissai-fineweb-edu-score-2-filterrobots-merge_part_019/dump-152-merged.parquet",
-        "last_file": "/capstor/scratch/cscs/inesaltemir/detokenized_output/swissai-fineweb-edu-score-2-filterrobots-merge_part_022/dump-160-merged.parquet"
+        "data_directory": "/detokenized_output/fineweb-edu-score-2-filterrobots-merge_part_*",
+        "es_data_directory": "/es-data-septemberv1-fineweb-edu-score-2-filterrobots-merge_part_007-920288",
+        "first_file": "/detokenized_output/fineweb-edu-score-2-filterrobots-merge_part_019/dump-152-merged.parquet",
+        "last_file": "/detokenized_output/fineweb-edu-score-2-filterrobots-merge_part_022/dump-160-merged.parquet"
       },
       "error": null
     },
@@ -314,7 +314,7 @@
         "index_to_raw_ratio": 1.3033219103674953
       },
       "configuration": {
-        "index_name": "swissai-fineweb-edu-score-2-filterrobots-merge_part_008",
+        "index_name": "fineweb-edu-score-2-filterrobots-merge_part_008",
         "file_start_range": 70,
         "file_end_range": 80,
         "max_chunk_bytes": 100,
@@ -323,10 +323,10 @@
         "batch_size": 10000
       },
       "file_paths": {
-        "data_directory": "/capstor/scratch/cscs/inesaltemir/detokenized_output/swissai-fineweb-edu-score-2-filterrobots-merge_part_*",
-        "es_data_directory": "/iopsstor/scratch/cscs/inesaltemir/es-data-septemberv1-swissai-fineweb-edu-score-2-filterrobots-merge_part_008-920289",
-        "first_file": "/capstor/scratch/cscs/inesaltemir/detokenized_output/swissai-fineweb-edu-score-2-filterrobots-merge_part_022/dump-161-merged.parquet",
-        "last_file": "/capstor/scratch/cscs/inesaltemir/detokenized_output/swissai-fineweb-edu-score-2-filterrobots-merge_part_025/dump-17-merged.parquet"
+        "data_directory": "/detokenized_output/fineweb-edu-score-2-filterrobots-merge_part_*",
+        "es_data_directory": "/es-data-septemberv1-fineweb-edu-score-2-filterrobots-merge_part_008-920289",
+        "first_file": "/detokenized_output/fineweb-edu-score-2-filterrobots-merge_part_022/dump-161-merged.parquet",
+        "last_file": "/detokenized_output/fineweb-edu-score-2-filterrobots-merge_part_025/dump-17-merged.parquet"
       },
       "error": null
     },
@@ -351,7 +351,7 @@
         "index_to_raw_ratio": 1.3327927141259868
       },
       "configuration": {
-        "index_name": "swissai-fineweb-edu-score-2-filterrobots-merge_part_009",
+        "index_name": "fineweb-edu-score-2-filterrobots-merge_part_009",
         "file_start_range": 80,
         "file_end_range": 90,
         "max_chunk_bytes": 100,
@@ -360,10 +360,10 @@
         "batch_size": 10000
       },
       "file_paths": {
-        "data_directory": "/capstor/scratch/cscs/inesaltemir/detokenized_output/swissai-fineweb-edu-score-2-filterrobots-merge_part_*",
-        "es_data_directory": "/iopsstor/scratch/cscs/inesaltemir/es-data-septemberv1-swissai-fineweb-edu-score-2-filterrobots-merge_part_009-920290",
-        "first_file": "/capstor/scratch/cscs/inesaltemir/detokenized_output/swissai-fineweb-edu-score-2-filterrobots-merge_part_025/dump-170-merged.parquet",
-        "last_file": "/capstor/scratch/cscs/inesaltemir/detokenized_output/swissai-fineweb-edu-score-2-filterrobots-merge_part_028/dump-179-merged.parquet"
+        "data_directory": "/detokenized_output/fineweb-edu-score-2-filterrobots-merge_part_*",
+        "es_data_directory": "/es-data-septemberv1-fineweb-edu-score-2-filterrobots-merge_part_009-920290",
+        "first_file": "/detokenized_output/fineweb-edu-score-2-filterrobots-merge_part_025/dump-170-merged.parquet",
+        "last_file": "/detokenized_output/fineweb-edu-score-2-filterrobots-merge_part_028/dump-179-merged.parquet"
       },
       "error": null
     },
@@ -388,7 +388,7 @@
         "index_to_raw_ratio": 1.320207066317658
       },
       "configuration": {
-        "index_name": "swissai-fineweb-edu-score-2-filterrobots-merge_part_010",
+        "index_name": "fineweb-edu-score-2-filterrobots-merge_part_010",
         "file_start_range": 90,
         "file_end_range": 100,
         "max_chunk_bytes": 100,
@@ -397,10 +397,10 @@
         "batch_size": 10000
       },
       "file_paths": {
-        "data_directory": "/capstor/scratch/cscs/inesaltemir/detokenized_output/swissai-fineweb-edu-score-2-filterrobots-merge_part_*",
-        "es_data_directory": "/iopsstor/scratch/cscs/inesaltemir/es-data-septemberv1-swissai-fineweb-edu-score-2-filterrobots-merge_part_010-920291",
-        "first_file": "/capstor/scratch/cscs/inesaltemir/detokenized_output/swissai-fineweb-edu-score-2-filterrobots-merge_part_028/dump-18-merged.parquet",
-        "last_file": "/capstor/scratch/cscs/inesaltemir/detokenized_output/swissai-fineweb-edu-score-2-filterrobots-merge_part_031/dump-188-merged.parquet"
+        "data_directory": "/detokenized_output/fineweb-edu-score-2-filterrobots-merge_part_*",
+        "es_data_directory": "/es-data-septemberv1-fineweb-edu-score-2-filterrobots-merge_part_010-920291",
+        "first_file": "/detokenized_output/fineweb-edu-score-2-filterrobots-merge_part_028/dump-18-merged.parquet",
+        "last_file": "/detokenized_output/fineweb-edu-score-2-filterrobots-merge_part_031/dump-188-merged.parquet"
       },
       "error": null
     },
@@ -425,7 +425,7 @@
         "index_to_raw_ratio": 1.25452431462141
       },
       "configuration": {
-        "index_name": "swissai-fineweb-edu-score-2-filterrobots-merge_part_011",
+        "index_name": "fineweb-edu-score-2-filterrobots-merge_part_011",
         "file_start_range": 100,
         "file_end_range": 110,
         "max_chunk_bytes": 100,
@@ -434,10 +434,10 @@
         "batch_size": 10000
       },
       "file_paths": {
-        "data_directory": "/capstor/scratch/cscs/inesaltemir/detokenized_output/swissai-fineweb-edu-score-2-filterrobots-merge_part_*",
-        "es_data_directory": "/iopsstor/scratch/cscs/inesaltemir/es-data-septemberv1-swissai-fineweb-edu-score-2-filterrobots-merge_part_011-920292",
-        "first_file": "/capstor/scratch/cscs/inesaltemir/detokenized_output/swissai-fineweb-edu-score-2-filterrobots-merge_part_031/dump-189-merged.parquet",
-        "last_file": "/capstor/scratch/cscs/inesaltemir/detokenized_output/swissai-fineweb-edu-score-2-filterrobots-merge_part_034/dump-197-merged.parquet"
+        "data_directory": "/detokenized_output/fineweb-edu-score-2-filterrobots-merge_part_*",
+        "es_data_directory": "/es-data-septemberv1-fineweb-edu-score-2-filterrobots-merge_part_011-920292",
+        "first_file": "/detokenized_output/fineweb-edu-score-2-filterrobots-merge_part_031/dump-189-merged.parquet",
+        "last_file": "/detokenized_output/fineweb-edu-score-2-filterrobots-merge_part_034/dump-197-merged.parquet"
       },
       "error": null
     },
@@ -462,7 +462,7 @@
         "index_to_raw_ratio": 1.2792215447005046
       },
       "configuration": {
-        "index_name": "swissai-fineweb-edu-score-2-filterrobots-merge_part_012",
+        "index_name": "fineweb-edu-score-2-filterrobots-merge_part_012",
         "file_start_range": 110,
         "file_end_range": 120,
         "max_chunk_bytes": 100,
@@ -471,10 +471,10 @@
         "batch_size": 10000
       },
       "file_paths": {
-        "data_directory": "/capstor/scratch/cscs/inesaltemir/detokenized_output/swissai-fineweb-edu-score-2-filterrobots-merge_part_*",
-        "es_data_directory": "/iopsstor/scratch/cscs/inesaltemir/es-data-septemberv1-swissai-fineweb-edu-score-2-filterrobots-merge_part_012-920293",
-        "first_file": "/capstor/scratch/cscs/inesaltemir/detokenized_output/swissai-fineweb-edu-score-2-filterrobots-merge_part_034/dump-198-merged.parquet",
-        "last_file": "/capstor/scratch/cscs/inesaltemir/detokenized_output/swissai-fineweb-edu-score-2-filterrobots-merge_part_037/dump-205-merged.parquet"
+        "data_directory": "/detokenized_output/fineweb-edu-score-2-filterrobots-merge_part_*",
+        "es_data_directory": "/es-data-septemberv1-fineweb-edu-score-2-filterrobots-merge_part_012-920293",
+        "first_file": "/detokenized_output/fineweb-edu-score-2-filterrobots-merge_part_034/dump-198-merged.parquet",
+        "last_file": "/detokenized_output/fineweb-edu-score-2-filterrobots-merge_part_037/dump-205-merged.parquet"
       },
       "error": null
     },
@@ -499,7 +499,7 @@
         "index_to_raw_ratio": 1.3228896265974441
       },
       "configuration": {
-        "index_name": "swissai-fineweb-edu-score-2-filterrobots-merge_part_013",
+        "index_name": "fineweb-edu-score-2-filterrobots-merge_part_013",
         "file_start_range": 120,
         "file_end_range": 130,
         "max_chunk_bytes": 100,
@@ -508,10 +508,10 @@
         "batch_size": 10000
       },
       "file_paths": {
-        "data_directory": "/capstor/scratch/cscs/inesaltemir/detokenized_output/swissai-fineweb-edu-score-2-filterrobots-merge_part_*",
-        "es_data_directory": "/iopsstor/scratch/cscs/inesaltemir/es-data-septemberv1-swissai-fineweb-edu-score-2-filterrobots-merge_part_013-920294",
-        "first_file": "/capstor/scratch/cscs/inesaltemir/detokenized_output/swissai-fineweb-edu-score-2-filterrobots-merge_part_037/dump-206-merged.parquet",
-        "last_file": "/capstor/scratch/cscs/inesaltemir/detokenized_output/swissai-fineweb-edu-score-2-filterrobots-merge_part_040/dump-214-merged.parquet"
+        "data_directory": "/detokenized_output/fineweb-edu-score-2-filterrobots-merge_part_*",
+        "es_data_directory": "/es-data-septemberv1-fineweb-edu-score-2-filterrobots-merge_part_013-920294",
+        "first_file": "/detokenized_output/fineweb-edu-score-2-filterrobots-merge_part_037/dump-206-merged.parquet",
+        "last_file": "/detokenized_output/fineweb-edu-score-2-filterrobots-merge_part_040/dump-214-merged.parquet"
       },
       "error": null
     },
@@ -536,7 +536,7 @@
         "index_to_raw_ratio": 1.2966126060490821
       },
       "configuration": {
-        "index_name": "swissai-fineweb-edu-score-2-filterrobots-merge_part_014",
+        "index_name": "fineweb-edu-score-2-filterrobots-merge_part_014",
         "file_start_range": 130,
         "file_end_range": 140,
         "max_chunk_bytes": 100,
@@ -545,10 +545,10 @@
         "batch_size": 10000
       },
       "file_paths": {
-        "data_directory": "/capstor/scratch/cscs/inesaltemir/detokenized_output/swissai-fineweb-edu-score-2-filterrobots-merge_part_*",
-        "es_data_directory": "/iopsstor/scratch/cscs/inesaltemir/es-data-septemberv1-swissai-fineweb-edu-score-2-filterrobots-merge_part_014-920295",
-        "first_file": "/capstor/scratch/cscs/inesaltemir/detokenized_output/swissai-fineweb-edu-score-2-filterrobots-merge_part_040/dump-215-merged.parquet",
-        "last_file": "/capstor/scratch/cscs/inesaltemir/detokenized_output/swissai-fineweb-edu-score-2-filterrobots-merge_part_043/dump-223-merged.parquet"
+        "data_directory": "/detokenized_output/fineweb-edu-score-2-filterrobots-merge_part_*",
+        "es_data_directory": "/es-data-septemberv1-fineweb-edu-score-2-filterrobots-merge_part_014-920295",
+        "first_file": "/detokenized_output/fineweb-edu-score-2-filterrobots-merge_part_040/dump-215-merged.parquet",
+        "last_file": "/detokenized_output/fineweb-edu-score-2-filterrobots-merge_part_043/dump-223-merged.parquet"
       },
       "error": null
     },
@@ -573,7 +573,7 @@
         "index_to_raw_ratio": 1.3070821544223472
       },
       "configuration": {
-        "index_name": "swissai-fineweb-edu-score-2-filterrobots-merge_part_015",
+        "index_name": "fineweb-edu-score-2-filterrobots-merge_part_015",
         "file_start_range": 140,
         "file_end_range": 150,
         "max_chunk_bytes": 100,
@@ -582,10 +582,10 @@
         "batch_size": 10000
       },
       "file_paths": {
-        "data_directory": "/capstor/scratch/cscs/inesaltemir/detokenized_output/swissai-fineweb-edu-score-2-filterrobots-merge_part_*",
-        "es_data_directory": "/iopsstor/scratch/cscs/inesaltemir/es-data-septemberv1-swissai-fineweb-edu-score-2-filterrobots-merge_part_015-920296",
-        "first_file": "/capstor/scratch/cscs/inesaltemir/detokenized_output/swissai-fineweb-edu-score-2-filterrobots-merge_part_043/dump-224-merged.parquet",
-        "last_file": "/capstor/scratch/cscs/inesaltemir/detokenized_output/swissai-fineweb-edu-score-2-filterrobots-merge_part_046/dump-232-merged.parquet"
+        "data_directory": "/detokenized_output/fineweb-edu-score-2-filterrobots-merge_part_*",
+        "es_data_directory": "/es-data-septemberv1-fineweb-edu-score-2-filterrobots-merge_part_015-920296",
+        "first_file": "/detokenized_output/fineweb-edu-score-2-filterrobots-merge_part_043/dump-224-merged.parquet",
+        "last_file": "/detokenized_output/fineweb-edu-score-2-filterrobots-merge_part_046/dump-232-merged.parquet"
       },
       "error": null
     },
@@ -610,7 +610,7 @@
         "index_to_raw_ratio": 1.2642418175202774
       },
       "configuration": {
-        "index_name": "swissai-fineweb-edu-score-2-filterrobots-merge_part_016",
+        "index_name": "fineweb-edu-score-2-filterrobots-merge_part_016",
         "file_start_range": 150,
         "file_end_range": 160,
         "max_chunk_bytes": 100,
@@ -619,10 +619,10 @@
         "batch_size": 10000
       },
       "file_paths": {
-        "data_directory": "/capstor/scratch/cscs/inesaltemir/detokenized_output/swissai-fineweb-edu-score-2-filterrobots-merge_part_*",
-        "es_data_directory": "/iopsstor/scratch/cscs/inesaltemir/es-data-septemberv1-swissai-fineweb-edu-score-2-filterrobots-merge_part_016-920297",
-        "first_file": "/capstor/scratch/cscs/inesaltemir/detokenized_output/swissai-fineweb-edu-score-2-filterrobots-merge_part_046/dump-233-merged.parquet",
-        "last_file": "/capstor/scratch/cscs/inesaltemir/detokenized_output/swissai-fineweb-edu-score-2-filterrobots-merge_part_049/dump-241-merged.parquet"
+        "data_directory": "/detokenized_output/fineweb-edu-score-2-filterrobots-merge_part_*",
+        "es_data_directory": "/es-data-septemberv1-fineweb-edu-score-2-filterrobots-merge_part_016-920297",
+        "first_file": "/detokenized_output/fineweb-edu-score-2-filterrobots-merge_part_046/dump-233-merged.parquet",
+        "last_file": "/detokenized_output/fineweb-edu-score-2-filterrobots-merge_part_049/dump-241-merged.parquet"
       },
       "error": null
     },
@@ -647,7 +647,7 @@
         "index_to_raw_ratio": 1.27397366595953
       },
       "configuration": {
-        "index_name": "swissai-fineweb-edu-score-2-filterrobots-merge_part_017",
+        "index_name": "fineweb-edu-score-2-filterrobots-merge_part_017",
         "file_start_range": 160,
         "file_end_range": 170,
         "max_chunk_bytes": 100,
@@ -656,10 +656,10 @@
         "batch_size": 10000
       },
       "file_paths": {
-        "data_directory": "/capstor/scratch/cscs/inesaltemir/detokenized_output/swissai-fineweb-edu-score-2-filterrobots-merge_part_*",
-        "es_data_directory": "/iopsstor/scratch/cscs/inesaltemir/es-data-septemberv1-swissai-fineweb-edu-score-2-filterrobots-merge_part_017-920298",
-        "first_file": "/capstor/scratch/cscs/inesaltemir/detokenized_output/swissai-fineweb-edu-score-2-filterrobots-merge_part_049/dump-242-merged.parquet",
-        "last_file": "/capstor/scratch/cscs/inesaltemir/detokenized_output/swissai-fineweb-edu-score-2-filterrobots-merge_part_052/dump-250-merged.parquet"
+        "data_directory": "/detokenized_output/fineweb-edu-score-2-filterrobots-merge_part_*",
+        "es_data_directory": "/es-data-septemberv1-fineweb-edu-score-2-filterrobots-merge_part_017-920298",
+        "first_file": "/detokenized_output/fineweb-edu-score-2-filterrobots-merge_part_049/dump-242-merged.parquet",
+        "last_file": "/detokenized_output/fineweb-edu-score-2-filterrobots-merge_part_052/dump-250-merged.parquet"
       },
       "error": null
     },
@@ -684,7 +684,7 @@
         "index_to_raw_ratio": 1.2785229389470691
       },
       "configuration": {
-        "index_name": "swissai-fineweb-edu-score-2-filterrobots-merge_part_018",
+        "index_name": "fineweb-edu-score-2-filterrobots-merge_part_018",
         "file_start_range": 170,
         "file_end_range": 180,
         "max_chunk_bytes": 100,
@@ -693,10 +693,10 @@
         "batch_size": 10000
       },
       "file_paths": {
-        "data_directory": "/capstor/scratch/cscs/inesaltemir/detokenized_output/swissai-fineweb-edu-score-2-filterrobots-merge_part_*",
-        "es_data_directory": "/iopsstor/scratch/cscs/inesaltemir/es-data-septemberv1-swissai-fineweb-edu-score-2-filterrobots-merge_part_018-920299",
-        "first_file": "/capstor/scratch/cscs/inesaltemir/detokenized_output/swissai-fineweb-edu-score-2-filterrobots-merge_part_052/dump-251-merged.parquet",
-        "last_file": "/capstor/scratch/cscs/inesaltemir/detokenized_output/swissai-fineweb-edu-score-2-filterrobots-merge_part_055/dump-26-merged.parquet"
+        "data_directory": "/detokenized_output/fineweb-edu-score-2-filterrobots-merge_part_*",
+        "es_data_directory": "/es-data-septemberv1-fineweb-edu-score-2-filterrobots-merge_part_018-920299",
+        "first_file": "/detokenized_output/fineweb-edu-score-2-filterrobots-merge_part_052/dump-251-merged.parquet",
+        "last_file": "/detokenized_output/fineweb-edu-score-2-filterrobots-merge_part_055/dump-26-merged.parquet"
       },
       "error": null
     },
@@ -721,7 +721,7 @@
         "index_to_raw_ratio": 1.3235292918346042
       },
       "configuration": {
-        "index_name": "swissai-fineweb-edu-score-2-filterrobots-merge_part_019",
+        "index_name": "fineweb-edu-score-2-filterrobots-merge_part_019",
         "file_start_range": 180,
         "file_end_range": 189,
         "max_chunk_bytes": 100,
@@ -730,10 +730,10 @@
         "batch_size": 10000
       },
       "file_paths": {
-        "data_directory": "/capstor/scratch/cscs/inesaltemir/detokenized_output/swissai-fineweb-edu-score-2-filterrobots-merge_part_*",
-        "es_data_directory": "/iopsstor/scratch/cscs/inesaltemir/es-data-septemberv1-swissai-fineweb-edu-score-2-filterrobots-merge_part_019-920300",
-        "first_file": "/capstor/scratch/cscs/inesaltemir/detokenized_output/swissai-fineweb-edu-score-2-filterrobots-merge_part_055/dump-260-merged.parquet",
-        "last_file": "/capstor/scratch/cscs/inesaltemir/detokenized_output/swissai-fineweb-edu-score-2-filterrobots-merge_part_057/dump-268-merged.parquet"
+        "data_directory": "/detokenized_output/fineweb-edu-score-2-filterrobots-merge_part_*",
+        "es_data_directory": "/es-data-septemberv1-fineweb-edu-score-2-filterrobots-merge_part_019-920300",
+        "first_file": "/detokenized_output/fineweb-edu-score-2-filterrobots-merge_part_055/dump-260-merged.parquet",
+        "last_file": "/detokenized_output/fineweb-edu-score-2-filterrobots-merge_part_057/dump-268-merged.parquet"
       },
       "error": null
     },
@@ -758,7 +758,7 @@
         "index_to_raw_ratio": 1.2809168295310958
       },
       "configuration": {
-        "index_name": "swissai-fineweb-edu-score-2-filterrobots-merge_part_020",
+        "index_name": "fineweb-edu-score-2-filterrobots-merge_part_020",
         "file_start_range": 189,
         "file_end_range": 198,
         "max_chunk_bytes": 100,
@@ -767,10 +767,10 @@
         "batch_size": 10000
       },
       "file_paths": {
-        "data_directory": "/capstor/scratch/cscs/inesaltemir/detokenized_output/swissai-fineweb-edu-score-2-filterrobots-merge_part_*",
-        "es_data_directory": "/iopsstor/scratch/cscs/inesaltemir/es-data-septemberv1-swissai-fineweb-edu-score-2-filterrobots-merge_part_020-920301",
-        "first_file": "/capstor/scratch/cscs/inesaltemir/detokenized_output/swissai-fineweb-edu-score-2-filterrobots-merge_part_058/dump-269-merged.parquet",
-        "last_file": "/capstor/scratch/cscs/inesaltemir/detokenized_output/swissai-fineweb-edu-score-2-filterrobots-merge_part_060/dump-276-merged.parquet"
+        "data_directory": "/detokenized_output/fineweb-edu-score-2-filterrobots-merge_part_*",
+        "es_data_directory": "/es-data-septemberv1-fineweb-edu-score-2-filterrobots-merge_part_020-920301",
+        "first_file": "/detokenized_output/fineweb-edu-score-2-filterrobots-merge_part_058/dump-269-merged.parquet",
+        "last_file": "/detokenized_output/fineweb-edu-score-2-filterrobots-merge_part_060/dump-276-merged.parquet"
       },
       "error": null
     },
@@ -795,7 +795,7 @@
         "index_to_raw_ratio": 1.2695096776279362
       },
       "configuration": {
-        "index_name": "swissai-fineweb-edu-score-2-filterrobots-merge_part_021",
+        "index_name": "fineweb-edu-score-2-filterrobots-merge_part_021",
         "file_start_range": 198,
         "file_end_range": 207,
         "max_chunk_bytes": 100,
@@ -804,10 +804,10 @@
         "batch_size": 10000
       },
       "file_paths": {
-        "data_directory": "/capstor/scratch/cscs/inesaltemir/detokenized_output/swissai-fineweb-edu-score-2-filterrobots-merge_part_*",
-        "es_data_directory": "/iopsstor/scratch/cscs/inesaltemir/es-data-septemberv1-swissai-fineweb-edu-score-2-filterrobots-merge_part_021-920302",
-        "first_file": "/capstor/scratch/cscs/inesaltemir/detokenized_output/swissai-fineweb-edu-score-2-filterrobots-merge_part_060/dump-277-merged.parquet",
-        "last_file": "/capstor/scratch/cscs/inesaltemir/detokenized_output/swissai-fineweb-edu-score-2-filterrobots-merge_part_063/dump-284-merged.parquet"
+        "data_directory": "/detokenized_output/fineweb-edu-score-2-filterrobots-merge_part_*",
+        "es_data_directory": "/es-data-septemberv1-fineweb-edu-score-2-filterrobots-merge_part_021-920302",
+        "first_file": "/detokenized_output/fineweb-edu-score-2-filterrobots-merge_part_060/dump-277-merged.parquet",
+        "last_file": "/detokenized_output/fineweb-edu-score-2-filterrobots-merge_part_063/dump-284-merged.parquet"
       },
       "error": null
     },
@@ -832,7 +832,7 @@
         "index_to_raw_ratio": 1.288570651967143
       },
       "configuration": {
-        "index_name": "swissai-fineweb-edu-score-2-filterrobots-merge_part_022",
+        "index_name": "fineweb-edu-score-2-filterrobots-merge_part_022",
         "file_start_range": 207,
         "file_end_range": 216,
         "max_chunk_bytes": 100,
@@ -841,10 +841,10 @@
         "batch_size": 10000
       },
       "file_paths": {
-        "data_directory": "/capstor/scratch/cscs/inesaltemir/detokenized_output/swissai-fineweb-edu-score-2-filterrobots-merge_part_*",
-        "es_data_directory": "/iopsstor/scratch/cscs/inesaltemir/es-data-septemberv1-swissai-fineweb-edu-score-2-filterrobots-merge_part_022-920303",
-        "first_file": "/capstor/scratch/cscs/inesaltemir/detokenized_output/swissai-fineweb-edu-score-2-filterrobots-merge_part_063/dump-285-merged.parquet",
-        "last_file": "/capstor/scratch/cscs/inesaltemir/detokenized_output/swissai-fineweb-edu-score-2-filterrobots-merge_part_065/dump-292-merged.parquet"
+        "data_directory": "/detokenized_output/fineweb-edu-score-2-filterrobots-merge_part_*",
+        "es_data_directory": "/es-data-septemberv1-fineweb-edu-score-2-filterrobots-merge_part_022-920303",
+        "first_file": "/detokenized_output/fineweb-edu-score-2-filterrobots-merge_part_063/dump-285-merged.parquet",
+        "last_file": "/detokenized_output/fineweb-edu-score-2-filterrobots-merge_part_065/dump-292-merged.parquet"
       },
       "error": null
     },
@@ -869,7 +869,7 @@
         "index_to_raw_ratio": 1.2942946328272213
       },
       "configuration": {
-        "index_name": "swissai-fineweb-edu-score-2-filterrobots-merge_part_023",
+        "index_name": "fineweb-edu-score-2-filterrobots-merge_part_023",
         "file_start_range": 216,
         "file_end_range": 225,
         "max_chunk_bytes": 100,
@@ -878,10 +878,10 @@
         "batch_size": 10000
       },
       "file_paths": {
-        "data_directory": "/capstor/scratch/cscs/inesaltemir/detokenized_output/swissai-fineweb-edu-score-2-filterrobots-merge_part_*",
-        "es_data_directory": "/iopsstor/scratch/cscs/inesaltemir/es-data-septemberv1-swissai-fineweb-edu-score-2-filterrobots-merge_part_023-920304",
-        "first_file": "/capstor/scratch/cscs/inesaltemir/detokenized_output/swissai-fineweb-edu-score-2-filterrobots-merge_part_066/dump-293-merged.parquet",
-        "last_file": "/capstor/scratch/cscs/inesaltemir/detokenized_output/swissai-fineweb-edu-score-2-filterrobots-merge_part_068/dump-30-merged.parquet"
+        "data_directory": "/detokenized_output/fineweb-edu-score-2-filterrobots-merge_part_*",
+        "es_data_directory": "/es-data-septemberv1-fineweb-edu-score-2-filterrobots-merge_part_023-920304",
+        "first_file": "/detokenized_output/fineweb-edu-score-2-filterrobots-merge_part_066/dump-293-merged.parquet",
+        "last_file": "/detokenized_output/fineweb-edu-score-2-filterrobots-merge_part_068/dump-30-merged.parquet"
       },
       "error": null
     },
@@ -906,7 +906,7 @@
         "index_to_raw_ratio": 1.2862079174315089
       },
       "configuration": {
-        "index_name": "swissai-fineweb-edu-score-2-filterrobots-merge_part_024",
+        "index_name": "fineweb-edu-score-2-filterrobots-merge_part_024",
         "file_start_range": 225,
         "file_end_range": 234,
         "max_chunk_bytes": 100,
@@ -915,10 +915,10 @@
         "batch_size": 10000
       },
       "file_paths": {
-        "data_directory": "/capstor/scratch/cscs/inesaltemir/detokenized_output/swissai-fineweb-edu-score-2-filterrobots-merge_part_*",
-        "es_data_directory": "/iopsstor/scratch/cscs/inesaltemir/es-data-septemberv1-swissai-fineweb-edu-score-2-filterrobots-merge_part_024-920305",
-        "first_file": "/capstor/scratch/cscs/inesaltemir/detokenized_output/swissai-fineweb-edu-score-2-filterrobots-merge_part_068/dump-300-merged.parquet",
-        "last_file": "/capstor/scratch/cscs/inesaltemir/detokenized_output/swissai-fineweb-edu-score-2-filterrobots-merge_part_071/dump-308-merged.parquet"
+        "data_directory": "/detokenized_output/fineweb-edu-score-2-filterrobots-merge_part_*",
+        "es_data_directory": "/es-data-septemberv1-fineweb-edu-score-2-filterrobots-merge_part_024-920305",
+        "first_file": "/detokenized_output/fineweb-edu-score-2-filterrobots-merge_part_068/dump-300-merged.parquet",
+        "last_file": "/detokenized_output/fineweb-edu-score-2-filterrobots-merge_part_071/dump-308-merged.parquet"
       },
       "error": null
     },
@@ -943,7 +943,7 @@
         "index_to_raw_ratio": 1.3081761726134213
       },
       "configuration": {
-        "index_name": "swissai-fineweb-edu-score-2-filterrobots-merge_part_025",
+        "index_name": "fineweb-edu-score-2-filterrobots-merge_part_025",
         "file_start_range": 234,
         "file_end_range": 243,
         "max_chunk_bytes": 100,
@@ -952,10 +952,10 @@
         "batch_size": 10000
       },
       "file_paths": {
-        "data_directory": "/capstor/scratch/cscs/inesaltemir/detokenized_output/swissai-fineweb-edu-score-2-filterrobots-merge_part_*",
-        "es_data_directory": "/iopsstor/scratch/cscs/inesaltemir/es-data-septemberv1-swissai-fineweb-edu-score-2-filterrobots-merge_part_025-920306",
-        "first_file": "/capstor/scratch/cscs/inesaltemir/detokenized_output/swissai-fineweb-edu-score-2-filterrobots-merge_part_071/dump-309-merged.parquet",
-        "last_file": "/capstor/scratch/cscs/inesaltemir/detokenized_output/swissai-fineweb-edu-score-2-filterrobots-merge_part_073/dump-316-merged.parquet"
+        "data_directory": "/detokenized_output/fineweb-edu-score-2-filterrobots-merge_part_*",
+        "es_data_directory": "/es-data-septemberv1-fineweb-edu-score-2-filterrobots-merge_part_025-920306",
+        "first_file": "/detokenized_output/fineweb-edu-score-2-filterrobots-merge_part_071/dump-309-merged.parquet",
+        "last_file": "/detokenized_output/fineweb-edu-score-2-filterrobots-merge_part_073/dump-316-merged.parquet"
       },
       "error": null
     },
@@ -980,7 +980,7 @@
         "index_to_raw_ratio": 1.2894694389634787
       },
       "configuration": {
-        "index_name": "swissai-fineweb-edu-score-2-filterrobots-merge_part_026",
+        "index_name": "fineweb-edu-score-2-filterrobots-merge_part_026",
         "file_start_range": 243,
         "file_end_range": 252,
         "max_chunk_bytes": 100,
@@ -989,10 +989,10 @@
         "batch_size": 10000
       },
       "file_paths": {
-        "data_directory": "/capstor/scratch/cscs/inesaltemir/detokenized_output/swissai-fineweb-edu-score-2-filterrobots-merge_part_*",
-        "es_data_directory": "/iopsstor/scratch/cscs/inesaltemir/es-data-septemberv1-swissai-fineweb-edu-score-2-filterrobots-merge_part_026-920307",
-        "first_file": "/capstor/scratch/cscs/inesaltemir/detokenized_output/swissai-fineweb-edu-score-2-filterrobots-merge_part_074/dump-317-merged.parquet",
-        "last_file": "/capstor/scratch/cscs/inesaltemir/detokenized_output/swissai-fineweb-edu-score-2-filterrobots-merge_part_076/dump-324-merged.parquet"
+        "data_directory": "/detokenized_output/fineweb-edu-score-2-filterrobots-merge_part_*",
+        "es_data_directory": "/es-data-septemberv1-fineweb-edu-score-2-filterrobots-merge_part_026-920307",
+        "first_file": "/detokenized_output/fineweb-edu-score-2-filterrobots-merge_part_074/dump-317-merged.parquet",
+        "last_file": "/detokenized_output/fineweb-edu-score-2-filterrobots-merge_part_076/dump-324-merged.parquet"
       },
       "error": null
     },
@@ -1017,7 +1017,7 @@
         "index_to_raw_ratio": 1.2907578331505796
       },
       "configuration": {
-        "index_name": "swissai-fineweb-edu-score-2-filterrobots-merge_part_027",
+        "index_name": "fineweb-edu-score-2-filterrobots-merge_part_027",
         "file_start_range": 252,
         "file_end_range": 261,
         "max_chunk_bytes": 100,
@@ -1026,10 +1026,10 @@
         "batch_size": 10000
       },
       "file_paths": {
-        "data_directory": "/capstor/scratch/cscs/inesaltemir/detokenized_output/swissai-fineweb-edu-score-2-filterrobots-merge_part_*",
-        "es_data_directory": "/iopsstor/scratch/cscs/inesaltemir/es-data-septemberv1-swissai-fineweb-edu-score-2-filterrobots-merge_part_027-920308",
-        "first_file": "/capstor/scratch/cscs/inesaltemir/detokenized_output/swissai-fineweb-edu-score-2-filterrobots-merge_part_076/dump-325-merged.parquet",
-        "last_file": "/capstor/scratch/cscs/inesaltemir/detokenized_output/swissai-fineweb-edu-score-2-filterrobots-merge_part_079/dump-332-merged.parquet"
+        "data_directory": "/detokenized_output/fineweb-edu-score-2-filterrobots-merge_part_*",
+        "es_data_directory": "/es-data-septemberv1-fineweb-edu-score-2-filterrobots-merge_part_027-920308",
+        "first_file": "/detokenized_output/fineweb-edu-score-2-filterrobots-merge_part_076/dump-325-merged.parquet",
+        "last_file": "/detokenized_output/fineweb-edu-score-2-filterrobots-merge_part_079/dump-332-merged.parquet"
       },
       "error": null
     },
@@ -1054,7 +1054,7 @@
         "index_to_raw_ratio": 1.2887798510774737
       },
       "configuration": {
-        "index_name": "swissai-fineweb-edu-score-2-filterrobots-merge_part_028",
+        "index_name": "fineweb-edu-score-2-filterrobots-merge_part_028",
         "file_start_range": 261,
         "file_end_range": 270,
         "max_chunk_bytes": 100,
@@ -1063,10 +1063,10 @@
         "batch_size": 10000
       },
       "file_paths": {
-        "data_directory": "/capstor/scratch/cscs/inesaltemir/detokenized_output/swissai-fineweb-edu-score-2-filterrobots-merge_part_*",
-        "es_data_directory": "/iopsstor/scratch/cscs/inesaltemir/es-data-septemberv1-swissai-fineweb-edu-score-2-filterrobots-merge_part_028-920309",
-        "first_file": "/capstor/scratch/cscs/inesaltemir/detokenized_output/swissai-fineweb-edu-score-2-filterrobots-merge_part_079/dump-34-merged.parquet",
-        "last_file": "/capstor/scratch/cscs/inesaltemir/detokenized_output/swissai-fineweb-edu-score-2-filterrobots-merge_part_082/dump-41-merged.parquet"
+        "data_directory": "/detokenized_output/fineweb-edu-score-2-filterrobots-merge_part_*",
+        "es_data_directory": "/es-data-septemberv1-fineweb-edu-score-2-filterrobots-merge_part_028-920309",
+        "first_file": "/detokenized_output/fineweb-edu-score-2-filterrobots-merge_part_079/dump-34-merged.parquet",
+        "last_file": "/detokenized_output/fineweb-edu-score-2-filterrobots-merge_part_082/dump-41-merged.parquet"
       },
       "error": null
     },
@@ -1091,7 +1091,7 @@
         "index_to_raw_ratio": 1.3030026835393846
       },
       "configuration": {
-        "index_name": "swissai-fineweb-edu-score-2-filterrobots-merge_part_029",
+        "index_name": "fineweb-edu-score-2-filterrobots-merge_part_029",
         "file_start_range": 270,
         "file_end_range": 279,
         "max_chunk_bytes": 100,
@@ -1100,10 +1100,10 @@
         "batch_size": 10000
       },
       "file_paths": {
-        "data_directory": "/capstor/scratch/cscs/inesaltemir/detokenized_output/swissai-fineweb-edu-score-2-filterrobots-merge_part_*",
-        "es_data_directory": "/iopsstor/scratch/cscs/inesaltemir/es-data-septemberv1-swissai-fineweb-edu-score-2-filterrobots-merge_part_029-920310",
-        "first_file": "/capstor/scratch/cscs/inesaltemir/detokenized_output/swissai-fineweb-edu-score-2-filterrobots-merge_part_082/dump-42-merged.parquet",
-        "last_file": "/capstor/scratch/cscs/inesaltemir/detokenized_output/swissai-fineweb-edu-score-2-filterrobots-merge_part_084/dump-5-merged.parquet"
+        "data_directory": "/detokenized_output/fineweb-edu-score-2-filterrobots-merge_part_*",
+        "es_data_directory": "/es-data-septemberv1-fineweb-edu-score-2-filterrobots-merge_part_029-920310",
+        "first_file": "/detokenized_output/fineweb-edu-score-2-filterrobots-merge_part_082/dump-42-merged.parquet",
+        "last_file": "/detokenized_output/fineweb-edu-score-2-filterrobots-merge_part_084/dump-5-merged.parquet"
       },
       "error": null
     },
@@ -1128,7 +1128,7 @@
         "index_to_raw_ratio": 1.2896423260045322
       },
       "configuration": {
-        "index_name": "swissai-fineweb-edu-score-2-filterrobots-merge_part_030",
+        "index_name": "fineweb-edu-score-2-filterrobots-merge_part_030",
         "file_start_range": 279,
         "file_end_range": 288,
         "max_chunk_bytes": 100,
@@ -1137,10 +1137,10 @@
         "batch_size": 10000
       },
       "file_paths": {
-        "data_directory": "/capstor/scratch/cscs/inesaltemir/detokenized_output/swissai-fineweb-edu-score-2-filterrobots-merge_part_*",
-        "es_data_directory": "/iopsstor/scratch/cscs/inesaltemir/es-data-septemberv1-swissai-fineweb-edu-score-2-filterrobots-merge_part_030-920311",
-        "first_file": "/capstor/scratch/cscs/inesaltemir/detokenized_output/swissai-fineweb-edu-score-2-filterrobots-merge_part_085/dump-50-merged.parquet",
-        "last_file": "/capstor/scratch/cscs/inesaltemir/detokenized_output/swissai-fineweb-edu-score-2-filterrobots-merge_part_087/dump-58-merged.parquet"
+        "data_directory": "/detokenized_output/fineweb-edu-score-2-filterrobots-merge_part_*",
+        "es_data_directory": "/es-data-septemberv1-fineweb-edu-score-2-filterrobots-merge_part_030-920311",
+        "first_file": "/detokenized_output/fineweb-edu-score-2-filterrobots-merge_part_085/dump-50-merged.parquet",
+        "last_file": "/detokenized_output/fineweb-edu-score-2-filterrobots-merge_part_087/dump-58-merged.parquet"
       },
       "error": null
     },
@@ -1165,7 +1165,7 @@
         "index_to_raw_ratio": 1.289977470082389
       },
       "configuration": {
-        "index_name": "swissai-fineweb-edu-score-2-filterrobots-merge_part_031",
+        "index_name": "fineweb-edu-score-2-filterrobots-merge_part_031",
         "file_start_range": 288,
         "file_end_range": 297,
         "max_chunk_bytes": 100,
@@ -1174,10 +1174,10 @@
         "batch_size": 10000
       },
       "file_paths": {
-        "data_directory": "/capstor/scratch/cscs/inesaltemir/detokenized_output/swissai-fineweb-edu-score-2-filterrobots-merge_part_*",
-        "es_data_directory": "/iopsstor/scratch/cscs/inesaltemir/es-data-septemberv1-swissai-fineweb-edu-score-2-filterrobots-merge_part_031-920312",
-        "first_file": "/capstor/scratch/cscs/inesaltemir/detokenized_output/swissai-fineweb-edu-score-2-filterrobots-merge_part_087/dump-59-merged.parquet",
-        "last_file": "/capstor/scratch/cscs/inesaltemir/detokenized_output/swissai-fineweb-edu-score-2-filterrobots-merge_part_090/dump-66-merged.parquet"
+        "data_directory": "/detokenized_output/fineweb-edu-score-2-filterrobots-merge_part_*",
+        "es_data_directory": "/es-data-septemberv1-fineweb-edu-score-2-filterrobots-merge_part_031-920312",
+        "first_file": "/detokenized_output/fineweb-edu-score-2-filterrobots-merge_part_087/dump-59-merged.parquet",
+        "last_file": "/detokenized_output/fineweb-edu-score-2-filterrobots-merge_part_090/dump-66-merged.parquet"
       },
       "error": null
     },
@@ -1202,7 +1202,7 @@
         "index_to_raw_ratio": 1.299570455490471
       },
       "configuration": {
-        "index_name": "swissai-fineweb-edu-score-2-filterrobots-merge_part_032",
+        "index_name": "fineweb-edu-score-2-filterrobots-merge_part_032",
         "file_start_range": 297,
         "file_end_range": 306,
         "max_chunk_bytes": 100,
@@ -1211,10 +1211,10 @@
         "batch_size": 10000
       },
       "file_paths": {
-        "data_directory": "/capstor/scratch/cscs/inesaltemir/detokenized_output/swissai-fineweb-edu-score-2-filterrobots-merge_part_*",
-        "es_data_directory": "/iopsstor/scratch/cscs/inesaltemir/es-data-septemberv1-swissai-fineweb-edu-score-2-filterrobots-merge_part_032-920313",
-        "first_file": "/capstor/scratch/cscs/inesaltemir/detokenized_output/swissai-fineweb-edu-score-2-filterrobots-merge_part_090/dump-67-merged.parquet",
-        "last_file": "/capstor/scratch/cscs/inesaltemir/detokenized_output/swissai-fineweb-edu-score-2-filterrobots-merge_part_092/dump-74-merged.parquet"
+        "data_directory": "/detokenized_output/fineweb-edu-score-2-filterrobots-merge_part_*",
+        "es_data_directory": "/es-data-septemberv1-fineweb-edu-score-2-filterrobots-merge_part_032-920313",
+        "first_file": "/detokenized_output/fineweb-edu-score-2-filterrobots-merge_part_090/dump-67-merged.parquet",
+        "last_file": "/detokenized_output/fineweb-edu-score-2-filterrobots-merge_part_092/dump-74-merged.parquet"
       },
       "error": null
     },
@@ -1239,7 +1239,7 @@
         "index_to_raw_ratio": 1.2774086012909796
       },
       "configuration": {
-        "index_name": "swissai-fineweb-edu-score-2-filterrobots-merge_part_033",
+        "index_name": "fineweb-edu-score-2-filterrobots-merge_part_033",
         "file_start_range": 306,
         "file_end_range": 315,
         "max_chunk_bytes": 100,
@@ -1248,10 +1248,10 @@
         "batch_size": 10000
       },
       "file_paths": {
-        "data_directory": "/capstor/scratch/cscs/inesaltemir/detokenized_output/swissai-fineweb-edu-score-2-filterrobots-merge_part_*",
-        "es_data_directory": "/iopsstor/scratch/cscs/inesaltemir/es-data-septemberv1-swissai-fineweb-edu-score-2-filterrobots-merge_part_033-920314",
-        "first_file": "/capstor/scratch/cscs/inesaltemir/detokenized_output/swissai-fineweb-edu-score-2-filterrobots-merge_part_093/dump-75-merged.parquet",
-        "last_file": "/capstor/scratch/cscs/inesaltemir/detokenized_output/swissai-fineweb-edu-score-2-filterrobots-merge_part_095/dump-82-merged.parquet"
+        "data_directory": "/detokenized_output/fineweb-edu-score-2-filterrobots-merge_part_*",
+        "es_data_directory": "/es-data-septemberv1-fineweb-edu-score-2-filterrobots-merge_part_033-920314",
+        "first_file": "/detokenized_output/fineweb-edu-score-2-filterrobots-merge_part_093/dump-75-merged.parquet",
+        "last_file": "/detokenized_output/fineweb-edu-score-2-filterrobots-merge_part_095/dump-82-merged.parquet"
       },
       "error": null
     },
@@ -1276,7 +1276,7 @@
         "index_to_raw_ratio": 1.3009195890338914
       },
       "configuration": {
-        "index_name": "swissai-fineweb-edu-score-2-filterrobots-merge_part_034",
+        "index_name": "fineweb-edu-score-2-filterrobots-merge_part_034",
         "file_start_range": 315,
         "file_end_range": 324,
         "max_chunk_bytes": 100,
@@ -1285,10 +1285,10 @@
         "batch_size": 10000
       },
       "file_paths": {
-        "data_directory": "/capstor/scratch/cscs/inesaltemir/detokenized_output/swissai-fineweb-edu-score-2-filterrobots-merge_part_*",
-        "es_data_directory": "/iopsstor/scratch/cscs/inesaltemir/es-data-septemberv1-swissai-fineweb-edu-score-2-filterrobots-merge_part_034-920315",
-        "first_file": "/capstor/scratch/cscs/inesaltemir/detokenized_output/swissai-fineweb-edu-score-2-filterrobots-merge_part_095/dump-83-merged.parquet",
-        "last_file": "/capstor/scratch/cscs/inesaltemir/detokenized_output/swissai-fineweb-edu-score-2-filterrobots-merge_part_098/dump-90-merged.parquet"
+        "data_directory": "/detokenized_output/fineweb-edu-score-2-filterrobots-merge_part_*",
+        "es_data_directory": "/es-data-septemberv1-fineweb-edu-score-2-filterrobots-merge_part_034-920315",
+        "first_file": "/detokenized_output/fineweb-edu-score-2-filterrobots-merge_part_095/dump-83-merged.parquet",
+        "last_file": "/detokenized_output/fineweb-edu-score-2-filterrobots-merge_part_098/dump-90-merged.parquet"
       },
       "error": null
     },
@@ -1313,7 +1313,7 @@
         "index_to_raw_ratio": 1.2968213022389954
       },
       "configuration": {
-        "index_name": "swissai-fineweb-edu-score-2-filterrobots-merge_part_035",
+        "index_name": "fineweb-edu-score-2-filterrobots-merge_part_035",
         "file_start_range": 324,
         "file_end_range": 333,
         "max_chunk_bytes": 100,
@@ -1322,49 +1322,49 @@
         "batch_size": 10000
       },
       "file_paths": {
-        "data_directory": "/capstor/scratch/cscs/inesaltemir/detokenized_output/swissai-fineweb-edu-score-2-filterrobots-merge_part_*",
-        "es_data_directory": "/iopsstor/scratch/cscs/inesaltemir/es-data-septemberv1-swissai-fineweb-edu-score-2-filterrobots-merge_part_035-920316",
-        "first_file": "/capstor/scratch/cscs/inesaltemir/detokenized_output/swissai-fineweb-edu-score-2-filterrobots-merge_part_098/dump-91-merged.parquet",
-        "last_file": "/capstor/scratch/cscs/inesaltemir/detokenized_output/swissai-fineweb-edu-score-2-filterrobots-merge_part_100/dump-99-merged.parquet"
+        "data_directory": "/detokenized_output/fineweb-edu-score-2-filterrobots-merge_part_*",
+        "es_data_directory": "/es-data-septemberv1-fineweb-edu-score-2-filterrobots-merge_part_035-920316",
+        "first_file": "/detokenized_output/fineweb-edu-score-2-filterrobots-merge_part_098/dump-91-merged.parquet",
+        "last_file": "/detokenized_output/fineweb-edu-score-2-filterrobots-merge_part_100/dump-99-merged.parquet"
       },
       "error": null
     }
   ],
   "es_data_directories": [
-    "/iopsstor/scratch/cscs/inesaltemir/es-data-septemberv1-swissai-fineweb-edu-score-2-filterrobots-merge_part_001-920282",
-    "/iopsstor/scratch/cscs/inesaltemir/es-data-septemberv1-swissai-fineweb-edu-score-2-filterrobots-merge_part_002-920283",
-    "/iopsstor/scratch/cscs/inesaltemir/es-data-septemberv1-swissai-fineweb-edu-score-2-filterrobots-merge_part_003-920284",
-    "/iopsstor/scratch/cscs/inesaltemir/es-data-septemberv1-swissai-fineweb-edu-score-2-filterrobots-merge_part_004-920285",
-    "/iopsstor/scratch/cscs/inesaltemir/es-data-septemberv1-swissai-fineweb-edu-score-2-filterrobots-merge_part_005-920286",
-    "/iopsstor/scratch/cscs/inesaltemir/es-data-septemberv1-swissai-fineweb-edu-score-2-filterrobots-merge_part_006-920287",
-    "/iopsstor/scratch/cscs/inesaltemir/es-data-septemberv1-swissai-fineweb-edu-score-2-filterrobots-merge_part_007-920288",
-    "/iopsstor/scratch/cscs/inesaltemir/es-data-septemberv1-swissai-fineweb-edu-score-2-filterrobots-merge_part_008-920289",
-    "/iopsstor/scratch/cscs/inesaltemir/es-data-septemberv1-swissai-fineweb-edu-score-2-filterrobots-merge_part_009-920290",
-    "/iopsstor/scratch/cscs/inesaltemir/es-data-septemberv1-swissai-fineweb-edu-score-2-filterrobots-merge_part_010-920291",
-    "/iopsstor/scratch/cscs/inesaltemir/es-data-septemberv1-swissai-fineweb-edu-score-2-filterrobots-merge_part_011-920292",
-    "/iopsstor/scratch/cscs/inesaltemir/es-data-septemberv1-swissai-fineweb-edu-score-2-filterrobots-merge_part_012-920293",
-    "/iopsstor/scratch/cscs/inesaltemir/es-data-septemberv1-swissai-fineweb-edu-score-2-filterrobots-merge_part_013-920294",
-    "/iopsstor/scratch/cscs/inesaltemir/es-data-septemberv1-swissai-fineweb-edu-score-2-filterrobots-merge_part_014-920295",
-    "/iopsstor/scratch/cscs/inesaltemir/es-data-septemberv1-swissai-fineweb-edu-score-2-filterrobots-merge_part_015-920296",
-    "/iopsstor/scratch/cscs/inesaltemir/es-data-septemberv1-swissai-fineweb-edu-score-2-filterrobots-merge_part_016-920297",
-    "/iopsstor/scratch/cscs/inesaltemir/es-data-septemberv1-swissai-fineweb-edu-score-2-filterrobots-merge_part_017-920298",
-    "/iopsstor/scratch/cscs/inesaltemir/es-data-septemberv1-swissai-fineweb-edu-score-2-filterrobots-merge_part_018-920299",
-    "/iopsstor/scratch/cscs/inesaltemir/es-data-septemberv1-swissai-fineweb-edu-score-2-filterrobots-merge_part_019-920300",
-    "/iopsstor/scratch/cscs/inesaltemir/es-data-septemberv1-swissai-fineweb-edu-score-2-filterrobots-merge_part_020-920301",
-    "/iopsstor/scratch/cscs/inesaltemir/es-data-septemberv1-swissai-fineweb-edu-score-2-filterrobots-merge_part_021-920302",
-    "/iopsstor/scratch/cscs/inesaltemir/es-data-septemberv1-swissai-fineweb-edu-score-2-filterrobots-merge_part_022-920303",
-    "/iopsstor/scratch/cscs/inesaltemir/es-data-septemberv1-swissai-fineweb-edu-score-2-filterrobots-merge_part_023-920304",
-    "/iopsstor/scratch/cscs/inesaltemir/es-data-septemberv1-swissai-fineweb-edu-score-2-filterrobots-merge_part_024-920305",
-    "/iopsstor/scratch/cscs/inesaltemir/es-data-septemberv1-swissai-fineweb-edu-score-2-filterrobots-merge_part_025-920306",
-    "/iopsstor/scratch/cscs/inesaltemir/es-data-septemberv1-swissai-fineweb-edu-score-2-filterrobots-merge_part_026-920307",
-    "/iopsstor/scratch/cscs/inesaltemir/es-data-septemberv1-swissai-fineweb-edu-score-2-filterrobots-merge_part_027-920308",
-    "/iopsstor/scratch/cscs/inesaltemir/es-data-septemberv1-swissai-fineweb-edu-score-2-filterrobots-merge_part_028-920309",
-    "/iopsstor/scratch/cscs/inesaltemir/es-data-septemberv1-swissai-fineweb-edu-score-2-filterrobots-merge_part_029-920310",
-    "/iopsstor/scratch/cscs/inesaltemir/es-data-septemberv1-swissai-fineweb-edu-score-2-filterrobots-merge_part_030-920311",
-    "/iopsstor/scratch/cscs/inesaltemir/es-data-septemberv1-swissai-fineweb-edu-score-2-filterrobots-merge_part_031-920312",
-    "/iopsstor/scratch/cscs/inesaltemir/es-data-septemberv1-swissai-fineweb-edu-score-2-filterrobots-merge_part_032-920313",
-    "/iopsstor/scratch/cscs/inesaltemir/es-data-septemberv1-swissai-fineweb-edu-score-2-filterrobots-merge_part_033-920314",
-    "/iopsstor/scratch/cscs/inesaltemir/es-data-septemberv1-swissai-fineweb-edu-score-2-filterrobots-merge_part_034-920315",
-    "/iopsstor/scratch/cscs/inesaltemir/es-data-septemberv1-swissai-fineweb-edu-score-2-filterrobots-merge_part_035-920316"
+    "/es-data-septemberv1-fineweb-edu-score-2-filterrobots-merge_part_001-920282",
+    "/es-data-septemberv1-fineweb-edu-score-2-filterrobots-merge_part_002-920283",
+    "/es-data-septemberv1-fineweb-edu-score-2-filterrobots-merge_part_003-920284",
+    "/es-data-septemberv1-fineweb-edu-score-2-filterrobots-merge_part_004-920285",
+    "/es-data-septemberv1-fineweb-edu-score-2-filterrobots-merge_part_005-920286",
+    "/es-data-septemberv1-fineweb-edu-score-2-filterrobots-merge_part_006-920287",
+    "/es-data-septemberv1-fineweb-edu-score-2-filterrobots-merge_part_007-920288",
+    "/es-data-septemberv1-fineweb-edu-score-2-filterrobots-merge_part_008-920289",
+    "/es-data-septemberv1-fineweb-edu-score-2-filterrobots-merge_part_009-920290",
+    "/es-data-septemberv1-fineweb-edu-score-2-filterrobots-merge_part_010-920291",
+    "/es-data-septemberv1-fineweb-edu-score-2-filterrobots-merge_part_011-920292",
+    "/es-data-septemberv1-fineweb-edu-score-2-filterrobots-merge_part_012-920293",
+    "/es-data-septemberv1-fineweb-edu-score-2-filterrobots-merge_part_013-920294",
+    "/es-data-septemberv1-fineweb-edu-score-2-filterrobots-merge_part_014-920295",
+    "/es-data-septemberv1-fineweb-edu-score-2-filterrobots-merge_part_015-920296",
+    "/es-data-septemberv1-fineweb-edu-score-2-filterrobots-merge_part_016-920297",
+    "/es-data-septemberv1-fineweb-edu-score-2-filterrobots-merge_part_017-920298",
+    "/es-data-septemberv1-fineweb-edu-score-2-filterrobots-merge_part_018-920299",
+    "/es-data-septemberv1-fineweb-edu-score-2-filterrobots-merge_part_019-920300",
+    "/es-data-septemberv1-fineweb-edu-score-2-filterrobots-merge_part_020-920301",
+    "/es-data-septemberv1-fineweb-edu-score-2-filterrobots-merge_part_021-920302",
+    "/es-data-septemberv1-fineweb-edu-score-2-filterrobots-merge_part_022-920303",
+    "/es-data-septemberv1-fineweb-edu-score-2-filterrobots-merge_part_023-920304",
+    "/es-data-septemberv1-fineweb-edu-score-2-filterrobots-merge_part_024-920305",
+    "/es-data-septemberv1-fineweb-edu-score-2-filterrobots-merge_part_025-920306",
+    "/es-data-septemberv1-fineweb-edu-score-2-filterrobots-merge_part_026-920307",
+    "/es-data-septemberv1-fineweb-edu-score-2-filterrobots-merge_part_027-920308",
+    "/es-data-septemberv1-fineweb-edu-score-2-filterrobots-merge_part_028-920309",
+    "/es-data-septemberv1-fineweb-edu-score-2-filterrobots-merge_part_029-920310",
+    "/es-data-septemberv1-fineweb-edu-score-2-filterrobots-merge_part_030-920311",
+    "/es-data-septemberv1-fineweb-edu-score-2-filterrobots-merge_part_031-920312",
+    "/es-data-septemberv1-fineweb-edu-score-2-filterrobots-merge_part_032-920313",
+    "/es-data-septemberv1-fineweb-edu-score-2-filterrobots-merge_part_033-920314",
+    "/es-data-septemberv1-fineweb-edu-score-2-filterrobots-merge_part_034-920315",
+    "/es-data-septemberv1-fineweb-edu-score-2-filterrobots-merge_part_035-920316"
   ]
 }

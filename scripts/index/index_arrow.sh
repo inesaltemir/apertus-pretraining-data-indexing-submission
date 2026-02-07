@@ -8,8 +8,8 @@
 #SBATCH --cpus-per-task=4
 #SBATCH --mem=128G
 
-#SBATCH --output=/capstor/scratch/cscs/<username>/INDEXING_sft_arrow/output/indexing_%j.out
-#SBATCH --error=/capstor/scratch/cscs/<username>/INDEXING_sft_arrow/err/indexing_%j.err
+#SBATCH --output=/<username>/INDEXING_sft_arrow/output/indexing_%j.out
+#SBATCH --error=/<username>/INDEXING_sft_arrow/err/indexing_%j.err
 #SBATCH --environment=es-python
 
 # SFT Arrow Dataset Indexing Script for Containerized Elasticsearch on SLURM
@@ -18,7 +18,7 @@ set -e  # Exit on any error
 # SCRIPT TO INDEX SFT DATA (arrow format)
 
 # Default parameters for SFT Arrow indexing
-DATA_DIR="${DATA_DIR:-/capstor/store/cscs/swissai/infra01/posttrain_data/06_sft_mixtures_newformat_linearised/apertus-sft-mixture-8e/train}"
+DATA_DIR="${DATA_DIR:-}"
 
 CHUNK_SIZE="${CHUNK_SIZE:-15000}"       # Bulk indexing batch size for conversations (prev 10 000)
 ES_HOST="${ES_HOST:-localhost}"         # Elasticsearch host (container internal)
@@ -104,8 +104,8 @@ start_elasticsearch() {
     log_info "=== Starting Elasticsearch for SFT Indexing ==="
     
     # Create job-specific directories for SFT data
-    local job_data_dir="/iopsstor/scratch/cscs/inesaltemir/es-data-${INDEX_NAME}-${SLURM_JOB_ID}"
-    local job_logs_dir="/iopsstor/scratch/cscs/inesaltemir/es-logs-${INDEX_NAME}-${SLURM_JOB_ID}"
+    local job_data_dir="/es-data-${INDEX_NAME}-${SLURM_JOB_ID}"
+    local job_logs_dir="/es-logs-${INDEX_NAME}-${SLURM_JOB_ID}"
     
     mkdir -p "$job_data_dir"
     mkdir -p "$job_logs_dir"
@@ -247,7 +247,7 @@ run_sft_indexing() {
     start_time=$(date +%s)
     
     # Base Python command for SFT Arrow indexing
-    base_cmd="python3 /capstor/scratch/cscs/inesaltemir/scripts/indexing/index_arrow.py \
+    base_cmd="python3 /scripts/indexing/index_arrow.py \
         --data-dir \"$DATA_DIR\" \
         --chunk-size \"$CHUNK_SIZE\" \
         --chunk-size-proc \"$CHUNK_SIZE_PROC\" \
@@ -299,9 +299,9 @@ show_index_info() {
     fi
     
     echo "Index data is stored in the container at: /usr/share/elasticsearch/data" 
-    echo "This is mounted to: /iopsstor/scratch/cscs/inesaltemir/es-data-sft-${INDEX_NAME}-${SLURM_JOB_ID}"
+    echo "This is mounted to: /es-data-sft-${INDEX_NAME}-${SLURM_JOB_ID}"
     echo "Index logs are stored at: /usr/share/elasticsearch/logs"
-    echo "This is mounted to: /iopsstor/scratch/cscs/inesaltemir/es-logs-sft-${INDEX_NAME}-${SLURM_JOB_ID}"
+    echo "This is mounted to: /es-logs-sft-${INDEX_NAME}-${SLURM_JOB_ID}"
     echo "============================" 
 }
 

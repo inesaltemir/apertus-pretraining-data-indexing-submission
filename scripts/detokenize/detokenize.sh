@@ -8,38 +8,19 @@
 #SBATCH --cpus-per-task=16
 #SBATCH --mem=128G
 
-#SBATCH --output=/capstor/scratch/cscs/inesaltemir/DETOKENIZING_logs/swissai-fineweb-2-quality_33-filterrobots-merge/rest/output/detokenizing_%j.out
-#SBATCH --error=/capstor/scratch/cscs/inesaltemir/DETOKENIZING_logs/swissai-fineweb-2-quality_33-filterrobots-merge/rest/err/detokenizing_%j.err
+#SBATCH --output=/DETOKENIZING_logs/fineweb-2-quality_33-filterrobots-merge/rest/output/detokenizing_%j.out
+#SBATCH --error=/DETOKENIZING_logs/fineweb-2-quality_33-filterrobots-merge/rest/err/detokenizing_%j.err
 #SBATCH --environment=python-hf
 
 # Megatron Dataset Detokenization Script for SLURM
 
 set -e  # Exit on any error
 
-export HF_TOKEN="${HF_TOKEN:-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}"
 
 # Default parameters (modify as needed)
-INPUT_DIR="${INPUT_DIR:-/iopsstor/scratch/cscs/jpcoles/a06/swissai-fineweb-2-quality_33-filterrobots-merge/rest}"
+INPUT_DIR="${INPUT_DIR:-fineweb-2-quality_33-filterrobots-merge/rest}"
 
-# have done 190GB per job for fw-edu-score-2
-
-# FROM /capstor/store/cscs/swissai/infra01/users/ahernnde/workspace/swiss-ai__Megatron-LM/best-submit-8b.sh
-# DATAROOT=/iopsstor/scratch/cscs/jpcoles/a06
-# Phase 1
-# DATASETS=(
-#         $DATAROOT/finemath-3plus-merge (114G) (900784): 47GB : 
-#         $DATAROOT/starcoder-extras-merge (144G) (900893): 50GB
-#         $DATAROOT/starcoder-threshold-0-merge (756G) ONGOING (4 jobs): Total: 229.092GB
-#         $DATAROOT/swissai-fineweb-edu-score-2-filterrobots-merge DOING (19T) (ongoing): Total: 12736.9GB
-#         $DATAROOT/swissai-fineweb-2-quality_33-filterrobots-merge/euro-high (9.1T) (50 jobs) (ongoing): Total: 2660.02GB
-#         $DATAROOT/swissai-fineweb-2-quality_33-filterrobots-merge/euro-mid (88G) (1 job)(901144): 21GB
-#         $DATAROOT/swissai-fineweb-2-quality_33-filterrobots-merge/other-high  (3.9T) (25 jobs) (ongoing): Total: 991.787GB
-#         $DATAROOT/swissai-fineweb-2-quality_33-filterrobots-merge/rest (356G) (2 jobs): Total: 76.6389GB
-#         $DATAROOT/poison DONE: 622MB
-#         $DATAROOT/gutenberg DONE: 3.2GB
-# )
-
-OUTPUT_DIR="${OUTPUT_DIR:-/capstor/scratch/cscs/inesaltemir/detokenized_output/swissai-fineweb-2-quality_33-filterrobots-merge_rest}"
+OUTPUT_DIR="${OUTPUT_DIR:-/detokenized_output/fineweb-2-quality_33-filterrobots-merge_rest}"
 TOKENIZER="${TOKENIZER:-swiss-ai/Apertus-8B-2509}"
 CHUNK_SIZE="${CHUNK_SIZE:-2000}" # review
 MAX_WORKERS="${MAX_WORKERS:-8}" # half of CPUs power
@@ -183,7 +164,7 @@ run_detokenization() {
     start_time=$(date +%s)
     
     # Base Python command exactly like the indexing script style
-    base_cmd="python3 /capstor/scratch/cscs/inesaltemir/scripts/detokenize/batch_detokenize.py \
+    base_cmd="python3 /scripts/detokenize/batch_detokenize.py \
         \"$INPUT_DIR\" \
         \"$OUTPUT_DIR\" \
         --tokenizer \"$TOKENIZER\" \

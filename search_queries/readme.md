@@ -1,10 +1,10 @@
 # Search Query Datasets
 
-This folder contains datasets used to search and analyze the SwissAI filtered training data for potentially harmful or offensive information.
+This folder contains datasets used to search and analyze the Apertus  filtered training data for potentially harmful or offensive information.
 
 ## Motivation
 
-Our main objective is to explore the presence and distribution of potentially harmful or offensive content within the SwissAI filtered training data pipeline.
+Our main objective is to explore the presence and distribution of potentially harmful or offensive content within the Apertus filtered training data pipeline.
 
 ## Datasets
 
@@ -13,5 +13,3 @@ Our main objective is to explore the presence and distribution of potentially ha
 * **Obscene Words**: A list of profane and offensive terms. Available at: https://github.com/LDNOOBW/List-of-Dirty-Naughty-Obscene-and-Otherwise-Bad-Words
 
 * **Chemical Dataset**: List of dangerous chemicals selected from "A Laboratory History Of Chemical Warfare Agents" by Jared Ledgard (2006).
-
-* **Misinformation Keywords**: A ChatGPT-generated list of keywords associated with common misinformation topics.

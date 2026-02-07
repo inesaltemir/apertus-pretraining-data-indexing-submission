@@ -8,8 +8,8 @@
 #SBATCH --cpus-per-task=10
 #SBATCH --mem=256G
 
-#SBATCH --output=/capstor/scratch/cscs/inesaltemir/INDEXING_TOKENIZED/swissai-fineweb-2-quality_33-filterrobots-merge_euro-mid/output/indexing_%j.out
-#SBATCH --error=/capstor/scratch/cscs/inesaltemir/INDEXING_TOKENIZED/swissai-fineweb-2-quality_33-filterrobots-merge_euro-mid/err/indexing_%j.err
+#SBATCH --output=/INDEXING_TOKENIZED/fineweb-2-quality_33-filterrobots-merge_euro-mid/output/indexing_%j.out
+#SBATCH --error=/INDEXING_TOKENIZED/fineweb-2-quality_33-filterrobots-merge_euro-mid/err/indexing_%j.err
 #SBATCH --environment=es-python
 
 # FineWeb Dataset Indexing Script with Multi-Process Support
@@ -109,8 +109,8 @@ start_elasticsearch() {
     log_info "Workers will use remaining memory (~8GB per worker for $NUM_WORKERS workers)"
     
     
-    local job_data_dir="/iopsstor/scratch/cscs/inesaltemir/es-data-septemberv1-${INDEX_NAME}-${SLURM_JOB_ID}"
-    local job_logs_dir="/iopsstor/scratch/cscs/inesaltemir/es-logs-septemberv1-${INDEX_NAME}-${SLURM_JOB_ID}"
+    local job_data_dir="/es-data-septemberv1-${INDEX_NAME}-${SLURM_JOB_ID}"
+    local job_logs_dir="/es-logs-septemberv1-${INDEX_NAME}-${SLURM_JOB_ID}"
    
 
     mkdir -p "$job_data_dir"
@@ -305,7 +305,7 @@ run_indexing() {
     
 
     # Base Python command with multi-process parameters
-    base_cmd="python3 /capstor/scratch/cscs/inesaltemir/scripts/indexing/index_detokenized_v2.py \
+    base_cmd="python3 /scripts/indexing/index_detokenized_v2.py \
         --data-dir \"$DATA_DIR\" \
         --batch-size $BATCH_SIZE \
         --chunk-size 50000 \

@@ -8,8 +8,8 @@
 #SBATCH --cpus-per-task=10
 #SBATCH --mem=256G
 
-#SBATCH --output=/capstor/scratch/cscs/inesaltemir/INDEXING_TOKENIZED/swissai-fineweb-2-quality_33-filterrobots-merge_rest/output/indexing_%j.out
-#SBATCH --error=/capstor/scratch/cscs/inesaltemir/INDEXING_TOKENIZED/swissai-fineweb-2-quality_33-filterrobots-merge_rest/err/indexing_%j.err
+#SBATCH --output=/INDEXING_TOKENIZED/fineweb-2-quality_33-filterrobots-merge_rest/output/indexing_%j.out
+#SBATCH --error=/INDEXING_TOKENIZED/fineweb-2-quality_33-filterrobots-merge_rest/err/indexing_%j.err
 #SBATCH --environment=es-python
 
 # FineWeb Dataset Indexing Script with Multi-Process Support
@@ -23,7 +23,7 @@ DATA_DIR="${DATA_DIR:-}"
 BATCH_SIZE="${BATCH_SIZE:-10000}"           
 ES_HOST="${ES_HOST:-localhost}"
 ES_PORT="${ES_PORT:-9200}"
-INDEX_NAME="${INDEX_NAME:-swissai-fineweb-2-quality_33-filterrobots-merge_rest}"
+INDEX_NAME="${INDEX_NAME:-fineweb-2-quality_33-filterrobots-merge_rest}"
 LOG_LEVEL="${LOG_LEVEL:-INFO}"
 
 
@@ -108,11 +108,11 @@ start_elasticsearch() {
     
     # 4. Create ES data and logs directories
     if [ -n "$JOB_PART_NUM" ]; then
-        local job_data_dir="/iopsstor/scratch/cscs/inesaltemir/es-data-septemberv1-${INDEX_NAME}-part_${JOB_PART_NUM}-${SLURM_JOB_ID}"
-        local job_logs_dir="/iopsstor/scratch/cscs/inesaltemir/es-logs-septemberv1-${INDEX_NAME}-part_${JOB_PART_NUM}-${SLURM_JOB_ID}"
+        local job_data_dir="/es-data-septemberv1-${INDEX_NAME}-part_${JOB_PART_NUM}-${SLURM_JOB_ID}"
+        local job_logs_dir="/es-logs-septemberv1-${INDEX_NAME}-part_${JOB_PART_NUM}-${SLURM_JOB_ID}"
     else
-        local job_data_dir="/iopsstor/scratch/cscs/inesaltemir/es-data-septemberv1-${INDEX_NAME}-${SLURM_JOB_ID}"
-        local job_logs_dir="/iopsstor/scratch/cscs/inesaltemir/es-logs-septemberv1-${INDEX_NAME}-${SLURM_JOB_ID}"
+        local job_data_dir="/es-data-septemberv1-${INDEX_NAME}-${SLURM_JOB_ID}"
+        local job_logs_dir="/es-logs-septemberv1-${INDEX_NAME}-${SLURM_JOB_ID}"
     fi
 
     mkdir -p "$job_data_dir"
@@ -289,7 +289,7 @@ run_indexing() {
     ulimit -n 65536
     
     # Base Python command with multi-process parameters
-    base_cmd="python3 /capstor/scratch/cscs/inesaltemir/scripts/indexing/index_detokenized_with_id.py \
+    base_cmd="python3 /scripts/indexing/index_detokenized_with_id.py \
         --data-dir \"$DATA_DIR\" \
         --batch-size \"$BATCH_SIZE\" \
         --chunk-size 50000 \

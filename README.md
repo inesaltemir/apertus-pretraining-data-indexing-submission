@@ -1,4 +1,6 @@
 # Apertus Pre-Training data indexing
+An ElasticSearch Deployment for a full-text index and search pipeline. 
+This is the supporting code for the paper "Getting Your Indices in a Row: Full-Text Search for LLM Training Data for Real World" as a submission for KDD 2026.
 
 ## Repository structure :books:
 -- **scripts** \
@@ -33,7 +35,7 @@
 ## Container Creation
 The container_image folder contains the Dockerfile for the Container Image. Exact instructions on how to proceed are:
 
-0. Clone the repository, typically in `/capstor/scratch/cscs/<username>/`. 
+0. Clone the repository, typically in `/<username>/`. 
 1. There is a created `Dockerfile` with desired packages, in `container_image/` folder of the repository.
 2. Ensure you're in the directory containing the `Dockerfile` and run:
     `podman build -t image:tag .`. It might ask you which image to use, in that case you should select `elastic/elasticsearch:7.17.28`. You can also directly specify it by replacing the `image:tag`.
@@ -41,13 +43,13 @@ The container_image folder contains the Dockerfile for the Container Image. Exac
 4. Create `<env_name>.toml` file in `~/.edf/` directory. 
     ```python
     image = "./container_image/<image_name.sqsh>"
-    workdir = "/capstor/scratch/cscs/<username>"
+    workdir = "/<username>"
     writable = true
     mounts = [
-        "/iopsstor/scratch/cscs/<username>:/iopsstor/scratch/cscs/<username>",
-        "/capstor/scratch/cscs/<username>:/capstor/scratch/cscs/<username>",
-        "/iopsstor/scratch/cscs/<username>/es-data:/usr/share/elasticsearch/data",
-        "/iopsstor/scratch/cscs/<username>/es-logs:/usr/share/elasticsearch/logs"
+        "/<username>:/<username>",
+        "/<username>:/<username>",
+        "/<username>/es-data:/usr/share/elasticsearch/data",
+        "/<username>/es-logs:/usr/share/elasticsearch/logs"
     ]
     [annotations.com.hooks.ssh]
     enabled = "true"

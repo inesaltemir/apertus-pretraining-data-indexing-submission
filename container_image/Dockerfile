@@ -36,7 +36,7 @@ RUN python3 -m pip install \
 RUN chmod +x /usr/bin/curl
 
 # Create working directory
-WORKDIR /capstor/scratch/cscs/inesaltemir
+WORKDIR 
 
 # Switch back to elasticsearch user
 USER elasticsearch

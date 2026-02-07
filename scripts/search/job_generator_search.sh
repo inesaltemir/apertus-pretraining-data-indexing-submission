@@ -50,11 +50,11 @@ BOOL_MUST_MINIMUM_SHOULD_MATCH="${BOOL_MUST_MINIMUM_SHOULD_MATCH:-50%}"
 JOB_GROUP_ID=$(date +%Y%m%d_%H%M%S)
 
 # Base output directory - will contain subdirectories per CSV per index
-OUTPUT_DIR_BASE="${OUTPUT_DIR_BASE:-/capstor/scratch/cscs/inesaltemir/SEARCH_RESULTS/MULTI_CSV_20251008_041505}"
+OUTPUT_DIR_BASE="${OUTPUT_DIR_BASE:-/SEARCH_RESULTS/MULTI_CSV_20251008_041505}"
 
 # Log directories
-OUTPUT_LOGS="${OUTPUT_LOGS:-/capstor/scratch/cscs/inesaltemir/SEARCH_LOGS/output}"
-ERROR_LOGS="${ERROR_LOGS:-/capstor/scratch/cscs/inesaltemir/SEARCH_LOGS/err}"
+OUTPUT_LOGS="${OUTPUT_LOGS:-/SEARCH_LOGS/output}"
+ERROR_LOGS="${ERROR_LOGS:-/SEARCH_LOGS/err}"
 
 # =============================================================================
 # FUNCTIONS
@@ -65,8 +65,8 @@ extract_index_name() {
     local basename=$(basename "$es_data_dir")
     
     # Extract index name from patterns like:
-    # es-data-septemberv1-swissai-fineweb-edu-score-2-filterrobots-merge_part_035-920316
-    # Should return: swissai-fineweb-edu-score-2-filterrobots-merge_part_035
+    # es-data-septemberv1-fineweb-edu-score-2-filterrobots-merge_part_035-920316
+    # Should return: fineweb-edu-score-2-filterrobots-merge_part_035
     
     # Remove the 'es-data-{prefix}-' part and the trailing '-{6-digit-job-id}'
     local index_name=$(echo "$basename" | sed -E 's/^es-data-[^-]+-//; s/-[0-9]{6}$//')
@@ -156,8 +156,8 @@ if [ -n "$ES_DATA_DIRS_FILE" ] && [ -f "$ES_DATA_DIRS_FILE" ]; then
 else
     echo "ERROR: ES_DATA_DIRS_FILE is required and must exist"
     echo "Create a file with ES data directories, one per line, e.g.:"
-    echo "  /iopsstor/.../es-data-septemberv1-index_part_001-920282"
-    echo "  /iopsstor/.../es-data-septemberv1-index_part_002-920283"
+    echo "  /.../es-data-septemberv1-index_part_001-920282"
+    echo "  /.../es-data-septemberv1-index_part_002-920283"
     exit 1
 fi
 

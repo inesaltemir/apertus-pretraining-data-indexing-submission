@@ -96,6 +96,6 @@ if __name__ == "__main__":
     main()
 
 
-# /capstor/scratch/cscs/inesaltemir/detokenized_output/swissai-fineweb-2-quality_33-filterrobots-merge_euro-high_part_001/dump-0-merged.parquet
+# /detokenized_output/fineweb-2-quality_33-filterrobots-merge_euro-high_part_001/dump-0-merged.parquet
 
-# /capstor/scratch/cscs/inesaltemir/detokenized_output/swissai-fineweb-2-quality_33-filterrobots-merge_euro-high_part_001/dump-1-merged.parquet
+# /detokenized_output/fineweb-2-quality_33-filterrobots-merge_euro-high_part_001/dump-1-merged.parquet

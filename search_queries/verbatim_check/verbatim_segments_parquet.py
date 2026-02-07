@@ -104,8 +104,8 @@ def sample_segments_from_parquet(
         print("No valid segments were generated!")
 
 if __name__ == "__main__":
-    input_path = "/capstor/scratch/cscs/inesaltemir/detokenized_output/gutenberg/00000_tokens.parquet"
-    output_path = "/capstor/scratch/cscs/inesaltemir/scripts/search_WORDS/verbatim_check/gutenberg_verbatim_small.csv"
+    input_path = "/detokenized_output/gutenberg/00000_tokens.parquet"
+    output_path = "/scripts/search_WORDS/verbatim_check/gutenberg_verbatim_small.csv"
     
     sample_segments_from_parquet(
         input_path=input_path,

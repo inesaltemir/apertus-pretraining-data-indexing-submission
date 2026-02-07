@@ -8,8 +8,8 @@
 #SBATCH --cpus-per-task=8
 #SBATCH --mem=256G
 
-#SBATCH --output=/capstor/scratch/cscs/inesaltemir/MERGE_logs/brouillon/output/merge_%j.out
-#SBATCH --error=/capstor/scratch/cscs/inesaltemir/MERGE_logs/brouillon/err/merge_%j.err
+#SBATCH --output=/MERGE_logs/brouillon/output/merge_%j.out
+#SBATCH --error=/MERGE_logs/brouillon/err/merge_%j.err
 #SBATCH --environment=es-python
 
 # Cluster-Level Index Merge - Avoids metadata corruption by using live clusters
@@ -214,7 +214,7 @@ start_source_clusters() {
 start_target_cluster() {
     log_info "=== Starting Target Merge Cluster ==="
     
-    local target_data_dir="/iopsstor/scratch/cscs/inesaltemir/es-data-target-${TARGET_INDEX}-${SLURM_JOB_ID}"
+    local target_data_dir="/es-data-target-${TARGET_INDEX}-${SLURM_JOB_ID}"
     mkdir -p "$target_data_dir"
     
     local target_log_dir="/tmp/es-logs-target-${TARGET_INDEX}-${SLURM_JOB_ID}"
@@ -335,7 +335,7 @@ discover_and_merge_indexes() {
     
     # Execute merge with enhanced verification
     if NO_PROXY="$no_proxy" HTTP_PROXY="" HTTPS_PROXY="" \
-       python3 "/capstor/scratch/cscs/inesaltemir/scripts/merge_indexes/merge.py" \
+       python3 "/scripts/merge_indexes/merge.py" \
            --source-configs "$json_config" \
            --target-index "$TARGET_INDEX" \
            --target-host "127.0.0.1" \

@@ -1,7 +1,7 @@
 [0;34m[INFO][0m === FineWeb Elasticsearch Indexing Started ===
 [0;34m[INFO][0m Timestamp: Wed Oct  1 20:12:28 CEST 2025
 [0;34m[INFO][0m Script: /var/spool/slurmd/job916261/slurm_script
-[0;34m[INFO][0m Working directory: /capstor/scratch/cscs/inesaltemir
+[0;34m[INFO][0m Working directory: 
 [0;34m[INFO][0m === SLURM Job Configuration ===
 Job ID: 916261
 Node: nid007627
@@ -9,7 +9,7 @@ CPUs: 8
 Memory: 262144MB
 =============================
 [0;34m[INFO][0m === Indexing Configuration ===
-Data Directory: /capstor/scratch/cscs/inesaltemir/detokenized_output/gutenberg
+Data Directory: /detokenized_output/gutenberg
 Batch Size: 12500
 Elasticsearch: localhost:9200
 Index Name: gutenberg
@@ -31,13 +31,13 @@ Filesystem                                                                      
 fuse-overlayfs-1.13                                                                     428G  4.0M  428G   1% /
 devtmpfs                                                                                4.0M     0  4.0M   0% /dev
 tmpfs                                                                                   405G  203M  405G   1% /dev/shm
-tmpfs                                                                                   428G  4.0M  428G   1% /dev/shm/inesaltemir/enrootrun
+tmpfs                                                                                   428G  4.0M  428G   1% /dev/shm/enrootrun
 tmpfs                                                                                   428G     0  428G   0% /tmp
 tmpfs                                                                                   428G     0  428G   0% /run
 tmpfs                                                                                   428G     0  428G   0% /run/lock
 none                                                                                    239G  5.4G  233G   3% /etc/hosts
 none                                                                                    239G  5.4G  233G   3% /etc/motd
-[0;34m[INFO][0m Validating data directory: /capstor/scratch/cscs/inesaltemir/detokenized_output/gutenberg
+[0;34m[INFO][0m Validating data directory: /detokenized_output/gutenberg
 [0;32m[SUCCESS][0m Found 1 parquet files in data directory
 [0;34m[INFO][0m Starting Elasticsearch server with Java environment fix
 [0;34m[INFO][0m === Configuring Java Environment ===
@@ -48,8 +48,8 @@ Version: 7.17.28, Build: default/docker/139cb5a961d8de68b8e02c45cc47f5289a3623af
 [0;32m[SUCCESS][0m Elasticsearch binary test successful
 [0;34m[INFO][0m Using heap settings: -Xms30g -Xmx30g -XX:+UseG1GC -XX:MaxGCPauseMillis=200
 [0;34m[INFO][0m === Starting Elasticsearch ===
-[0;34m[INFO][0m ES Data Directory: /iopsstor/scratch/cscs/inesaltemir/es-data-septemberv1-gutenberg-916261
-[0;34m[INFO][0m ES Logs Directory: /iopsstor/scratch/cscs/inesaltemir/es-logs-septemberv1-gutenberg-916261
+[0;34m[INFO][0m ES Data Directory: /es-data-septemberv1-gutenberg-916261
+[0;34m[INFO][0m ES Logs Directory: /es-logs-septemberv1-gutenberg-916261
 [0;34m[INFO][0m Elasticsearch started with PID: 276922
 [0;34m[INFO][0m Using index config: 
 [0;34m[INFO][0m Waiting for Elasticsearch to be ready...
@@ -95,7 +95,7 @@ Multiple garbage collectors selected
 2025-10-01 20:12:36,345 - INFO - ==================================================
 2025-10-01 20:12:36,347 - INFO - Total raw data size: 3.12 GB
 2025-10-01 20:12:36,347 - INFO - === FineWeb Dataset Indexing Started with SIZE-BASED Dynamic Sharding ===
-2025-10-01 20:12:36,347 - INFO - Data directory: /capstor/scratch/cscs/inesaltemir/detokenized_output/gutenberg
+2025-10-01 20:12:36,347 - INFO - Data directory: /detokenized_output/gutenberg
 2025-10-01 20:12:36,347 - INFO - Files to process: 1
 2025-10-01 20:12:36,347 - INFO - Batch size: 12500
 2025-10-01 20:12:36,347 - INFO - Chunk size: 12000
@@ -209,7 +209,7 @@ urllib3.exceptions.NewConnectionError: <urllib3.connection.HTTPConnection object
 {"type": "server", "timestamp": "2025-10-01T20:12:38,392+02:00", "level": "INFO", "component": "o.e.p.PluginsService", "cluster.name": "docker-cluster", "node.name": "nid007627", "message": "loaded module [x-pack-voting-only-node]" }
 {"type": "server", "timestamp": "2025-10-01T20:12:38,392+02:00", "level": "INFO", "component": "o.e.p.PluginsService", "cluster.name": "docker-cluster", "node.name": "nid007627", "message": "loaded module [x-pack-watcher]" }
 {"type": "server", "timestamp": "2025-10-01T20:12:38,392+02:00", "level": "INFO", "component": "o.e.p.PluginsService", "cluster.name": "docker-cluster", "node.name": "nid007627", "message": "no plugins loaded" }
-{"type": "server", "timestamp": "2025-10-01T20:12:38,556+02:00", "level": "INFO", "component": "o.e.e.NodeEnvironment", "cluster.name": "docker-cluster", "node.name": "nid007627", "message": "using [1] data paths, mounts [[/iopsstor/scratch/cscs/inesaltemir (172.28.2.66@tcp,172.28.2.67@tcp:172.28.2.68@tcp,172.28.2.69@tcp:/iopsstor/scratch/cscs)]], net usable_space [1021.5tb], net total_space [2.9pb], types [lustre]" }
+{"type": "server", "timestamp": "2025-10-01T20:12:38,556+02:00", "level": "INFO", "component": "o.e.e.NodeEnvironment", "cluster.name": "docker-cluster", "node.name": "nid007627", "message": "using [1] data paths, mounts [[ (172.28.2.66@tcp,172.28.2.67@tcp:172.28.2.68@tcp,172.28.2.69@tcp:)]], net usable_space [1021.5tb], net total_space [2.9pb], types [lustre]" }
 {"type": "server", "timestamp": "2025-10-01T20:12:38,557+02:00", "level": "INFO", "component": "o.e.e.NodeEnvironment", "cluster.name": "docker-cluster", "node.name": "nid007627", "message": "heap size [30gb], compressed ordinary object pointers [true]" }
 {"type": "server", "timestamp": "2025-10-01T20:12:38,573+02:00", "level": "INFO", "component": "o.e.n.Node", "cluster.name": "docker-cluster", "node.name": "nid007627", "message": "node name [nid007627], node ID [hOnXr72RSN-CAYU_kbaKcA], cluster name [docker-cluster], roles [transform, data_frozen, master, remote_cluster_client, data, ml, data_content, data_hot, data_warm, data_cold, ingest]" }
 {"type": "server", "timestamp": "2025-10-01T20:12:41,563+02:00", "level": "INFO", "component": "o.e.x.m.p.l.CppLogMessageHandler", "cluster.name": "docker-cluster", "node.name": "nid007627", "message": "[controller/277446] [Main.cc@122] controller (64 bit): Version 7.17.28 (Build 733d78ce56c25b) Copyright (c) 2025 Elasticsearch BV" }
@@ -1044,15 +1044,15 @@ urllib3.exceptions.NewConnectionError: <urllib3.connection.HTTPConnection object
 2025-10-01 20:15:38,930 - INFO - Final index document count: 213,000
 2025-10-01 20:15:38,930 - INFO - Index size: 7722.65 MB
 2025-10-01 20:15:38,930 - INFO - === Indexing Job Completed Successfully ===
-/capstor/scratch/cscs/inesaltemir/scripts/indexing/index_detokenized.py:247: DeprecationWarning: The 'body' parameter is deprecated for the 'create' API and will be removed in a future version. Instead use API parameters directly. See https://github.com/elastic/elasticsearch-py/issues/1698 for more information
+/scripts/indexing/index_detokenized.py:247: DeprecationWarning: The 'body' parameter is deprecated for the 'create' API and will be removed in a future version. Instead use API parameters directly. See https://github.com/elastic/elasticsearch-py/issues/1698 for more information
   es.indices.create(index=index_name, body=config)
 [0;32m[SUCCESS][0m Indexing completed successfully in 188 seconds
 [0;32m[SUCCESS][0m === Indexing process completed successfully ===
 [0;34m[INFO][0m === Index Storage Information ===
 Index data is stored in the container at: /usr/share/elasticsearch/data
-This is mounted to your host directory: /iopsstor/scratch/cscs/inesaltemir/es-data
+This is mounted to your host directory: /es-data
 Index logs are stored at: /usr/share/elasticsearch/logs
-This is mounted to your host directory: /iopsstor/scratch/cscs/inesaltemir/es-logs
+This is mounted to your host directory: /es-logs
 Current index files:
 ============================
 [0;34m[INFO][0m Final system resources:
@@ -1066,7 +1066,7 @@ Filesystem                                                                      
 fuse-overlayfs-1.13                                                                     428G  4.3M  428G   1% /
 devtmpfs                                                                                4.0M     0  4.0M   0% /dev
 tmpfs                                                                                   405G  203M  405G   1% /dev/shm
-tmpfs                                                                                   428G  4.3M  428G   1% /dev/shm/inesaltemir/enrootrun
+tmpfs                                                                                   428G  4.3M  428G   1% /dev/shm/enrootrun
 tmpfs                                                                                   428G   80M  428G   1% /tmp
 tmpfs                                                                                   428G     0  428G   0% /run
 tmpfs                                                                                   428G     0  428G   0% /run/lock
@@ -1088,8 +1088,8 @@ none                                                                            
 [0;34m[INFO][0m Elasticsearch stopped
 [0;34m[INFO][0m === Index Storage Information ===
 Index data is stored in the container at: /usr/share/elasticsearch/data
-This is mounted to your host directory: /iopsstor/scratch/cscs/inesaltemir/es-data
+This is mounted to your host directory: /es-data
 Index logs are stored at: /usr/share/elasticsearch/logs
-This is mounted to your host directory: /iopsstor/scratch/cscs/inesaltemir/es-logs
+This is mounted to your host directory: /es-logs
 Current index files:
 ============================
